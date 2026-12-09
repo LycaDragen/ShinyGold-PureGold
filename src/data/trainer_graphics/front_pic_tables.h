@@ -318,7 +318,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(RS_LADY, gTrainerPalette_RSLady),
     TRAINER_PAL(RS_BEAUTY, gTrainerPalette_RSBeauty),
     TRAINER_PAL(RICH_BOY, gTrainerPalette_RichBoy),
-    TRAINER_PAL(RS_POKEMANIAC, gTrainerPalette_OldCouple), // ShinyGold: shares another palette (was gTrainerPalette_RSPokeManiac)
+    TRAINER_PAL(RS_POKEMANIAC, gTrainerPalette_RSPokeManiac), // Falkner (HGSS design), own palette
     TRAINER_PAL(RS_SWIMMER_M, gTrainerPalette_RSSwimmerM),
     TRAINER_PAL(RS_BLACK_BELT, gTrainerPalette_RSBlackBelt),
     TRAINER_PAL(GUITARIST, gTrainerPalette_Guitarist),
