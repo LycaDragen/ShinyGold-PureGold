@@ -122,6 +122,7 @@ static void Cmd_is_double_battle(void);
 static void Cmd_get_used_held_item(void);
 static void Cmd_get_move_type_from_result(void);
 static void Cmd_get_move_power_from_result(void);
+static void Cmd_get_move_split_from_result(void);
 static void Cmd_get_move_effect_from_result(void);
 static void Cmd_get_protect_count(void);
 static void Cmd_nullsub_52(void);
@@ -240,6 +241,7 @@ static const BattleAICmdFunc sBattleAICmdTable[] =
     Cmd_if_level_compare,                 // 0x5B
     Cmd_if_target_taunted,                // 0x5C
     Cmd_if_target_not_taunted,            // 0x5D
+    Cmd_get_move_split_from_result,       // 0x5E
 };
 
 static const u16 sDiscouragedPowerfulMoveEffects[] =
@@ -1826,6 +1828,13 @@ static void Cmd_get_used_held_item(void)
 static void Cmd_get_move_type_from_result(void)
 {
     AI_THINKING_STRUCT->funcResult = gBattleMoves[AI_THINKING_STRUCT->funcResult].type;
+
+    sAIScriptPtr += 1;
+}
+
+static void Cmd_get_move_split_from_result(void)
+{
+    AI_THINKING_STRUCT->funcResult = gBattleMoves[AI_THINKING_STRUCT->funcResult].split;
 
     sAIScriptPtr += 1;
 }
