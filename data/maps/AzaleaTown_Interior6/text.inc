@@ -35,7 +35,7 @@ AzaleaTown_Interior6_Text_BugCatcherBenny::
 	.string "evolve. Really!$"
 
 AzaleaTown_Interior6_Text_LeaderBugsyIntro::
-	.string "I’m BUGSY!\n"
+	.string "I’m ANTON!\n"
 	.string "I never lose when it comes to bug\l"
 	.string "POKéMON.\p"
 	.string "My research is going to make me\n"
@@ -75,7 +75,7 @@ AzaleaTown_Interior6_Text_LeaderBugsy_3::
 
 AzaleaTown_Interior6_Text_GymGuy_1::
 	.string "Yo, challenger!\p"
-	.string "BUGSY’s young, but his knowledge of\n"
+	.string "ANTON’s young, but his knowledge of\n"
 	.string "bug POKéMON is for real.\p"
 	.string "It’s going to be tough without my\n"
 	.string "advice.\p"
@@ -110,11 +110,11 @@ AzaleaTown_Interior6_Text_TwinsAmyAndMay2::
 
 AzaleaTown_Interior6_Text_Sign1_1::
 	.string "AZALEA TOWN POKéMON GYM\n"
-	.string "LEADER: BUGSY\p"
+	.string "LEADER: ANTON\p"
 	.string "WINNING TRAINERS:$"
 
 AzaleaTown_Interior6_Text_Sign1_2::
 	.string "AZALEA TOWN POKéMON GYM\n"
-	.string "LEADER: BUGSY\p"
+	.string "LEADER: ANTON\p"
 	.string "WINNING TRAINERS:\n"
 	.string "{PLAYER}$"

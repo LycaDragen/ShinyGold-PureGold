@@ -109,7 +109,7 @@ AzaleaTown_Text_Sign5::
 
 AzaleaTown_Text_Sign6::
 	.string "AZALEA TOWN POKéMON GYM\n"
-	.string "LEADER: BUGSY\l"
+	.string "LEADER: ANTON\l"
 	.string "The Walking Bug POKéMON Encyclopedia$"
 
 AzaleaTown_Text_Sign7::
