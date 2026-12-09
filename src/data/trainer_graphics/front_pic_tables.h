@@ -370,7 +370,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(RS_POKEMON_RANGER_F, gTrainerPalette_RSPokemonRangerF),
     TRAINER_PAL(MAGMA_LEADER_MAXIE, gTrainerPalette_Collector), // ShinyGold: shares another palette (was gTrainerPalette_MagmaLeaderMaxie)
     TRAINER_PAL(MAGMA_GRUNT_M, gTrainerPalette_RSBirdKeeper), // ShinyGold: shares another palette (was gTrainerPalette_MagmaGruntM)
-    TRAINER_PAL(MAGMA_GRUNT_F, gTrainerPalette_Collector), // ShinyGold: shares another palette (was gTrainerPalette_MagmaGruntF)
+    TRAINER_PAL(MAGMA_GRUNT_F, gTrainerPalette_MagmaGruntF), // Silver (final battles): copy of the old Collector palette, Collector now has its own
     TRAINER_PAL(RS_LASS, gTrainerPalette_RSLass),
     TRAINER_PAL(RS_BUG_CATCHER, gTrainerPalette_RSBugCatcher),
     TRAINER_PAL(RS_HIKER, gTrainerPalette_RSHiker),
