@@ -84,6 +84,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LtSurge;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Erika;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Koga;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Falkner;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Anton;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Silver;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Proton;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sabrina;
@@ -311,4 +312,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_FALKNER]                  = &gObjectEventGraphicsInfo_Falkner,
     [OBJ_EVENT_GFX_PROTON] = &gObjectEventGraphicsInfo_Proton,
     [OBJ_EVENT_GFX_SILVER] = &gObjectEventGraphicsInfo_Silver,
+    [OBJ_EVENT_GFX_ANTON] = &gObjectEventGraphicsInfo_Anton,
 };
