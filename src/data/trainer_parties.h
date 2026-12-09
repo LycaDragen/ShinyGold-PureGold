@@ -6278,21 +6278,27 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderWhitney2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderBugsy[] = {
     {
         .iv = 0,
-        .lvl = 14,
-        .species = SPECIES_METAPOD,
-        .moves = {MOVE_TACKLE, MOVE_HARDEN, MOVE_STRING_SHOT, MOVE_NONE},
-    },
-    {
-        .iv = 0,
-        .lvl = 14,
-        .species = SPECIES_KAKUNA,
-        .moves = {MOVE_POISON_STING, MOVE_HARDEN, MOVE_STRING_SHOT, MOVE_NONE},
+        .lvl = 15,
+        .species = SPECIES_PINECO,
+        .moves = {MOVE_TACKLE, MOVE_PROTECT, MOVE_SELF_DESTRUCT, MOVE_TAKE_DOWN},
     },
     {
         .iv = 0,
         .lvl = 16,
+        .species = SPECIES_ARIADOS,
+        .moves = {MOVE_POISON_STING, MOVE_SCARY_FACE, MOVE_CONSTRICT, MOVE_NIGHT_SHADE},
+    },
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_YANMA,
+        .moves = {MOVE_QUICK_ATTACK, MOVE_DOUBLE_TEAM, MOVE_SONIC_BOOM, MOVE_FORESIGHT},
+    },
+    {
+        .iv = 0,
+        .lvl = 18,
         .species = SPECIES_SCYTHER,
-        .moves = {MOVE_FURY_CUTTER, MOVE_QUICK_ATTACK, MOVE_LEER, MOVE_NONE},
+        .moves = {MOVE_FURY_CUTTER, MOVE_QUICK_ATTACK, MOVE_PURSUIT, MOVE_FALSE_SWIPE},
     },
 };
 
