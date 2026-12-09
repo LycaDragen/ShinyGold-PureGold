@@ -85,6 +85,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacSouda[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt[] = {
     {
         .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 0,
         .lvl = 14,
         .species = SPECIES_KOFFING,
     },
