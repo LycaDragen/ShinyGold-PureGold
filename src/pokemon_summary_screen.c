@@ -2496,8 +2496,31 @@ static void PrintInfoPage(void)
     }
 }
 
+static const u8 sText_NatureUpArrow[] = _("{UP_ARROW}");
+static const u8 sText_NatureDownArrow[] = _("{DOWN_ARROW}");
+
+static void PokeSum_PrintNatureArrows(void)
+{
+    static const u8 sStatIds[] = {STAT_ATK, STAT_DEF, STAT_SPATK, STAT_SPDEF, STAT_SPEED};
+    static const u8 sStatY[] = {22, 35, 48, 61, 74};
+    u8 i;
+    u8 nature = GetNature(&sMonSummaryScreen->currentMon);
+
+    for (i = 0; i < ARRAY_COUNT(sStatIds); i++)
+    {
+        s8 mod = GetNatureStatModifier(nature, sStatIds[i]);
+
+        if (mod > 0)
+            AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 42, sStatY[i], sLevelNickTextColors[0], TEXT_SKIP_DRAW, sText_NatureUpArrow);
+        else if (mod < 0)
+            AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 42, sStatY[i], sLevelNickTextColors[0], TEXT_SKIP_DRAW, sText_NatureDownArrow);
+    }
+}
+
 static void PrintSkillsPage(void)
 {
+    if (!sMonSummaryScreen->isEgg)
+        PokeSum_PrintNatureArrows();
     AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 14 + sMonSkillsPrinterXpos->curHpStr, 4, sLevelNickTextColors[0], TEXT_SKIP_DRAW, sMonSummaryScreen->summary.curHpStrBuf);
     AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 50 + sMonSkillsPrinterXpos->atkStr, 22, sLevelNickTextColors[0], TEXT_SKIP_DRAW, sMonSummaryScreen->summary.statValueStrBufs[PSS_STAT_ATK]);
     AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 50 + sMonSkillsPrinterXpos->defStr, 35, sLevelNickTextColors[0], TEXT_SKIP_DRAW, sMonSummaryScreen->summary.statValueStrBufs[PSS_STAT_DEF]);
@@ -2868,6 +2891,11 @@ static void PokeSum_PrintSelectedMoveStats(void)
                                      57, 15,
                                      sLevelNickTextColors[0], TEXT_SKIP_DRAW,
                                      sMonSummaryScreen->summary.moveAccuracyStrBufs[sMoveSelectionCursorPos]);
+
+        if (sMonSummaryScreen->moveIds[sMoveSelectionCursorPos] != MOVE_NONE)
+            BlitMenuInfoIcon(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO],
+                             MENU_INFO_ICON_PHYSICAL + gBattleMoves[sMonSummaryScreen->moveIds[sMoveSelectionCursorPos]].split,
+                             82, 2);
 
         AddTextPrinterParameterized4(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], FONT_NORMAL,
                                      7, 42,

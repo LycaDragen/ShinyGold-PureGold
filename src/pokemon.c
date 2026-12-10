@@ -5039,6 +5039,14 @@ const u8 *Battle_PrintStatBoosterEffectMessage(u16 itemId)
     return gDisplayedStringBattle;
 }
 
+// Returns 1 if the nature raises the stat, -1 if it lowers it, 0 otherwise
+s8 GetNatureStatModifier(u8 nature, u8 statIndex)
+{
+    if (nature >= NUM_NATURES || statIndex <= STAT_HP || statIndex > NUM_NATURE_STATS)
+        return 0;
+    return sNatureStatTable[nature][statIndex - 1];
+}
+
 u8 GetNature(struct Pokemon *mon)
 {
     return GetMonData(mon, MON_DATA_PERSONALITY, NULL) % NUM_NATURES;
