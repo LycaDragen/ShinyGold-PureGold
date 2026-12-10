@@ -22,6 +22,9 @@ extern u8 gDisableHelpSystemVolumeReduce;
 // ewram
 EWRAM_DATA struct MusicPlayerInfo* gMPlay_PokemonCry = NULL;
 EWRAM_DATA u8 gPokemonCryBGMDuckingCounter = 0;
+// Pure Gold: 13 tracks for background music (was 10 in IWRAM), so songs with more than 10 tracks play every track.
+// 13 is what fits in the free EWRAM; songs must not use more than 13 tracks.
+EWRAM_DATA struct MusicPlayerTrack gMPlayTrack_BGM[13] = {0};
 
 // iwram bss
 static u16 sCurrentMapMusic;
