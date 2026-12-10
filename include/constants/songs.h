@@ -353,6 +353,8 @@
 #define MUS_SLOW_PALLET           345 // MUS_SLOWMASARA -- ShinyGold: unidentified battle theme (music-swapped in for one PKMN TRAINER battle)
 #define MUS_TEACHY_TV_MENU        346 // MUS_TVNOIZE -- ShinyGold: vanilla song, but track 1 is corrupted (see sound/songs/mus_teachy_tv_menu.s)
 
+#define MUS_HG_VS_RIVAL           347 // Pure Gold: HGSS rival battle theme (Silver)
+
 #define MUS_NONE                    0xFFFF
 
 #endif  // GUARD_CONSTANTS_SONGS_H

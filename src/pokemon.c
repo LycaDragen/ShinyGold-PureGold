@@ -5894,8 +5894,8 @@ static u16 GetBattleBGM(void)
     {
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
-        case TRAINER_CLASS_CHAMPION:
-            return MUS_VS_CHAMPION;
+        case TRAINER_CLASS_CHAMPION: // Silver (displayed as "RIVAL")
+            return MUS_HG_VS_RIVAL;
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_ELITE_FOUR:
             return MUS_VS_GYM_LEADER;
