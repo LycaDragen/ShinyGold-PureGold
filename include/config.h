@@ -3,6 +3,9 @@
 
 #include "global.h"
 
+// Pure Gold: uncomment to build the testing ROM (level 100 starters that always obey, 99 Max Repels)
+// #define PUREGOLD_TEST
+
 // In the Generation 3 games, Asserts were used in various debug builds.
 // Ruby/Sapphire and Emerald do not have these asserts while Fire Red
 // still has them in the ROM. This is because the developers forgot

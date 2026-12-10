@@ -30,6 +30,7 @@
 #include "pokemon_jump.h"
 #include "event_scripts.h"
 #include "save_block_ext.h"
+#include "constants/items.h"
 
 // this file's functions
 static void ResetMiniGamesResults(void);
@@ -151,6 +152,19 @@ void NewGameInitData(void)
     RunScriptImmediately(EventScript_ResetAllMapFlags);
     StringCopy(gSaveBlock1Ptr->rivalName, rivalName);
     ClearSaveBlockExt(); // ShinyGold
+#ifdef PUREGOLD_TEST
+    {
+        static const u16 sTestStarters[] = {SPECIES_MEGANIUM, SPECIES_TYPHLOSION, SPECIES_FERALIGATR};
+        u8 i;
+
+        for (i = 0; i < ARRAY_COUNT(sTestStarters); i++)
+        {
+            CreateMon(&gPlayerParty[i], sTestStarters[i], 100, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        }
+        gPlayerPartyCount = ARRAY_COUNT(sTestStarters);
+        AddBagItem(ITEM_MAX_REPEL, 99);
+    }
+#endif
     ResetTrainerTowerResults();
 }
 
