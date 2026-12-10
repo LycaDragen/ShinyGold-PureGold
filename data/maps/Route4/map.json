@@ -56,7 +56,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_BOY",
+      "graphics_id": "OBJ_EVENT_GFX_BIRD_KEEPER",
       "x": 17,
       "y": 23,
       "elevation": 3,
