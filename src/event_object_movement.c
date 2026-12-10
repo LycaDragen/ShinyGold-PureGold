@@ -474,6 +474,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_ANTON 0x111F
 #define OBJ_EVENT_PAL_TAG_BIRD_KEEPER 0x1120
 #define OBJ_EVENT_PAL_TAG_BIRD_KEEPER_GYM 0x1121
+#define OBJ_EVENT_PAL_TAG_ELM 0x1122
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -504,6 +505,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_SSAnne,                  OBJ_EVENT_PAL_TAG_SS_ANNE},
     {gObjectEventPal_Seagallop,               OBJ_EVENT_PAL_TAG_SEAGALLOP},
     {gObjectEventPal_Falkner,                 OBJ_EVENT_PAL_TAG_FALKNER},
+    {gObjectEventPal_Elm, OBJ_EVENT_PAL_TAG_ELM},
     {gObjectEventPal_BirdKeeperGym, OBJ_EVENT_PAL_TAG_BIRD_KEEPER_GYM},
     {gObjectEventPal_BirdKeeper, OBJ_EVENT_PAL_TAG_BIRD_KEEPER},
     {gObjectEventPal_Anton, OBJ_EVENT_PAL_TAG_ANTON},
