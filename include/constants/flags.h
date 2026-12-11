@@ -189,7 +189,7 @@
 #define FLAG_HIDE_MISC_KANTO_ROCKETS                       0x0AD
 #define FLAG_HIDE_SAFFRON_CITY_POKECENTER_SABRINA_JOURNALS 0x0AE
 
-// Unused?
+// Unused? (ShinyGold: 0x300-0x329 = arboles de Corte permanentes)
 #define FLAG_0x0AF               0x0AF
 #define FLAG_0x0B0               0x0B0
 #define FLAG_0x0B1               0x0B1
@@ -529,7 +529,7 @@
 #define FLAG_HIDE_SEVEN_ISLAND_SEVAULT_CANYON_HOUSE_LUCKY_PUNCH 0x1FD
 #define FLAG_HIDE_SILPH_CO_4F_TM41                              0x1FE
 
-// Unused?
+// Unused? (ShinyGold: 0x300-0x329 = arboles de Corte permanentes)
 #define FLAG_0x1FF               0x1FF
 #define FLAG_0x200               0x200
 #define FLAG_0x201               0x201
@@ -793,7 +793,7 @@
 #define FLAG_NO_ROOM_FOR_JOYFUL_GAME_CORNER_MOON_STONE   0x2FE
 #define FLAG_OAKS_RATING_IS_VIA_PC                       0x2FF
 
-// Unused?
+// Unused? (ShinyGold: 0x300-0x329 = arboles de Corte permanentes)
 #define FLAG_0x300               0x300
 #define FLAG_0x301               0x301
 #define FLAG_0x302               0x302
@@ -1247,7 +1247,7 @@
 #define FLAG_DEFEATED_LANCE           0x4BB
 #define FLAG_DEFEATED_CHAMP           0x4BC
 
-// Unused?
+// Unused? (ShinyGold: 0x300-0x329 = arboles de Corte permanentes)
 #define FLAG_0x4BD               0x4BD
 #define FLAG_0x4BE               0x4BE
 #define FLAG_0x4BF               0x4BF
