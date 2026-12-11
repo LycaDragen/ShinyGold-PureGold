@@ -114,6 +114,8 @@ SECTIONS {
         src/start_menu.o(.text);
         src/tileset_anims.o(.text);
         src/palette.o(.text);
+        src/siirtc.o(.text);
+        src/day_night.o(.text);
         src/sound.o(.text);
         src/battle_anim.o(.text);
         src/battle_anim_mons.o(.text);
@@ -444,6 +446,8 @@ SECTIONS {
         src/start_menu.o(.rodata);
         src/tileset_anims.o(.rodata);
         src/palette.o(.rodata);
+        src/siirtc.o(.rodata);
+        src/day_night.o(.rodata);
         src/sound.o(.rodata);
         src/battle_anim.o(.rodata);
         src/battle_anim_mons.o(.rodata);

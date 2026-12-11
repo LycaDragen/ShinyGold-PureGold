@@ -1,4 +1,5 @@
 #include "global.h"
+#include "day_night.h"
 #include "gflib.h"
 #include "link.h"
 #include "link_rfu.h"
@@ -147,6 +148,7 @@ void AgbMain()
     EnableVCountIntrAtLine150();
     InitRFU();
     CheckForFlashMemory();
+    DayNight_Init(); // Pure Gold
     InitMainCallbacks();
     InitMapMusic();
     ClearDma3Requests();

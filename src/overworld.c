@@ -1,4 +1,5 @@
 #include "global.h"
+#include "day_night.h"
 #include "force_shiny.h"
 #include "gflib.h"
 #include "bg_regs.h"
@@ -1465,6 +1466,7 @@ void CB1_Overworld(void)
 
 static void OverworldBasic(void)
 {
+    DayNight_Update(); // Pure Gold
     ScriptContext_RunScript();
     RunTasks();
     AnimateSprites();
@@ -1491,6 +1493,12 @@ static void CB2_Overworld(void)
     OverworldBasic();
     if (fading)
         SetFieldVBlankCallback();
+}
+
+// Pure Gold: used by the day and night tint
+bool8 IsOverworldCallback2(void)
+{
+    return gMain.callback2 == CB2_Overworld;
 }
 
 void SetMainCallback1(MainCallback cb)

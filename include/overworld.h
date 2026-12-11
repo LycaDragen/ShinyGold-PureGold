@@ -189,4 +189,6 @@ extern u16 *gBGTilemapBuffers2;
 extern u16 *gBGTilemapBuffers3;
 extern u16 gHeldKeyCodeToSend;
 
+bool8 IsOverworldCallback2(void); // Pure Gold
+
 #endif //GUARD_OVERWORLD_H
