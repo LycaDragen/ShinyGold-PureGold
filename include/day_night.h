@@ -15,5 +15,6 @@ void DayNight_Init(void);
 void DayNight_Update(void);
 u8 DayNight_GetTimeOfDay(void);
 void DayNight_ApplyTintToPltt(void);
+u16 DayNight_GetWildSpecies(u16 species);
 
 #endif // GUARD_DAY_NIGHT_H

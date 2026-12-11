@@ -13,6 +13,7 @@
 #include "siirtc.h"
 #include "day_night.h"
 #include "constants/map_types.h"
+#include "constants/species.h"
 
 #define RTC_READ_INTERVAL 60 // frames between clock reads
 
@@ -161,4 +162,65 @@ void DayNight_ApplyTintToPltt(void)
     TintRange((u16 *)BG_PLTT, gPlttBufferFaded, NUM_PALS_TOTAL * 16, tint);
     // All sprite palettes
     TintRange((u16 *)OBJ_PLTT, gPlttBufferFaded + 256, 256, tint);
+}
+
+// Wild Pokémon by time of day, in the style of Gold and Silver.
+// Only grass encounters on outdoor maps change; the slot keeps its level and rate.
+// At night a day-only Pokémon is swapped for its night partner, and during the
+// morning and day a night-only Pokémon is swapped for its day partner.
+static const u16 sDayToNight[][2] = {
+    {SPECIES_PIDGEY,     SPECIES_HOOTHOOT},
+    {SPECIES_PIDGEOTTO,  SPECIES_NOCTOWL},
+    {SPECIES_LEDYBA,     SPECIES_SPINARAK},
+    {SPECIES_LEDIAN,     SPECIES_ARIADOS},
+    {SPECIES_CATERPIE,   SPECIES_SPINARAK},
+    {SPECIES_METAPOD,    SPECIES_SPINARAK},
+    {SPECIES_BUTTERFREE, SPECIES_ARIADOS},
+    {SPECIES_WEEDLE,     SPECIES_HOOTHOOT},
+    {SPECIES_KAKUNA,     SPECIES_HOOTHOOT},
+    {SPECIES_SENTRET,    SPECIES_RATTATA},
+    {SPECIES_FURRET,     SPECIES_RATICATE},
+    {SPECIES_SPEAROW,    SPECIES_RATTATA},
+    {SPECIES_FEAROW,     SPECIES_RATICATE},
+    {SPECIES_BELLSPROUT, SPECIES_ODDISH},
+    {SPECIES_WEEPINBELL, SPECIES_GLOOM},
+    {SPECIES_HOPPIP,     SPECIES_ZUBAT},
+    {SPECIES_SKIPLOOM,   SPECIES_GOLBAT},
+    {SPECIES_SUNKERN,    SPECIES_VENONAT},
+};
+
+static const u16 sNightToDay[][2] = {
+    {SPECIES_HOOTHOOT,   SPECIES_PIDGEY},
+    {SPECIES_NOCTOWL,    SPECIES_PIDGEOTTO},
+    {SPECIES_SPINARAK,   SPECIES_LEDYBA},
+    {SPECIES_ARIADOS,    SPECIES_LEDIAN},
+    {SPECIES_ODDISH,     SPECIES_BELLSPROUT},
+    {SPECIES_GLOOM,      SPECIES_WEEPINBELL},
+    {SPECIES_MEOWTH,     SPECIES_PIDGEY},
+    {SPECIES_PERSIAN,    SPECIES_PIDGEOTTO},
+    {SPECIES_VENONAT,    SPECIES_PIDGEY},
+    {SPECIES_VENOMOTH,   SPECIES_PIDGEOTTO},
+    {SPECIES_MURKROW,    SPECIES_SPEAROW},
+};
+
+u16 DayNight_GetWildSpecies(u16 species)
+{
+    u32 i;
+
+    // Without a working clock every Pokémon of the area can appear, as before
+    if (!sRtcFound || !sRtcRunning || !MapHasDayNight())
+        return species;
+    if (sTimeOfDay == TIME_OF_DAY_NIGHT)
+    {
+        for (i = 0; i < ARRAY_COUNT(sDayToNight); i++)
+            if (sDayToNight[i][0] == species)
+                return sDayToNight[i][1];
+    }
+    else
+    {
+        for (i = 0; i < ARRAY_COUNT(sNightToDay); i++)
+            if (sNightToDay[i][0] == species)
+                return sNightToDay[i][1];
+    }
+    return species;
 }

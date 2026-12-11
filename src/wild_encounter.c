@@ -1,4 +1,5 @@
 #include "global.h"
+#include "day_night.h"
 #include "random.h"
 #include "wild_encounter.h"
 #include "event_data.h"
@@ -297,7 +298,10 @@ static bool8 TryGenerateWildMon(const struct WildPokemonInfo * info, u8 area, u8
     {
         return FALSE;
     }
-    GenerateWildMon(info->wildPokemon[slot].species, level, slot);
+    if (area == WILD_AREA_LAND)
+        GenerateWildMon(DayNight_GetWildSpecies(info->wildPokemon[slot].species), level, slot); // Pure Gold
+    else
+        GenerateWildMon(info->wildPokemon[slot].species, level, slot);
     return TRUE;
 }
 
@@ -532,7 +536,7 @@ u16 GetLocalWildMon(bool8 *isWaterMon)
         return SPECIES_NONE;
         // Land Pokemon
     else if (landMonsInfo != NULL && waterMonsInfo == NULL)
-        return landMonsInfo->wildPokemon[ChooseWildMonIndex_Land()].species;
+        return DayNight_GetWildSpecies(landMonsInfo->wildPokemon[ChooseWildMonIndex_Land()].species); // Pure Gold
         // Water Pokemon
     else if (landMonsInfo == NULL && waterMonsInfo != NULL)
     {
@@ -542,7 +546,7 @@ u16 GetLocalWildMon(bool8 *isWaterMon)
     // Either land or water Pokemon
     if ((Random() % 100) < 80)
     {
-        return landMonsInfo->wildPokemon[ChooseWildMonIndex_Land()].species;
+        return DayNight_GetWildSpecies(landMonsInfo->wildPokemon[ChooseWildMonIndex_Land()].species); // Pure Gold
     }
     else
     {
