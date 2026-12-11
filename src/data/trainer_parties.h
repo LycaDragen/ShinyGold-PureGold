@@ -6248,15 +6248,21 @@ static const struct TrainerMonItemCustomMoves sParty_ElitetrainerKaren[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderFalkner2[] = {
     {
         .iv = 0,
-        .lvl = 7,
-        .species = SPECIES_PIDGEY,
-        .moves = {MOVE_TACKLE, MOVE_SAND_ATTACK, MOVE_NONE, MOVE_NONE},
+        .lvl = 8,
+        .species = SPECIES_HOOTHOOT,
+        .moves = {MOVE_PECK, MOVE_FORESIGHT, MOVE_GROWL, MOVE_TACKLE},
     },
     {
         .iv = 0,
         .lvl = 9,
+        .species = SPECIES_NATU,
+        .moves = {MOVE_PECK, MOVE_NIGHT_SHADE, MOVE_LEER, MOVE_NONE},
+    },
+    {
+        .iv = 0,
+        .lvl = 11,
         .species = SPECIES_PIDGEOTTO,
-        .moves = {MOVE_GUST, MOVE_TACKLE, MOVE_MUD_SLAP, MOVE_SAND_ATTACK},
+        .moves = {MOVE_GUST, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_SAND_ATTACK},
     },
 };
 
