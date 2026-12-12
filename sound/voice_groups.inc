@@ -8597,7 +8597,7 @@ voicegroup195::
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fingered_bass, 255, 253, 0, 149
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fingered_bass, 255, 253, 0, 149
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fingered_bass, 255, 253, 0, 149
-	voice_directsound 60, 0, DirectSoundWaveData_sd90_enhanced_delay_shaku, 255, 200, 230, 165
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_enhanced_delay_shaku, 40, 200, 210, 200
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_slap_bass, 255, 235, 128, 115
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_synth_bass, 255, 252, 0, 115
