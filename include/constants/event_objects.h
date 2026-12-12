@@ -163,8 +163,9 @@
 #define OBJ_EVENT_GFX_BIRD_KEEPER_GYM 157
 #define OBJ_EVENT_GFX_ELM 158
 #define OBJ_EVENT_GFX_WHITNEY 159
+#define OBJ_EVENT_GFX_KIMONO_GIRL 160
 
-#define NUM_OBJ_EVENT_GFX     160
+#define NUM_OBJ_EVENT_GFX     161
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

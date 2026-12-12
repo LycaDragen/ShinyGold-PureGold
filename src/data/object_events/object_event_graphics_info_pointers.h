@@ -84,6 +84,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LtSurge;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Erika;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Koga;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Falkner;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KimonoGirl;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Whitney;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Elm;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BirdKeeperGym;
@@ -321,4 +322,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_BIRD_KEEPER_GYM] = &gObjectEventGraphicsInfo_BirdKeeperGym,
     [OBJ_EVENT_GFX_ELM] = &gObjectEventGraphicsInfo_Elm,
     [OBJ_EVENT_GFX_WHITNEY] = &gObjectEventGraphicsInfo_Whitney,
+    [OBJ_EVENT_GFX_KIMONO_GIRL] = &gObjectEventGraphicsInfo_KimonoGirl,
 };

@@ -974,6 +974,7 @@ SECTIONS {
         sound/songs/mus_slow_pallet.o(.rodata);
         sound/songs/mus_teachy_tv_menu.o(.rodata);
         sound/songs/midi/mus_hg_vs_rival.o(.rodata);
+        sound/songs/midi/mus_hg_kimono_dance.o(.rodata);
     } > ROM =0
 
     lib_rodata :
