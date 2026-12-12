@@ -368,7 +368,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(RS_MAY_1, gTrainerPalette_RSMay1),
     TRAINER_PAL(RS_POKEMON_BREEDER_M, gTrainerPalette_RSPokemonBreederM),
     TRAINER_PAL(RS_POKEMON_BREEDER_F, gTrainerPalette_RSPokemonBreederF),
-    TRAINER_PAL(RS_POKEMON_RANGER_M, gTrainerPalette_CooltrainerF), // ShinyGold: shares another palette (was gTrainerPalette_RSPokemonRangerM)
+    TRAINER_PAL(RS_POKEMON_RANGER_M, gTrainerPalette_RSPokemonRangerM), // ShinyGold: Whitney HGSS-style sprite with own palette
     TRAINER_PAL(RS_POKEMON_RANGER_F, gTrainerPalette_RSPokemonRangerF),
     TRAINER_PAL(MAGMA_LEADER_MAXIE, gTrainerPalette_Collector), // ShinyGold: shares another palette (was gTrainerPalette_MagmaLeaderMaxie)
     TRAINER_PAL(MAGMA_GRUNT_M, gTrainerPalette_RSBirdKeeper), // ShinyGold: shares another palette (was gTrainerPalette_MagmaGruntM)
