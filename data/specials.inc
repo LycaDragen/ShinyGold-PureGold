@@ -453,4 +453,5 @@ gSpecials::
 	def_special LoopWingFlapSound
 	def_special CreateEnemyEventMon
 	def_special InitRoamMons @ Pure Gold: start the roaming beasts (Burned Tower scene)
+	def_special HeadbuttWildEncounter
 gSpecialsEnd::

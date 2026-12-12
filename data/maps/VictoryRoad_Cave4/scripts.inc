@@ -24,7 +24,22 @@ VictoryRoad_Cave4_EventScript_RedNormal::
 	closemessage
 	dofieldeffect FLDEFF_USE_ROCK_SMASH
 	waitstate
-	goto EventScript_UseRockSmash
+	goto VictoryRoad_Cave4_EventScript_HeadbuttTree
+
+@ ShinyGold: Headbutt trees no longer vanish after a hit (they used the Rock
+@ Smash script, which removed the tree's marker until the map reloaded)
+VictoryRoad_Cave4_EventScript_HeadbuttTree::
+	setvar VAR_0x8004, 0
+	setvar VAR_0x8005, 2
+	setvar VAR_0x8006, 4
+	setvar VAR_0x8007, 3
+	special ShakeScreen
+	delay 16
+	special HeadbuttWildEncounter
+	goto_if_eq VAR_RESULT, FALSE, EventScript_RockSmashNoEncounter
+	waitstate
+	releaseall
+	end
 
 VictoryRoad_Cave4_EventScript_RedNormal_1::
 	release

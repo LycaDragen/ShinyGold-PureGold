@@ -462,6 +462,22 @@ void RockSmashWildEncounter(void)
         gSpecialVar_Result = FALSE;
 }
 
+// ShinyGold: Headbutt trees use the map's rock-smash table with a fixed 50% chance
+void HeadbuttWildEncounter(void)
+{
+    u16 headerIdx = GetCurrentMapWildMonHeaderId();
+    gSpecialVar_Result = FALSE;
+    if (headerIdx == HEADER_NONE || gWildMonHeaders[headerIdx].rockSmashMonsInfo == NULL)
+        return;
+    if (Random() % 100 >= 50)
+        return;
+    if (TryGenerateWildMon(gWildMonHeaders[headerIdx].rockSmashMonsInfo, WILD_AREA_ROCKS, WILD_CHECK_REPEL) == TRUE)
+    {
+        StartWildBattle();
+        gSpecialVar_Result = TRUE;
+    }
+}
+
 bool8 SweetScentWildEncounter(void)
 {
     s16 x, y;

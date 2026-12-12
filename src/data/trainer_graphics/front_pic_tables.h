@@ -328,7 +328,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(GUITARIST, gTrainerPalette_Guitarist),
     TRAINER_PAL(KINDLER, gTrainerPalette_CooltrainerM), // ShinyGold: shares another palette (was gTrainerPalette_Kindler)
     TRAINER_PAL(RS_CAMPER, gTrainerPalette_RSCamper),
-    TRAINER_PAL(BUG_MANIAC, gTrainerPalette_Collector), // ShinyGold: shares another palette (was gTrainerPalette_BugManiac)
+    TRAINER_PAL(BUG_MANIAC, gTrainerPalette_BugManiac), // ShinyGold: own palette restored, recoloured (blue hair, red skirt)
     TRAINER_PAL(RS_PSYCHIC_M, gTrainerPalette_RSPsychicM),
     TRAINER_PAL(RS_PSYCHIC_F, gTrainerPalette_RSPsychicF),
     TRAINER_PAL(RS_GENTLEMAN, gTrainerPalette_RSGentleman),
