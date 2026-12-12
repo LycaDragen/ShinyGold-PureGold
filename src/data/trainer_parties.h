@@ -6267,17 +6267,30 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderFalkner2[] = {
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderWhitney2[] = {
+    // Pure Gold: all female (female-only species, or 75%-female species with this trainer's personality), all with Attract
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_SNUBBULL,
+        .moves = {MOVE_BITE, MOVE_SCARY_FACE, MOVE_CHARM, MOVE_ATTRACT},
+    },
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_CHANSEY,
+        .moves = {MOVE_SING, MOVE_EGG_BOMB, MOVE_DOUBLE_SLAP, MOVE_ATTRACT},
+    },
     {
         .iv = 0,
         .lvl = 18,
         .species = SPECIES_CLEFAIRY,
-        .moves = {MOVE_DOUBLE_SLAP, MOVE_METRONOME, MOVE_SING, MOVE_MIMIC},
+        .moves = {MOVE_DOUBLE_SLAP, MOVE_METRONOME, MOVE_SING, MOVE_ATTRACT},
     },
     {
         .iv = 0,
         .lvl = 20,
         .species = SPECIES_MILTANK,
-        .moves = {MOVE_STOMP, MOVE_ROLLOUT, MOVE_ATTRACT, MOVE_MILK_DRINK},
+        .moves = {MOVE_ROLLOUT, MOVE_MILK_DRINK, MOVE_DEFENSE_CURL, MOVE_ATTRACT},
     },
 };
 
