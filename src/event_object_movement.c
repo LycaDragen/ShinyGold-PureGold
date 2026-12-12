@@ -65,6 +65,7 @@ static u8 GetObjectEventIdByLocalIdAndMapInternal(u8, u8, u8);
 static bool8 GetAvailableObjectEventId(u16, u8, u8, u8 *);
 static void SetObjectEventDynamicGraphicsId(struct ObjectEvent *);
 static void RemoveObjectEventInternal(struct ObjectEvent *);
+static u8 ResolveObjectPaletteNum(const struct ObjectEventGraphicsInfo *graphicsInfo);
 static u16 GetObjectEventFlagIdByObjectEventId(u8);
 static void UpdateObjectEventVisibility(struct ObjectEvent *, struct Sprite *);
 static void MakeObjectTemplateFromObjectEventTemplate(const struct ObjectEventTemplate *, struct SpriteTemplate *, const struct SubspriteTable **);
@@ -206,7 +207,8 @@ const u8 gReflectionEffectPaletteMap[16] = {
     [PALSLOT_NPC_3_REFLECTION]       = PALSLOT_NPC_3_REFLECTION,
     [PALSLOT_NPC_4_REFLECTION]       = PALSLOT_NPC_4_REFLECTION,
     [PALSLOT_NPC_SPECIAL]            = PALSLOT_NPC_SPECIAL_REFLECTION,
-    [PALSLOT_NPC_SPECIAL_REFLECTION] = PALSLOT_NPC_SPECIAL_REFLECTION
+    [PALSLOT_NPC_SPECIAL_REFLECTION] = PALSLOT_NPC_SPECIAL_REFLECTION,
+    [12] = 12, [13] = 13, [14] = 14, [15] = 15, // ShinyGold: dynamic custom-NPC palettes
 };
 
 static const struct SpriteTemplate gCameraSpriteTemplate = {
@@ -1547,9 +1549,61 @@ void RemoveObjectEventByLocalIdAndMap(u8 localId, u8 mapNum, u8 mapGroup)
     }
 }
 
+// ShinyGold: custom NPCs (palette tags from OBJ_EVENT_PAL_TAG_FALKNER on) used to share the single
+// PALSLOT_NPC_SPECIAL slot, so two of them on screen at once (e.g. Whitney and a Lass) overwrote each
+// other's colours. They now get their own dynamic sprite palette slot, falling back to the shared slot.
+static bool8 IsCustomObjectPaletteTag(const struct ObjectEventGraphicsInfo *graphicsInfo)
+{
+    return graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL
+        && graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_FALKNER
+        && graphicsInfo->paletteTag != OBJ_EVENT_PAL_TAG_NONE;
+}
+
+static u8 ResolveObjectPaletteNum(const struct ObjectEventGraphicsInfo *graphicsInfo)
+{
+    u8 index, slot;
+    struct SpritePalette pal;
+
+    if (!IsCustomObjectPaletteTag(graphicsInfo))
+        return graphicsInfo->paletteSlot;
+    index = FindObjectEventPaletteIndexByTag(graphicsInfo->paletteTag);
+    if (index == 0xFF)
+        return graphicsInfo->paletteSlot;
+    slot = IndexOfSpritePaletteTag(graphicsInfo->paletteTag);
+    if (slot != 0xFF)
+        return slot;
+    pal.data = sObjectEventSpritePalettes[index].data;
+    pal.tag = graphicsInfo->paletteTag;
+    slot = LoadSpritePalette(&pal);
+    if (slot == 0xFF)
+    {
+        PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+        return graphicsInfo->paletteSlot;
+    }
+    ApplyGlobalFieldPaletteTint(slot);
+    return slot;
+}
+
+static void FreeCustomObjectPaletteIfUnused(struct ObjectEvent *removed)
+{
+    const struct ObjectEventGraphicsInfo *graphicsInfo = GetObjectEventGraphicsInfo(removed->graphicsId);
+    u8 i;
+
+    if (!IsCustomObjectPaletteTag(graphicsInfo))
+        return;
+    for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {
+        if (&gObjectEvents[i] != removed && gObjectEvents[i].active
+         && GetObjectEventGraphicsInfo(gObjectEvents[i].graphicsId)->paletteTag == graphicsInfo->paletteTag)
+            return;
+    }
+    FreeSpritePaletteByTag(graphicsInfo->paletteTag);
+}
+
 static void RemoveObjectEventInternal(struct ObjectEvent *objectEvent)
 {
     struct SpriteFrameImage image;
+    FreeCustomObjectPaletteIfUnused(objectEvent);
     image.size = GetObjectEventGraphicsInfo(objectEvent->graphicsId)->size;
     gSprites[objectEvent->spriteId].images = &image;
     DestroySprite(&gSprites[objectEvent->spriteId]);
@@ -1603,7 +1657,7 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
     sprite->centerToCornerVecY = -(graphicsInfo->height >> 1);
     sprite->x += 8;
     sprite->y += 16 + sprite->centerToCornerVecY;
-    sprite->oam.paletteNum = graphicsInfo->paletteSlot;
+    sprite->oam.paletteNum = ResolveObjectPaletteNum(graphicsInfo);
     sprite->coordOffsetEnabled = TRUE;
     sprite->data[0] = objectEventId;
     objectEvent->spriteId = spriteId;
@@ -1757,7 +1811,7 @@ u8 CreateVirtualObject(u8 graphicsId, u8 virtualObjId, s16 x, s16 y, u8 elevatio
         sprite->centerToCornerVecX = -(graphicsInfo->width >> 1);
         sprite->centerToCornerVecY = -(graphicsInfo->height >> 1);
         sprite->y += sprite->centerToCornerVecY;
-        sprite->oam.paletteNum = graphicsInfo->paletteSlot;
+        sprite->oam.paletteNum = ResolveObjectPaletteNum(graphicsInfo);
         sprite->coordOffsetEnabled = TRUE;
         sprite->sVirtualObjId = virtualObjId;
         sprite->sVirtualObjElev = elevation;
@@ -1794,7 +1848,7 @@ u8 CreateFameCheckerObject(u8 graphicsId, u8 localId, s16 x, s16 y)
         sprite = &gSprites[spriteId];
         sprite->centerToCornerVecY = -(graphicsInfo->height >> 1);
         sprite->y += sprite->centerToCornerVecY;
-        sprite->oam.paletteNum = graphicsInfo->paletteSlot;
+        sprite->oam.paletteNum = ResolveObjectPaletteNum(graphicsInfo);
         sprite->data[0] = localId;
         if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
             LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
@@ -1939,7 +1993,7 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
         if (subspriteTables != NULL)
             SetSubspriteTables(sprite, subspriteTables);
 
-        sprite->oam.paletteNum = graphicsInfo->paletteSlot;
+        sprite->oam.paletteNum = ResolveObjectPaletteNum(graphicsInfo);
         sprite->coordOffsetEnabled = TRUE;
         sprite->data[0] = objectEventId;
         objectEvent->spriteId = spriteId;
@@ -1997,7 +2051,7 @@ void ObjectEventSetGraphicsId(struct ObjectEvent *objectEvent, u8 graphicsId)
     sprite->images = graphicsInfo->images;
     sprite->anims = graphicsInfo->anims;
     sprite->subspriteTables = graphicsInfo->subspriteTables;
-    sprite->oam.paletteNum = graphicsInfo->paletteSlot;
+    sprite->oam.paletteNum = ResolveObjectPaletteNum(graphicsInfo);
     if (!sprite->usingSheet)
     {
         s32 var2;
