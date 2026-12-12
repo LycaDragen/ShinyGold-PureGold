@@ -512,9 +512,15 @@ static const u8 *GetInteractedBackgroundEventScript(struct MapPosition *position
     return bgEvent->bgUnion.script;
 }
 
+#define METATILE_HEADBUTT_TREE_SMALL 0x005
+extern const u8 VictoryRoad_Cave4_EventScript_RedNormal[];
+
 static const u8 *GetInteractedMetatileScript(struct MapPosition *position, u8 metatileBehavior, u8 direction)
 {
     gSpecialVar_Facing = direction;
+    // ShinyGold: every small tree (General metatile 0x005) can be Headbutted on maps with a Headbutt table
+    if (MapGridGetMetatileIdAt(position->x, position->y) == METATILE_HEADBUTT_TREE_SMALL && MapHasHeadbuttTable())
+        return VictoryRoad_Cave4_EventScript_RedNormal;
     if (MetatileBehavior_IsPC(metatileBehavior) == TRUE)
         return EventScript_PC;
     if (MetatileBehavior_IsRegionMap(metatileBehavior) == TRUE)

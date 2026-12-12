@@ -462,6 +462,12 @@ void RockSmashWildEncounter(void)
         gSpecialVar_Result = FALSE;
 }
 
+bool8 MapHasHeadbuttTable(void)
+{
+    u16 headerIdx = GetCurrentMapWildMonHeaderId();
+    return headerIdx != HEADER_NONE && gWildMonHeaders[headerIdx].rockSmashMonsInfo != NULL;
+}
+
 // ShinyGold: Headbutt trees use the map's rock-smash table with a fixed 50% chance
 void HeadbuttWildEncounter(void)
 {
