@@ -21,6 +21,7 @@ TinTower_Roof_EventScript_Trigger2_1::
 TinTower_Roof_EventScript_Trigger4::
 	call_if_set 0x1129, TinTower_Roof_EventScript_Trigger4_1
 	setflag 0x1129
+	playbgm MUS_HG_HO_OH_APPEAR, 0
 	applymovement 1, TinTower_Roof_Movement_Trigger4
 	delay 128
 	goto TinTower_Roof_EventScript_HoOh

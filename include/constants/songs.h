@@ -355,6 +355,8 @@
 
 #define MUS_HG_VS_RIVAL           347 // Pure Gold: HGSS rival battle theme (Silver)
 #define MUS_HG_KIMONO_DANCE       348 // Pure Gold: HGSS Kimono Girl dance theater
+#define MUS_HG_HO_OH_APPEAR       349 // Pure Gold: HGSS Ho-Oh appears (Tin Tower roof)
+#define MUS_HG_VS_HO_OH           350 // Pure Gold: HGSS Ho-Oh battle
 
 #define MUS_NONE                    0xFFFF
 
