@@ -50,9 +50,15 @@ EcruteakCity_Interior4_EventScript_KimonoGirlKuni::
 	end
 
 EcruteakCity_Interior4_EventScript_KimonoGirlMiki::
+	@ Pure Gold: as in HGSS, Miki only battles once all five Kimono Girls are on stage
+	goto_if_set FLAG_KIMONO_HIDE_THEATER_GIRLS, EcruteakCity_Interior4_EventScript_MikiAlone
 	setflag 0x10A8
 	trainerbattle_single TRAINER_KIMONO_GIRL_MIKI, EcruteakCity_Interior4_Text_KimonoGirlMikiIntro, EcruteakCity_Interior4_Text_KimonoGirlMikiDefeat
 	msgbox EcruteakCity_Interior4_Text_KimonoGirlMiki, MSGBOX_AUTOCLOSE
+	end
+
+EcruteakCity_Interior4_EventScript_MikiAlone::
+	msgbox EcruteakCity_Interior4_Text_MikiAlone, MSGBOX_NPC
 	end
 
 EcruteakCity_Interior4_OnTransition::

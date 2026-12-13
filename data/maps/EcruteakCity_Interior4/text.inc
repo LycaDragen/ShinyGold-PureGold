@@ -151,3 +151,11 @@ EcruteakCity_Interior4_Text_GentlemanHelp::
 	.string "POKéMON would never win...\l"
 	.string "Someone please help her!$"
 
+
+EcruteakCity_Interior4_Text_MikiAlone::
+	.string "MIKI: Thank you again for saving\n"
+	.string "my FLAREON.\p"
+	.string "My sisters are traveling around\n"
+	.string "JOHTO right now.\p"
+	.string "When all five of us are together\n"
+	.string "again, come and see us dance!$"
