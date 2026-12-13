@@ -4789,29 +4789,30 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SchoolboyBilly[] = {
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderClair[] = {
+    // Pure Gold: HGSS-style team
     {
         .iv = 165,
-        .lvl = 37,
-        .species = SPECIES_DRAGONAIR,
-        .moves = {MOVE_THUNDER_WAVE, MOVE_DRAGON_BREATH, MOVE_SLAM, MOVE_SURF},
+        .lvl = 38,
+        .species = SPECIES_GYARADOS,
+        .moves = {MOVE_BITE, MOVE_DRAGON_RAGE, MOVE_SURF, MOVE_THRASH},
     },
     {
         .iv = 165,
-        .lvl = 37,
-        .species = SPECIES_DRAGONAIR,
-        .moves = {MOVE_THUNDER_WAVE, MOVE_DRAGON_BREATH, MOVE_SLAM, MOVE_THUNDERBOLT},
-    },
-    {
-        .iv = 165,
-        .lvl = 37,
+        .lvl = 38,
         .species = SPECIES_DRAGONAIR,
         .moves = {MOVE_THUNDER_WAVE, MOVE_DRAGON_BREATH, MOVE_SLAM, MOVE_ICE_BEAM},
     },
     {
         .iv = 165,
-        .lvl = 40,
+        .lvl = 38,
+        .species = SPECIES_DRAGONAIR,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_DRAGON_BREATH, MOVE_SLAM, MOVE_FLAMETHROWER},
+    },
+    {
+        .iv = 165,
+        .lvl = 41,
         .species = SPECIES_KINGDRA,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SURF, MOVE_HYPER_BEAM, MOVE_DRAGON_BREATH},
+        .moves = {MOVE_SMOKESCREEN, MOVE_SURF, MOVE_DRAGON_BREATH, MOVE_HYPER_BEAM},
     },
 };
 
@@ -6322,17 +6323,30 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderBugsy[] = {
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderChuck2[] = {
+    // Pure Gold: HGSS-style team
     {
         .iv = 165,
         .lvl = 27,
-        .species = SPECIES_PRIMEAPE,
-        .moves = {MOVE_RAGE, MOVE_KARATE_CHOP, MOVE_FURY_SWIPES, MOVE_LEER},
+        .species = SPECIES_MACHOKE,
+        .moves = {MOVE_KARATE_CHOP, MOVE_SEISMIC_TOSS, MOVE_FOCUS_ENERGY, MOVE_FORESIGHT},
     },
     {
         .iv = 165,
-        .lvl = 30,
+        .lvl = 28,
+        .species = SPECIES_HITMONTOP,
+        .moves = {MOVE_ROLLING_KICK, MOVE_TRIPLE_KICK, MOVE_DETECT, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 165,
+        .lvl = 29,
+        .species = SPECIES_PRIMEAPE,
+        .moves = {MOVE_KARATE_CHOP, MOVE_FURY_SWIPES, MOVE_ROCK_SLIDE, MOVE_FOCUS_ENERGY},
+    },
+    {
+        .iv = 165,
+        .lvl = 31,
         .species = SPECIES_POLIWRATH,
-        .moves = {MOVE_MIND_READER, MOVE_HYPNOSIS, MOVE_DYNAMIC_PUNCH, MOVE_SURF},
+        .moves = {MOVE_MIND_READER, MOVE_DYNAMIC_PUNCH, MOVE_HYPNOSIS, MOVE_SURF},
     },
 };
 
@@ -6364,44 +6378,58 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderMorty2[] = {
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderPryce[] = {
+    // Pure Gold: HGSS-style team
     {
         .iv = 165,
-        .lvl = 27,
-        .species = SPECIES_SEEL,
-        .moves = {MOVE_ICY_WIND, MOVE_HEADBUTT, MOVE_REST, MOVE_AURORA_BEAM},
+        .lvl = 32,
+        .species = SPECIES_SNEASEL,
+        .moves = {MOVE_QUICK_ATTACK, MOVE_FAINT_ATTACK, MOVE_ICY_WIND, MOVE_SCREECH},
     },
     {
         .iv = 165,
-        .lvl = 29,
+        .lvl = 33,
         .species = SPECIES_DEWGONG,
-        .moves = {MOVE_AURORA_BEAM, MOVE_REST, MOVE_ICY_WIND, MOVE_HEADBUTT},
+        .moves = {MOVE_AURORA_BEAM, MOVE_REST, MOVE_HEADBUTT, MOVE_ICY_WIND},
     },
     {
         .iv = 165,
-        .lvl = 31,
+        .lvl = 34,
+        .species = SPECIES_JYNX,
+        .moves = {MOVE_ICE_PUNCH, MOVE_LOVELY_KISS, MOVE_CONFUSION, MOVE_DOUBLE_SLAP},
+    },
+    {
+        .iv = 165,
+        .lvl = 36,
         .species = SPECIES_PILOSWINE,
-        .moves = {MOVE_ICY_WIND, MOVE_BLIZZARD, MOVE_MIST, MOVE_FURY_ATTACK},
+        .moves = {MOVE_BLIZZARD, MOVE_TAKE_DOWN, MOVE_MUD_SLAP, MOVE_MIST},
     },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderJasmine2[] = {
+    // Pure Gold: HGSS-style team
     {
         .iv = 165,
-        .lvl = 30,
+        .lvl = 31,
         .species = SPECIES_MAGNEMITE,
         .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SUPERSONIC, MOVE_SONIC_BOOM},
     },
     {
         .iv = 165,
-        .lvl = 30,
-        .species = SPECIES_MAGNEMITE,
-        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SUPERSONIC, MOVE_SONIC_BOOM},
+        .lvl = 32,
+        .species = SPECIES_SKARMORY,
+        .moves = {MOVE_STEEL_WING, MOVE_FURY_ATTACK, MOVE_SWIFT, MOVE_SAND_ATTACK},
+    },
+    {
+        .iv = 165,
+        .lvl = 33,
+        .species = SPECIES_MAGNETON,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_METAL_SOUND, MOVE_SONIC_BOOM},
     },
     {
         .iv = 165,
         .lvl = 35,
         .species = SPECIES_STEELIX,
-        .moves = {MOVE_SUNNY_DAY, MOVE_IRON_TAIL, MOVE_SCREECH, MOVE_ROCK_THROW},
+        .moves = {MOVE_IRON_TAIL, MOVE_ROCK_SLIDE, MOVE_SANDSTORM, MOVE_SCREECH},
     },
 };
 
