@@ -120,3 +120,19 @@ GoldenrodCity_Interior2_Text_PokemaniacDonald::
 	.string "a good guy.\p"
 	.string "He’ll phone you if he sees any rare\n"
 	.string "POKéMON.$"
+
+GoldenrodCity_Interior2_Text_KimonoKuni1::
+	.string "TEAM ROCKET has taken over the\n"
+	.string "RADIO TOWER... I ran down here\l"
+	.string "the moment I saw them.\p"
+	.string "I saw you heading for the\n"
+	.string "tower. You're so brave!\p"
+	.string "I'm KUNI, a KIMONO GIRL. My\n"
+	.string "VAPOREON and I will wait here\l"
+	.string "until it's safe.$"
+
+GoldenrodCity_Interior2_Text_KimonoKuni2::
+	.string "Please be careful in the RADIO\n"
+	.string "TOWER. VAPOREON and I are\l"
+	.string "cheering for you!$"
+

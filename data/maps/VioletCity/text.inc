@@ -80,3 +80,24 @@ VioletCity_Text_Sign4::
 	.string "VIOLET CITY POKéMON GYM\n"
 	.string "LEADER: FALKNER\l"
 	.string "The Elegant Master of Flying POKéMON$"
+
+VioletCity_Text_KimonoZuki1::
+	.string "Oh! You're the TRAINER who\n"
+	.string "came for the EGG at the\l"
+	.string "POKéMON CENTER, aren't you?\p"
+	.string "I'm ZUKI, a KIMONO GIRL from\n"
+	.string "ECRUTEAK CITY.\p"
+	.string "That EGG went from MR. POKéMON\n"
+	.string "to PROF. ELM... but I'm the\l"
+	.string "one who gave it to MR. POKéMON\l"
+	.string "in the first place!\p"
+	.string "Come on out, UMBREON! Say\n"
+	.string "hello!$"
+
+VioletCity_Text_KimonoZuki2::
+	.string "Please raise that EGG with\n"
+	.string "lots of love.\p"
+	.string "If you ever visit ECRUTEAK,\n"
+	.string "come and see us dance!\l"
+	.string "Bye-bye!$"
+

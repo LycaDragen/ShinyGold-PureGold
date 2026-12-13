@@ -9009,17 +9009,24 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerReika[] = {
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt41[] = {
+    // Pure Gold: the grunt bothering Miki at the Dance Theater (HGSS)
     {
         .iv = 0,
-        .lvl = 49,
-        .species = SPECIES_KOFFING,
-        .moves = {MOVE_MEMENTO, MOVE_HAZE, MOVE_SMOKESCREEN, MOVE_SLUDGE},
+        .lvl = 19,
+        .species = SPECIES_RATTATA,
+        .moves = {MOVE_HYPER_FANG, MOVE_QUICK_ATTACK, MOVE_FOCUS_ENERGY, MOVE_TAIL_WHIP},
     },
     {
         .iv = 0,
-        .lvl = 49,
-        .species = SPECIES_WEEZING,
-        .moves = {MOVE_HAZE, MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_SELF_DESTRUCT},
+        .lvl = 20,
+        .species = SPECIES_ZUBAT,
+        .moves = {MOVE_BITE, MOVE_LEECH_LIFE, MOVE_SUPERSONIC, MOVE_ASTONISH},
+    },
+    {
+        .iv = 0,
+        .lvl = 21,
+        .species = SPECIES_KOFFING,
+        .moves = {MOVE_SLUDGE, MOVE_SMOKESCREEN, MOVE_SMOG, MOVE_SELF_DESTRUCT},
     },
 };
 

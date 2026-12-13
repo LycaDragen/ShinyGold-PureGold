@@ -5,6 +5,7 @@ IlexForest_Interior1_MapScripts::
 @ Pure Gold: the GS Ball event, as in Crystal (pokecrystal IlexForest). KURT (object 29) and CELEBI (object 30) only
 @ appear in the shrine scene; the lass (object 28) is here while the forest is restless (EVENT_ILEX_FOREST_LASS).
 IlexForest_Interior1_OnTransition::
+	call IlexForest_Interior1_EventScript_KimonoTransition
 	setflag FLAG_GOLD_HIDE_ILEX_KURT
 	setflag FLAG_GOLD_HIDE_ILEX_CELEBI
 	setflag FLAG_GOLD_HIDE_ILEX_LASS
@@ -535,4 +536,26 @@ IlexForest_Interior1_Movement_KurtLeavesFromRightSide::
 
 IlexForest_Interior1_EventScript_Sign2::
 	msgbox IlexForest_Interior1_Text_Sign2, MSGBOX_AUTOCLOSE
+	end
+
+IlexForest_Interior1_EventScript_KimonoTransition::
+	setflag FLAG_KIMONO_HIDE_NAOKO
+	goto_if_set FLAG_KIMONO_MET_NAOKO, IlexForest_Interior1_EventScript_KimonoTransitionDone
+	goto_if_unset 0x1061, IlexForest_Interior1_EventScript_KimonoTransitionDone
+	clearflag FLAG_KIMONO_HIDE_NAOKO
+IlexForest_Interior1_EventScript_KimonoTransitionDone::
+	return
+
+IlexForest_Interior1_EventScript_KimonoNaoko::
+	lock
+	faceplayer
+	msgbox IlexForest_Interior1_Text_KimonoNaoko1, MSGBOX_DEFAULT
+	fadescreen FADE_TO_BLACK
+	removeobject 32
+	setflag FLAG_KIMONO_MET_NAOKO
+	setflag FLAG_KIMONO_HIDE_NAOKO
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	msgbox IlexForest_Interior1_Text_KimonoNaoko2, MSGBOX_DEFAULT
+	release
 	end

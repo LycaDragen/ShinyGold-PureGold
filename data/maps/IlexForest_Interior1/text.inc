@@ -104,3 +104,27 @@ IlexForest_Interior1_Text_Sign2::
 
 IlexForest_Interior1_Text_InsertGSBall::
 	.string "{PLAYER} put in the GS BALL.$"
+
+IlexForest_Interior1_Text_KimonoNaoko1::
+	.string "Oh dear... Every tree in this\n"
+	.string "forest looks the same. I've\l"
+	.string "been walking in circles for\l"
+	.string "hours.\p"
+	.string "Wait... Aren't you the TRAINER\n"
+	.string "who chased TEAM ROCKET out of\l"
+	.string "the SLOWPOKE WELL? I saw it\l"
+	.string "all!\p"
+	.string "I'm NAOKO, a KIMONO GIRL.\n"
+	.string "Could you please show me the\l"
+	.string "way out?$"
+
+IlexForest_Interior1_Text_KimonoNaoko2::
+	.string "{PLAYER} led NAOKO to the edge\n"
+	.string "of the forest.\p"
+	.string "NAOKO: Thank you so much! My\n"
+	.string "ESPEON and I will never forget\l"
+	.string "it.\p"
+	.string "If you come to ECRUTEAK,\n"
+	.string "please visit our DANCE\l"
+	.string "THEATER!$"
+

@@ -1,4 +1,5 @@
 VioletCity_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, VioletCity_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, VioletCity_OnFrame
 	.byte 0
 
@@ -260,5 +261,32 @@ VioletCity_EventScript_Sign5::
 	call_if_unset 0x1027, Route35_EventScript_Sign4_1
 	setvar 0x700B, 2
 	call_if_eq VAR_FACING, 2, Route35_EventScript_Sign4_2
+	release
+	end
+
+VioletCity_OnTransition::
+	call VioletCity_EventScript_KimonoTransition
+	end
+
+VioletCity_EventScript_KimonoTransition::
+	setflag FLAG_KIMONO_HIDE_ZUKI
+	goto_if_set FLAG_KIMONO_MET_ZUKI, VioletCity_EventScript_KimonoTransitionDone
+	goto_if_unset 0x1044, VioletCity_EventScript_KimonoTransitionDone
+	clearflag FLAG_KIMONO_HIDE_ZUKI
+VioletCity_EventScript_KimonoTransitionDone::
+	return
+
+VioletCity_EventScript_KimonoZuki::
+	lock
+	faceplayer
+	msgbox VioletCity_Text_KimonoZuki1, MSGBOX_DEFAULT
+	playmoncry SPECIES_UMBREON, 0
+	waitmoncry
+	msgbox VioletCity_Text_KimonoZuki2, MSGBOX_DEFAULT
+	fadescreen FADE_TO_BLACK
+	removeobject 12
+	setflag FLAG_KIMONO_MET_ZUKI
+	setflag FLAG_KIMONO_HIDE_ZUKI
+	fadescreen FADE_FROM_BLACK
 	release
 	end

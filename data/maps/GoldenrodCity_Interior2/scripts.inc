@@ -1,4 +1,5 @@
 GoldenrodCity_Interior2_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_Interior2_OnTransition
 	.byte 0
 
 GoldenrodCity_Interior2_EventScript_SuperNerdEric::
@@ -188,5 +189,31 @@ GoldenrodCity_Interior2_EventScript_Trigger::
 	end
 
 GoldenrodCity_Interior2_EventScript_Trigger_1::
+	release
+	end
+
+GoldenrodCity_Interior2_OnTransition::
+	call GoldenrodCity_Interior2_EventScript_KimonoTransition
+	end
+
+GoldenrodCity_Interior2_EventScript_KimonoTransition::
+	setflag FLAG_KIMONO_HIDE_KUNI
+	goto_if_unset 0x10BE, GoldenrodCity_Interior2_EventScript_KimonoTransitionDone
+	goto_if_set 0x10BC, GoldenrodCity_Interior2_EventScript_KimonoTransitionDone
+	clearflag FLAG_KIMONO_HIDE_KUNI
+GoldenrodCity_Interior2_EventScript_KimonoTransitionDone::
+	return
+
+GoldenrodCity_Interior2_EventScript_KimonoKuni::
+	lock
+	faceplayer
+	goto_if_set FLAG_KIMONO_MET_KUNI, GoldenrodCity_Interior2_EventScript_KimonoKuniAgain
+	msgbox GoldenrodCity_Interior2_Text_KimonoKuni1, MSGBOX_DEFAULT
+	setflag FLAG_KIMONO_MET_KUNI
+	release
+	end
+
+GoldenrodCity_Interior2_EventScript_KimonoKuniAgain::
+	msgbox GoldenrodCity_Interior2_Text_KimonoKuni2, MSGBOX_DEFAULT
 	release
 	end

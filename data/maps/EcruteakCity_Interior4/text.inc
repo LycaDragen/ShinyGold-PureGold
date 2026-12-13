@@ -109,3 +109,45 @@ EcruteakCity_Interior4_Text_KimonoGirlMiki::
 	.string "I can keep dancing because there are\n"
 	.string "people who enjoy what I do.\p"
 	.string "My POKéMON keep my spirits up too.$"
+
+EcruteakCity_Interior4_Text_TheaterGrunt1::
+	.string "Quit stalling and hand over\n"
+	.string "that FLAREON, girlie!\p"
+	.string "...Huh? What do you want, kid?\n"
+	.string "Beat it!$"
+
+EcruteakCity_Interior4_Text_TheaterGruntIntro::
+	.string "You wanna mess with TEAM\n"
+	.string "ROCKET? Fine, I'll teach you a\l"
+	.string "lesson!$"
+
+EcruteakCity_Interior4_Text_TheaterGruntDefeat::
+	.string "Wh-what?! How did I lose?$"
+
+EcruteakCity_Interior4_Text_TheaterGrunt2::
+	.string "Tch! Forget this! I'm outta\n"
+	.string "here!$"
+
+EcruteakCity_Interior4_Text_KimonoMikiThanks::
+	.string "MIKI: Thank you so much! That\n"
+	.string "man wanted to take my\l"
+	.string "FLAREON...\p"
+	.string "I'm MIKI, a KIMONO GIRL. I'll\n"
+	.string "never forget what you did for\l"
+	.string "us.$"
+
+EcruteakCity_Interior4_Text_GentlemanReward::
+	.string "Lad, you chased off that TEAM\n"
+	.string "ROCKET hoodlum and saved MIKI!\p"
+	.string "The way you battled was like\n"
+	.string "watching a dance. Please, take\l"
+	.string "this as my thanks!$"
+
+EcruteakCity_Interior4_Text_GentlemanHelp::
+	.string "Oh no! A TEAM ROCKET hoodlum\n"
+	.string "is bothering MIKI on the\l"
+	.string "stage!\p"
+	.string "I'd step in myself, but my\n"
+	.string "POKéMON would never win...\l"
+	.string "Someone please help her!$"
+

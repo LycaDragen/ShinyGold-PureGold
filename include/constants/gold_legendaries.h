@@ -33,4 +33,17 @@
 // Steps walked while Kurt checks the GS Ball (its own counter, so it never shares the Apricorn ball timer).
 #define VAR_GOLD_GS_BALL_STEPS                  0x45C1
 
+// Kimono Girls around Johto, as in HeartGold/SoulSilver (Pure Gold v24). HIDE_* are object hide flags that the
+// map scripts set or clear on every map load; MET_* remember each scene.
+#define FLAG_KIMONO_HIDE_ZUKI                   0x1C90  // Violet City: Zuki, after the Mystery Egg
+#define FLAG_KIMONO_MET_ZUKI                    0x1C91
+#define FLAG_KIMONO_HIDE_NAOKO                  0x1C92  // Ilex Forest: Naoko lost, after the Slowpoke Well
+#define FLAG_KIMONO_MET_NAOKO                   0x1C93
+#define FLAG_KIMONO_HIDE_THEATER_GRUNT          0x1C94  // Dance Theater: grunt bothering Miki
+#define FLAG_KIMONO_SAVED_MIKI                  0x1C95  // grunt beaten; the gentleman gives HM03 (flag 0x10A9)
+#define FLAG_KIMONO_HIDE_KUNI                   0x1C96  // Goldenrod Underground: Kuni, during the Radio Tower takeover
+#define FLAG_KIMONO_MET_KUNI                    0x1C97
+#define FLAG_KIMONO_HIDE_SAYO                   0x1C98  // Ice Path: Sayo on the ice, after the Dragon's Den trial
+#define FLAG_KIMONO_MET_SAYO                    0x1C99
+
 #endif // GUARD_CONSTANTS_GOLD_LEGENDARIES_H

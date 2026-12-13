@@ -569,6 +569,7 @@ gStdScriptsEnd::
 	.include "data/maps/SaffronCity/text.inc"
 	.include "data/maps/PalletTown/text.inc"
 	.include "data/maps/VioletCity/text.inc"
+	.include "data/maps/IcePath_Cave1/text.inc"
 	.include "data/maps/AzaleaTown/text.inc"
 	.include "data/maps/GoldenrodCity/text.inc"
 	.include "data/maps/EcruteakCity/text.inc"

@@ -1,5 +1,5 @@
 EcruteakCity_Interior4_MapScripts::
-	@ ShinyGold: map script header pointer was NULL
+	map_script MAP_SCRIPT_ON_TRANSITION, EcruteakCity_Interior4_OnTransition
 	.byte 0
 
 EcruteakCity_Interior4_EventScript_Rocker::
@@ -7,39 +7,11 @@ EcruteakCity_Interior4_EventScript_Rocker::
 	end
 
 EcruteakCity_Interior4_EventScript_Gentleman::
-	call_if_set 0x10A4, EcruteakCity_Interior4_EventScript_Gentleman_1
-	msgbox EcruteakCity_Interior4_Text_Gentleman_1, MSGBOX_NPC
+	goto_if_set 0x10A9, EcruteakCity_Interior4_EventScript_GentlemanDone
+	msgbox EcruteakCity_Interior4_Text_GentlemanHelp, MSGBOX_NPC
 	end
 
-EcruteakCity_Interior4_EventScript_Gentleman_1::
-	call_if_set 0x10A5, EcruteakCity_Interior4_EventScript_Gentleman_2
-	msgbox EcruteakCity_Interior4_Text_Gentleman_1, MSGBOX_NPC
-	end
-
-EcruteakCity_Interior4_EventScript_Gentleman_2::
-	call_if_set 0x10A6, EcruteakCity_Interior4_EventScript_Gentleman_3
-	msgbox EcruteakCity_Interior4_Text_Gentleman_1, MSGBOX_NPC
-	end
-
-EcruteakCity_Interior4_EventScript_Gentleman_3::
-	call_if_set 0x10A7, EcruteakCity_Interior4_EventScript_Gentleman_4
-	msgbox EcruteakCity_Interior4_Text_Gentleman_1, MSGBOX_NPC
-	end
-
-EcruteakCity_Interior4_EventScript_Gentleman_4::
-	call_if_set 0x10A8, EcruteakCity_Interior4_EventScript_Gentleman_5
-	msgbox EcruteakCity_Interior4_Text_Gentleman_1, MSGBOX_NPC
-	end
-
-EcruteakCity_Interior4_EventScript_Gentleman_5::
-	call_if_set 0x10A9, EcruteakCity_Interior4_EventScript_Gentleman_6
-	msgbox EcruteakCity_Interior4_Text_Gentleman_2, MSGBOX_NPC
-	giveitem ITEM_HM03
-	msgbox EcruteakCity_Interior4_Text_Gentleman_3, MSGBOX_NPC
-	setflag 0x10A9
-	end
-
-EcruteakCity_Interior4_EventScript_Gentleman_6::
+EcruteakCity_Interior4_EventScript_GentlemanDone::
 	msgbox EcruteakCity_Interior4_Text_Gentleman_4, MSGBOX_NPC
 	end
 
@@ -81,4 +53,43 @@ EcruteakCity_Interior4_EventScript_KimonoGirlMiki::
 	setflag 0x10A8
 	trainerbattle_single TRAINER_KIMONO_GIRL_MIKI, EcruteakCity_Interior4_Text_KimonoGirlMikiIntro, EcruteakCity_Interior4_Text_KimonoGirlMikiDefeat
 	msgbox EcruteakCity_Interior4_Text_KimonoGirlMiki, MSGBOX_AUTOCLOSE
+	end
+
+EcruteakCity_Interior4_OnTransition::
+	call EcruteakCity_Interior4_EventScript_KimonoTransition
+	end
+
+EcruteakCity_Interior4_EventScript_KimonoTransition::
+	clearflag FLAG_KIMONO_HIDE_THEATER_GRUNT
+	goto_if_set FLAG_KIMONO_SAVED_MIKI, EcruteakCity_Interior4_EventScript_KimonoHideGrunt
+	goto_if_set 0x10A9, EcruteakCity_Interior4_EventScript_KimonoHideGrunt
+	return
+EcruteakCity_Interior4_EventScript_KimonoHideGrunt::
+	setflag FLAG_KIMONO_HIDE_THEATER_GRUNT
+	return
+
+EcruteakCity_Interior4_EventScript_TheaterGrunt::
+	lock
+	faceplayer
+	msgbox EcruteakCity_Interior4_Text_TheaterGrunt1, MSGBOX_DEFAULT
+	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_41, EcruteakCity_Interior4_Text_TheaterGruntIntro, EcruteakCity_Interior4_Text_TheaterGruntDefeat, EcruteakCity_Interior4_EventScript_TheaterGruntDefeated
+	release
+	end
+
+EcruteakCity_Interior4_EventScript_TheaterGruntDefeated::
+	lock
+	msgbox EcruteakCity_Interior4_Text_TheaterGrunt2, MSGBOX_DEFAULT
+	fadescreen FADE_TO_BLACK
+	removeobject 10
+	setflag FLAG_KIMONO_HIDE_THEATER_GRUNT
+	setflag FLAG_KIMONO_SAVED_MIKI
+	fadescreen FADE_FROM_BLACK
+	msgbox EcruteakCity_Interior4_Text_KimonoMikiThanks, MSGBOX_DEFAULT
+	goto_if_set 0x10A9, EcruteakCity_Interior4_EventScript_TheaterGruntEnd
+	msgbox EcruteakCity_Interior4_Text_GentlemanReward, MSGBOX_DEFAULT
+	giveitem ITEM_HM03
+	msgbox EcruteakCity_Interior4_Text_Gentleman_3, MSGBOX_DEFAULT
+	setflag 0x10A9
+EcruteakCity_Interior4_EventScript_TheaterGruntEnd::
+	release
 	end

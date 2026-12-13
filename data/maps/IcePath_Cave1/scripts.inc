@@ -3,6 +3,7 @@ IcePath_Cave1_MapScripts::
 	.byte 0
 
 IcePath_Cave1_OnTransition::
+	call IcePath_Cave1_EventScript_KimonoTransition
 	setworldmapflag FLAG_WORLD_MAP_SIX_ISLAND_DOTTED_HOLE_1F
 	end
 
@@ -36,5 +37,27 @@ IcePath_Cave1_EventScript_Trigger1::
 	end
 
 IcePath_Cave1_EventScript_Trigger1_1::
+	release
+	end
+
+IcePath_Cave1_EventScript_KimonoTransition::
+	setflag FLAG_KIMONO_HIDE_SAYO
+	goto_if_set FLAG_KIMONO_MET_SAYO, IcePath_Cave1_EventScript_KimonoTransitionDone
+	goto_if_unset FLAG_BADGE07_GET, IcePath_Cave1_EventScript_KimonoTransitionDone
+	clearflag FLAG_KIMONO_HIDE_SAYO
+IcePath_Cave1_EventScript_KimonoTransitionDone::
+	return
+
+IcePath_Cave1_EventScript_KimonoSayo::
+	lock
+	faceplayer
+	msgbox IcePath_Cave1_Text_KimonoSayo1, MSGBOX_DEFAULT
+	fadescreen FADE_TO_BLACK
+	removeobject 5
+	setflag FLAG_KIMONO_MET_SAYO
+	setflag FLAG_KIMONO_HIDE_SAYO
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	msgbox IcePath_Cave1_Text_KimonoSayo2, MSGBOX_DEFAULT
 	release
 	end
