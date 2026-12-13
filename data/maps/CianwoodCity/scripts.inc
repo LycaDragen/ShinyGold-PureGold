@@ -95,6 +95,11 @@ CianwoodCity_OnTransition::
 
 CianwoodCity_EventScript_KimonoTransition::
 	setflag FLAG_EUSINE_HIDE_CIANWOOD
+	setflag FLAG_EUSINE_HIDE_CIANWOOD_SUICUNE
+	goto_if_unset 0x10AC, CianwoodCity_EventScript_SuicuneHidden
+	goto_if_ne VAR_EUSINE_CIANWOOD, 0, CianwoodCity_EventScript_SuicuneHidden
+	clearflag FLAG_EUSINE_HIDE_CIANWOOD_SUICUNE
+CianwoodCity_EventScript_SuicuneHidden::
 	return
 
 CianwoodCity_EventScript_EusineNothing::
@@ -104,11 +109,6 @@ CianwoodCity_EventScript_SuicuneScene::
 	goto_if_unset 0x10AC, CianwoodCity_EventScript_EusineNothing
 	lockall
 	getplayerxy VAR_0x8004, VAR_0x8005
-	copyvar VAR_0x8006, VAR_0x8005
-	subvar VAR_0x8006, 3
-	setobjectxyperm 14, VAR_0x8004, VAR_0x8006
-	clearflag FLAG_EUSINE_HIDE_CIANWOOD
-	addobject 14
 	applymovement LOCALID_PLAYER, CianwoodCity_Movement_FaceUp
 	waitmovement 0
 	playmoncry SPECIES_SUICUNE, 0
@@ -120,13 +120,15 @@ CianwoodCity_EventScript_SuicuneScene::
 	waitmovement 0
 	removeobject 14
 	delay 40
-	copyvar VAR_0x8007, VAR_0x8004
-	subvar VAR_0x8007, 3
-	setobjectxyperm 15, VAR_0x8007, VAR_0x8005
+	setflag FLAG_EUSINE_HIDE_CIANWOOD_SUICUNE
+	copyvar VAR_0x8007, VAR_0x8005
+	addvar VAR_0x8007, 3
+	setobjectxyperm 15, VAR_0x8004, VAR_0x8007
+	clearflag FLAG_EUSINE_HIDE_CIANWOOD
 	addobject 15
 	applymovement 15, CianwoodCity_Movement_EusineCome
 	waitmovement 0
-	applymovement LOCALID_PLAYER, CianwoodCity_Movement_FaceLeft
+	applymovement LOCALID_PLAYER, CianwoodCity_Movement_FaceDown
 	waitmovement 0
 	msgbox CianwoodCity_Text_EusineIntro, MSGBOX_DEFAULT
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_37, CianwoodCity_Text_EusineBattleIntro, CianwoodCity_Text_EusineDefeat, CianwoodCity_EventScript_EusineDefeated
@@ -148,8 +150,8 @@ CianwoodCity_Movement_FaceUp::
 	face_up
 	step_end
 
-CianwoodCity_Movement_FaceLeft::
-	face_left
+CianwoodCity_Movement_FaceDown::
+	face_down
 	step_end
 
 CianwoodCity_Movement_SuicuneLook::
@@ -157,6 +159,7 @@ CianwoodCity_Movement_SuicuneLook::
 	step_end
 
 CianwoodCity_Movement_SuicuneFlee::
+	jump_2_right
 	jump_2_up
 	jump_2_up
 	jump_2_up
@@ -164,13 +167,13 @@ CianwoodCity_Movement_SuicuneFlee::
 	step_end
 
 CianwoodCity_Movement_EusineCome::
-	walk_fast_right
-	walk_fast_right
+	walk_up
+	walk_up
 	step_end
 
 CianwoodCity_Movement_EusineLeave::
-	walk_left
-	walk_left
-	walk_left
-	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_down
 	step_end
