@@ -227,6 +227,28 @@ static bool8 UnlockedTanobyOrAreNotInTanoby(void)
     return FALSE;
 }
 
+// Pure Gold: 1 in 100 wild Pokemon is shiny. The personality is built so the Pokemon is shiny by the normal
+// rule (shiny value below SHINY_ODDS with the player's ID), so it stays shiny when traded to the original games.
+#define PUREGOLD_SHINY_CHANCE 100
+
+static u32 GenerateShinyPersonalityWithNature(u8 nature)
+{
+    u32 otId = gSaveBlock2Ptr->playerTrainerId[0]
+             | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
+             | (gSaveBlock2Ptr->playerTrainerId[2] << 16)
+             | (gSaveBlock2Ptr->playerTrainerId[3] << 24);
+    u32 personality;
+    u16 low, high;
+
+    do
+    {
+        low = Random();
+        high = (HIHALF(otId) ^ LOHALF(otId) ^ low) ^ (Random() % SHINY_ODDS);
+        personality = (high << 16) | low;
+    } while (personality % NUM_NATURES != nature);
+    return personality;
+}
+
 static void GenerateWildMon(u16 species, u8 level, u8 slot)
 {
     u32 personality;
@@ -234,7 +256,11 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
     ZeroEnemyPartyMons();
     if (species != SPECIES_UNOWN)
     {
-        CreateMonWithNature(&gEnemyParty[0], species, level, USE_RANDOM_IVS, Random() % NUM_NATURES);
+        u8 nature = Random() % NUM_NATURES;
+        if (Random() % PUREGOLD_SHINY_CHANCE == 0)
+            CreateMon(&gEnemyParty[0], species, level, USE_RANDOM_IVS, TRUE, GenerateShinyPersonalityWithNature(nature), OT_ID_PLAYER_ID, 0);
+        else
+            CreateMonWithNature(&gEnemyParty[0], species, level, USE_RANDOM_IVS, nature);
     }
     else
     {
