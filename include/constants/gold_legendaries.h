@@ -47,4 +47,9 @@
 #define FLAG_KIMONO_MET_SAYO                    0x1C99
 #define FLAG_KIMONO_HIDE_THEATER_GIRLS          0x1C9A  // Dance Theater: Naoko, Sayo, Zuki and Kuni, until the player has met all five
 
+// Eusine and Morty at the Burned Tower, as in HeartGold/SoulSilver (Pure Gold v24).
+#define FLAG_EUSINE_HIDE_TOWER_1F               0x1C9B  // Burned Tower 1F: Morty and Eusine, until the beasts flee (0x10AC)
+#define FLAG_EUSINE_HIDE_GYM_MORTY              0x1C9C  // Ecruteak Gym: Morty is away at the tower until the beasts flee
+#define FLAG_EUSINE_HIDE_TOWER_B1F              0x1C9D  // Burned Tower B1F: Eusine, only during the scene
+
 #endif // GUARD_CONSTANTS_GOLD_LEGENDARIES_H

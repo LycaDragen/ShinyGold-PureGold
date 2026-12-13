@@ -109,3 +109,12 @@ EcruteakCity_Interior5_Text_Sign1_3::
 	.string "LEADER: MORTY\p"
 	.string "WINNING TRAINERS:\n"
 	.string "{PLAYER}$"
+
+EcruteakCity_Interior5_Text_GymGuyMortyAway::
+	.string "Yo, CHAMP in the making! Bad\n"
+	.string "timing... MORTY isn't here\l"
+	.string "right now.\p"
+	.string "He went to the BURNED TOWER\n"
+	.string "with a friend of his. Why\l"
+	.string "don't you go and take a look?$"
+

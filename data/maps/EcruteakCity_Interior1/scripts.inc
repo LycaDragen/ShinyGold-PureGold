@@ -1,5 +1,5 @@
 EcruteakCity_Interior1_MapScripts::
-	@ ShinyGold: map script header pointer was NULL
+	map_script MAP_SCRIPT_ON_TRANSITION, EcruteakCity_Interior1_OnTransition
 	.byte 0
 
 EcruteakCity_Interior1_EventScript_RsBrendan::
@@ -126,3 +126,22 @@ EcruteakCity_Interior1_Movement_Trigger3::
 	walk_up
 	face_up
 	step_end
+
+EcruteakCity_Interior1_OnTransition::
+	call EcruteakCity_Interior1_EventScript_KimonoTransition
+	end
+
+EcruteakCity_Interior1_EventScript_KimonoTransition::
+	clearflag FLAG_EUSINE_HIDE_TOWER_1F
+	goto_if_unset 0x10AC, EcruteakCity_Interior1_EventScript_EusineDone
+	setflag FLAG_EUSINE_HIDE_TOWER_1F
+EcruteakCity_Interior1_EventScript_EusineDone::
+	return
+
+EcruteakCity_Interior1_EventScript_TowerEusine::
+	msgbox EcruteakCity_Interior1_Text_TowerEusine, MSGBOX_NPC
+	end
+
+EcruteakCity_Interior1_EventScript_TowerMorty::
+	msgbox EcruteakCity_Interior1_Text_TowerMorty, MSGBOX_NPC
+	end

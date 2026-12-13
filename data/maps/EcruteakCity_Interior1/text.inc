@@ -49,3 +49,28 @@ EcruteakCity_Interior1_Text_FirebreatherDickDefeat::
 EcruteakCity_Interior1_Text_FirebreatherDick::
 	.string "I was so into my training that I\n"
 	.string "fell down this hole.$"
+
+EcruteakCity_Interior1_Text_TowerEusine::
+	.string "My name is EUSINE. I'm on the\n"
+	.string "trail of a POKéMON called\l"
+	.string "SUICUNE.\p"
+	.string "They say three legendary\n"
+	.string "POKéMON rest beneath this\l"
+	.string "tower... and SUICUNE is one of\l"
+	.string "them!\p"
+	.string "But if I get any closer, it'll\n"
+	.string "run away. All I can do is\l"
+	.string "watch from up here...$"
+
+EcruteakCity_Interior1_Text_TowerMorty::
+	.string "I'm MORTY, the GYM LEADER of\n"
+	.string "ECRUTEAK CITY.\p"
+	.string "My friend EUSINE is chasing\n"
+	.string "SUICUNE, so I came to help him\l"
+	.string "with his research.\p"
+	.string "As the GYM LEADER, I want to\n"
+	.string "understand the legends of this\l"
+	.string "city too.\p"
+	.string "If you want to battle me, come\n"
+	.string "and see me at the GYM later.$"
+

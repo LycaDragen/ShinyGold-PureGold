@@ -1,8 +1,9 @@
 EcruteakCity_Interior5_MapScripts::
-	@ ShinyGold: map script header pointer was NULL
+	map_script MAP_SCRIPT_ON_TRANSITION, EcruteakCity_Interior5_OnTransition
 	.byte 0
 
 EcruteakCity_Interior5_EventScript_GymGuy::
+	goto_if_set FLAG_EUSINE_HIDE_GYM_MORTY, EcruteakCity_Interior5_EventScript_GymGuyMortyAway
 	call_if_set FLAG_BADGE05_GET, EcruteakCity_Interior5_EventScript_GymGuy_1
 	msgbox EcruteakCity_Interior5_Text_GymGuy_1, MSGBOX_NPC
 	end
@@ -54,4 +55,20 @@ EcruteakCity_Interior5_EventScript_Sign1::
 
 EcruteakCity_Interior5_EventScript_Sign1_2::
 	msgbox EcruteakCity_Interior5_Text_Sign1_3, MSGBOX_NPC
+	end
+
+EcruteakCity_Interior5_OnTransition::
+	call EcruteakCity_Interior5_EventScript_KimonoTransition
+	end
+
+EcruteakCity_Interior5_EventScript_KimonoTransition::
+	clearflag FLAG_EUSINE_HIDE_GYM_MORTY
+	goto_if_set 0x10AC, EcruteakCity_Interior5_EventScript_EusineDone
+	goto_if_set FLAG_BADGE05_GET, EcruteakCity_Interior5_EventScript_EusineDone
+	setflag FLAG_EUSINE_HIDE_GYM_MORTY
+EcruteakCity_Interior5_EventScript_EusineDone::
+	return
+
+EcruteakCity_Interior5_EventScript_GymGuyMortyAway::
+	msgbox EcruteakCity_Interior5_Text_GymGuyMortyAway, MSGBOX_NPC
 	end
