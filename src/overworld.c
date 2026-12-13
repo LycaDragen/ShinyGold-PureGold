@@ -1043,7 +1043,7 @@ void Overworld_PlaySpecialMapMusic(void)
 
     music = GetCurrLocationDefaultMusic();
 
-    if (gSaveBlock1Ptr->savedMusic)
+    if (gSaveBlock1Ptr->savedMusic && gSaveBlock1Ptr->savedMusic != MUS_CYCLING) // Pure Gold: ignore a bike theme saved by older versions
         music = gSaveBlock1Ptr->savedMusic;
     else if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING) && Overworld_MusicCanOverrideMapMusic(MUS_SURF))
         music = MUS_SURF;
@@ -1199,6 +1199,8 @@ static void ChooseAmbientCrySpecies(void)
 
 bool32 Overworld_MusicCanOverrideMapMusic(u16 music)
 {
+    if (music == MUS_CYCLING)
+        return FALSE; // Pure Gold: no bike theme, the map music keeps playing
     if (music == MUS_CYCLING || music == MUS_SURF)
     {
         if (gMapHeader.regionMapSectionId == MAPSEC_KANTO_VICTORY_ROAD || gMapHeader.regionMapSectionId == MAPSEC_ROUTE_23 || gMapHeader.regionMapSectionId == MAPSEC_INDIGO_PLATEAU)
