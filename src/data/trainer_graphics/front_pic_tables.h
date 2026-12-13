@@ -361,7 +361,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(RS_SWIMMER_F, gTrainerPalette_RSSwimmerF),
     TRAINER_PAL(RS_PICNICKER, gTrainerPalette_RSPicnicker),
     TRAINER_PAL(RS_TWINS, gTrainerPalette_RSTwins),
-    TRAINER_PAL(RS_SAILOR, gTrainerPalette_EliteFourLorelei), // ShinyGold: shares another palette (was gTrainerPalette_RSSailor)
+    TRAINER_PAL(RS_SAILOR, gTrainerPalette_RSSailor), // ShinyGold: Clair
     TRAINER_PAL(COLLECTOR, gTrainerPalette_Collector),
     TRAINER_PAL(WALLY, gTrainerPalette_Wally),
     TRAINER_PAL(RS_BRENDAN_1, gTrainerPalette_RSBrendan1),
