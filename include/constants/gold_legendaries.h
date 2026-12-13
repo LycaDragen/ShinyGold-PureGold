@@ -52,4 +52,8 @@
 #define FLAG_EUSINE_HIDE_GYM_MORTY              0x1C9C  // Ecruteak Gym: Morty is away at the tower until the beasts flee
 #define FLAG_EUSINE_HIDE_TOWER_B1F              0x1C9D  // Burned Tower B1F: Eusine, only during the scene
 
+#define FLAG_EUSINE_HIDE_CIANWOOD               0x1C9E  // Cianwood City: Suicune and Eusine, only during the scene
+// VAR_EUSINE_CIANWOOD: 0 = the Suicune scene and Eusine battle in Cianwood City have not happened yet, 1 = done.
+#define VAR_EUSINE_CIANWOOD                     0x45C2
+
 #endif // GUARD_CONSTANTS_GOLD_LEGENDARIES_H

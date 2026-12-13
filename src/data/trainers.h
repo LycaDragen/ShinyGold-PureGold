@@ -5673,15 +5673,15 @@ const struct Trainer gTrainers[] = {
         .party = ITEM_CUSTOM_MOVES(sParty_LeaderErika2),
     },
 
-    [TRAINER_TEAM_ROCKET_GRUNT_37] = {
-        .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-        .encounterMusic_gender = F_TRAINER_FEMALE | TRAINER_ENCOUNTER_MUSIC_TWINS,
-        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-        .trainerName = _("GRUNT"),  // ShinyGold fix: was "GRUNT      " (removed stray trailing characters)
+    [TRAINER_TEAM_ROCKET_GRUNT_37] = { // Pure Gold: EUSINE (Cianwood City, HGSS)
+        .trainerClass = TRAINER_CLASS_EXPERT,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
+        .trainerPic = TRAINER_PIC_RS_GENTLEMAN,
+        .trainerName = _("EUSINE"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketGrunt37),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_TeamRocketGrunt37),
     },
 
     [TRAINER_PKMN_TRAINER_JACLYN] = {

@@ -8162,16 +8162,24 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderErika2[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt37[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt37[] = { // Pure Gold: EUSINE, as in HGSS
     {
-        .iv = 0,
-        .lvl = 49,
-        .species = SPECIES_HOUNDOUR,
+        .iv = 100,
+        .lvl = 25,
+        .species = SPECIES_DROWZEE,
+        .moves = {MOVE_HYPNOSIS, MOVE_DISABLE, MOVE_CONFUSION, MOVE_DREAM_EATER},
     },
     {
-        .iv = 0,
-        .lvl = 49,
-        .species = SPECIES_HOUNDOUR,
+        .iv = 100,
+        .lvl = 25,
+        .species = SPECIES_HAUNTER,
+        .moves = {MOVE_HYPNOSIS, MOVE_LICK, MOVE_MEAN_LOOK, MOVE_CURSE},
+    },
+    {
+        .iv = 100,
+        .lvl = 27,
+        .species = SPECIES_ELECTRODE,
+        .moves = {MOVE_SONIC_BOOM, MOVE_ROLLOUT, MOVE_SCREECH, MOVE_THUNDER},
     },
 };
 

@@ -76,3 +76,35 @@ CianwoodCity_Text_Sign3::
 CianwoodCity_Text_Sign4::
 	.string "CIANWOOD CITY PHOTO STUDIO\n"
 	.string "Take a Snapshot as a Keepsake!$"
+
+CianwoodCity_Text_EusineIntro::
+	.string "EUSINE: Did you see that?\n"
+	.string "SUICUNE was right there!\p"
+	.string "Ah, you're the TRAINER from\n"
+	.string "the BURNED TOWER! {PLAYER},\l"
+	.string "isn't it?\p"
+	.string "I've been searching for\n"
+	.string "SUICUNE for ten years, and it\l"
+	.string "keeps slipping away from me...\p"
+	.string "...yet it shows itself to you\n"
+	.string "again and again.\p"
+	.string "I need to know why. Let me see\n"
+	.string "if you're truly worthy of\l"
+	.string "SUICUNE!$"
+
+CianwoodCity_Text_EusineBattleIntro::
+	.string "Here I come, {PLAYER}!$"
+
+CianwoodCity_Text_EusineDefeat::
+	.string "I see... You really are\n"
+	.string "something special.$"
+
+CianwoodCity_Text_EusineAfter::
+	.string "You're strong, {PLAYER}. I\n"
+	.string "think I understand why SUICUNE\l"
+	.string "is interested in you.\p"
+	.string "But I won't give up! I'll be\n"
+	.string "the one who stands face to\l"
+	.string "face with SUICUNE.\p"
+	.string "Until we meet again!$"
+
