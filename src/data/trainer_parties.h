@@ -171,7 +171,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_KimonoGirlNaoko[] = {
     {
         .iv = 0,
         .lvl = 17,
-        .species = SPECIES_FLAREON,
+        .species = SPECIES_ESPEON,
     },
 };
 
@@ -179,7 +179,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_KimonoGirlSayo[] = {
     {
         .iv = 0,
         .lvl = 17,
-        .species = SPECIES_ESPEON,
+        .species = SPECIES_JOLTEON,
     },
 };
 
@@ -243,7 +243,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_KimonoGirlMiki[] = {
     {
         .iv = 0,
         .lvl = 17,
-        .species = SPECIES_JOLTEON,
+        .species = SPECIES_FLAREON,
     },
 };
 
