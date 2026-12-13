@@ -45,5 +45,6 @@
 #define FLAG_KIMONO_MET_KUNI                    0x1C97
 #define FLAG_KIMONO_HIDE_SAYO                   0x1C98  // Ice Path: Sayo on the ice, after the Dragon's Den trial
 #define FLAG_KIMONO_MET_SAYO                    0x1C99
+#define FLAG_KIMONO_HIDE_THEATER_GIRLS          0x1C9A  // Dance Theater: Naoko, Sayo, Zuki and Kuni, until the player has met all five
 
 #endif // GUARD_CONSTANTS_GOLD_LEGENDARIES_H

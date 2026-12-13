@@ -83,7 +83,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EcruteakCity_Interior4_EventScript_KimonoGirlNaoko",
-      "flag": "0"
+      "flag": "FLAG_KIMONO_HIDE_THEATER_GIRLS"
     },
     {
       "type": "object",
@@ -97,7 +97,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EcruteakCity_Interior4_EventScript_KimonoGirlSayo",
-      "flag": "0"
+      "flag": "FLAG_KIMONO_HIDE_THEATER_GIRLS"
     },
     {
       "type": "object",
@@ -111,7 +111,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EcruteakCity_Interior4_EventScript_KimonoGirlZuki",
-      "flag": "0"
+      "flag": "FLAG_KIMONO_HIDE_THEATER_GIRLS"
     },
     {
       "type": "object",
@@ -125,7 +125,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EcruteakCity_Interior4_EventScript_KimonoGirlKuni",
-      "flag": "0"
+      "flag": "FLAG_KIMONO_HIDE_THEATER_GIRLS"
     },
     {
       "type": "object",
