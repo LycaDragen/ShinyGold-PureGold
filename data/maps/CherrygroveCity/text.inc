@@ -89,10 +89,13 @@ CherrygroveCity_Text_Trigger3_1::
 
 CherrygroveCity_Text_Trigger3_2::
 	@ ShinyGold: overlapping data duplicated from 0x08740BC0
-	.string "...\p"
-	.string "My name’s {RIVAL}.\p"
+	.string "...Do you want to know who I am?\p"
 	.string "I’m going to be the world’s\n"
-	.string "greatest POKéMON trainer.$"
+	.string "greatest POKéMON TRAINER.\p"
+	.string "...Huh?\n"
+	.string "Give it back!\p"
+	.string "That’s my TRAINER CARD!\p"
+	.string "Oh no! You saw my name...$"
 
 CherrygroveCity_Text_Trigger3Defeat::
 	.string "Humph. Are you happy you won?$"

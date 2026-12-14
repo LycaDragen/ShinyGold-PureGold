@@ -425,8 +425,9 @@ NewBarkTown_Interior3_Text_Trigger4::
 	.string "long, red hair...\p"
 	.string "What?\p"
 	.string "You battled a trainer like that?\p"
-	.string "Did you happen to get his name?\p"
-	.string "...\p"
+	.string "Did you happen to get his name?$"
+
+NewBarkTown_Interior3_Text_Trigger4_Name::
 	.string "OK! So {RIVAL} was his name.\p"
 	.string "Thanks for helping my investigation!$"
 

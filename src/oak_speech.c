@@ -644,6 +644,8 @@ static const u8 *const sFemaleNameChoices[] =
     gNameChoice_Suzi
 };
 
+static const u8 sText_RivalUnknownName[] = _("???");
+
 static const u8 *const sRivalNameChoices[] =
 {
 #if defined(FIRERED)
@@ -1529,7 +1531,12 @@ static void Task_OakSpeech_FadeOutPlayerPic(u8 taskId)
         if (tTimer != 0)
             tTimer--;
         else
-            gTasks[taskId].func = Task_OakSpeech_FadeInRivalPic;
+        {
+            // Pure Gold: as in Gold/HeartGold the rival is not named here; his name is "???" until the
+            // policeman in ELM's LAB asks for it
+            StringCopy(gSaveBlock1Ptr->rivalName, sText_RivalUnknownName);
+            gTasks[taskId].func = Task_OakSpeech_ReshowPlayersPic;
+        }
     }
 }
 

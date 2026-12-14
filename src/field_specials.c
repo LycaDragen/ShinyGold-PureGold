@@ -1517,6 +1517,21 @@ static void ChangePokemonNickname_CB(void)
     CB2_ReturnToFieldContinueScriptPlayMapMusic();
 }
 
+// Pure Gold: the policeman in ELM's LAB asks for the rival's name (as in Gold/HeartGold)
+static void NameRival_CB(void)
+{
+    static const u8 sDefaultRivalName[] = _("SILVER");
+    if (gSaveBlock1Ptr->rivalName[0] == EOS)
+        StringCopy(gSaveBlock1Ptr->rivalName, sDefaultRivalName);
+    CB2_ReturnToFieldContinueScriptPlayMapMusic();
+}
+
+void NameRival(void)
+{
+    gSaveBlock1Ptr->rivalName[0] = EOS;
+    DoNamingScreen(NAMING_SCREEN_RIVAL, gSaveBlock1Ptr->rivalName, 0, 0, 0, NameRival_CB);
+}
+
 void BufferMonNickname(void)
 {
     GetMonData(&gPlayerParty[gSpecialVar_0x8004], MON_DATA_NICKNAME, gStringVar1);
