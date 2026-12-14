@@ -956,6 +956,8 @@ NewBarkTown_Interior3_EventScript_Trigger4::
 	fadescreen FADE_TO_BLACK
 	special NameRival
 	waitstate
+	applymovement 11, NewBarkTown_Interior3_Movement_Trigger4_2
+	waitmovement 0
 	msgbox NewBarkTown_Interior3_Text_Trigger4_Name, MSGBOX_DEFAULT
 	applymovement 11, NewBarkTown_Interior3_Movement_Trigger4_3
 	delay 144
@@ -969,7 +971,6 @@ NewBarkTown_Interior3_EventScript_Trigger4_1::
 
 NewBarkTown_Interior3_Movement_Trigger4_1::
 	walk_right
-	walk_up
 	walk_up
 	walk_up
 	walk_up
@@ -1009,6 +1010,8 @@ NewBarkTown_Interior3_EventScript_Trigger5::
 	fadescreen FADE_TO_BLACK
 	special NameRival
 	waitstate
+	applymovement 11, NewBarkTown_Interior3_Movement_Trigger4_2
+	waitmovement 0
 	msgbox NewBarkTown_Interior3_Text_Trigger4_Name, MSGBOX_DEFAULT
 	applymovement 11, NewBarkTown_Interior3_Movement_Trigger4_3
 	delay 144
@@ -1017,7 +1020,6 @@ NewBarkTown_Interior3_EventScript_Trigger5::
 	end
 
 NewBarkTown_Interior3_Movement_Trigger5::
-	walk_up
 	walk_up
 	walk_up
 	walk_up
@@ -1037,6 +1039,8 @@ NewBarkTown_Interior3_EventScript_Trigger6::
 	fadescreen FADE_TO_BLACK
 	special NameRival
 	waitstate
+	applymovement 11, NewBarkTown_Interior3_Movement_Trigger4_2
+	waitmovement 0
 	msgbox NewBarkTown_Interior3_Text_Trigger4_Name, MSGBOX_DEFAULT
 	applymovement 11, NewBarkTown_Interior3_Movement_Trigger4_3
 	delay 144
@@ -1046,7 +1050,6 @@ NewBarkTown_Interior3_EventScript_Trigger6::
 
 NewBarkTown_Interior3_Movement_Trigger6::
 	walk_left
-	walk_up
 	walk_up
 	walk_up
 	walk_up
