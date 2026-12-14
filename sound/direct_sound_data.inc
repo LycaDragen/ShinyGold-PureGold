@@ -1935,6 +1935,10 @@ DirectSoundWaveData_pgsf_15_28_0_0:: @ Rock Tom
 	.incbin "sound/direct_sound_samples/pgsf_15_28_0_0.bin"
 
 	.align 2
+DirectSoundWaveData_pgsf_16_60_0_0:: @ Sample @0x6dfca4
+	.incbin "sound/direct_sound_samples/pgsf_16_60_0_0.bin"
+
+	.align 2
 DirectSoundWaveData_pgsf_26_84_0_22:: @ Strings (high)
 	.incbin "sound/direct_sound_samples/pgsf_26_84_0_22.bin"
 
