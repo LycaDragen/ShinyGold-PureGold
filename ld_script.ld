@@ -976,6 +976,7 @@ SECTIONS {
         sound/songs/midi/mus_hg_kimono_dance.o(.rodata);
         sound/songs/midi/mus_hg_ho_oh_appear.o(.rodata);
         sound/songs/midi/mus_hg_vs_ho_oh.o(.rodata);
+        sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 
     lib_rodata :

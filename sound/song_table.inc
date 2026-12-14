@@ -350,6 +350,7 @@ gSongTable::
 	song mus_hg_kimono_dance, 0, 0
 	song mus_hg_ho_oh_appear, 0, 0
 	song mus_hg_vs_ho_oh, 0, 0
+	song mus_hg_vs_rocket, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

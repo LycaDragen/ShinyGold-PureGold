@@ -5895,6 +5895,11 @@ static u16 GetBattleBGM(void)
         // Pure Gold: Silver's first battle (Cherrygrove) uses a "PKMN TRAINER ???" slot
         if (gTrainerBattleOpponent_A >= TRAINER_PKMN_TRAINER_326 && gTrainerBattleOpponent_A <= TRAINER_PKMN_TRAINER_328)
             return MUS_HG_VS_RIVAL;
+        // Pure Gold: HGSS Team Rocket battle theme for every Rocket (grunts, executives, PROTON)
+        if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_TEAM_ROCKET
+         || gTrainers[gTrainerBattleOpponent_A].trainerPic == TRAINER_PIC_ROCKET_GRUNT_M
+         || gTrainers[gTrainerBattleOpponent_A].trainerPic == TRAINER_PIC_ROCKET_GRUNT_F)
+            return MUS_HG_VS_ROCKET;
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION: // Silver (displayed as "RIVAL")
