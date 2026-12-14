@@ -279,6 +279,7 @@ VioletCity_EventScript_KimonoTransitionDone::
 VioletCity_EventScript_KimonoZuki::
 	lock
 	faceplayer
+	playbgm MUS_HG_ENCOUNTER_KIMONO, 0 @ Pure Gold: HGSS Kimono Girl encounter theme
 	msgbox VioletCity_Text_KimonoZuki1, MSGBOX_DEFAULT
 	playmoncry SPECIES_UMBREON, 0
 	waitmoncry
@@ -288,5 +289,6 @@ VioletCity_EventScript_KimonoZuki::
 	setflag FLAG_KIMONO_MET_ZUKI
 	setflag FLAG_KIMONO_HIDE_ZUKI
 	fadescreen FADE_FROM_BLACK
+	fadedefaultbgm
 	release
 	end

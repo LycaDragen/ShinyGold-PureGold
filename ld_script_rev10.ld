@@ -978,6 +978,18 @@ SECTIONS {
         sound/songs/midi/mus_hg_ho_oh_appear.o(.rodata);
         sound/songs/midi/mus_hg_vs_ho_oh.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
+        sound/songs/midi/mus_hg_azalea.o(.rodata);
+        sound/songs/midi/mus_hg_bell_tower.o(.rodata);
+        sound/songs/midi/mus_hg_burned_tower.o(.rodata);
+        sound/songs/midi/mus_hg_cherrygrove.o(.rodata);
+        sound/songs/midi/mus_hg_cianwood.o(.rodata);
+        sound/songs/midi/mus_hg_ecruteak.o(.rodata);
+        sound/songs/midi/mus_hg_encounter_kimono.o(.rodata);
+        sound/songs/midi/mus_hg_goldenrod.o(.rodata);
+        sound/songs/midi/mus_hg_route29.o(.rodata);
+        sound/songs/midi/mus_hg_route34.o(.rodata);
+        sound/songs/midi/mus_hg_route26.o(.rodata);
+        sound/songs/midi/mus_hg_lighthouse.o(.rodata);
     } > ROM =0
 
     lib_rodata :

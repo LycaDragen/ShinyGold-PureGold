@@ -2,7 +2,7 @@
   "id": "MAP_ECRUTEAK_CITY_CAVE1",
   "name": "EcruteakCity_Cave1",
   "layout": "LAYOUT_ECRUTEAK_CITY_CAVE1",
-  "music": "MUS_MT_MOON",
+  "music": "MUS_HG_BURNED_TOWER",
   "region_map_section": "MAPSEC_ECRUTEAK_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

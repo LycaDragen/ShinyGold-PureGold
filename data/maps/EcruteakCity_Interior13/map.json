@@ -2,7 +2,7 @@
   "id": "MAP_ECRUTEAK_CITY_INTERIOR13",
   "name": "EcruteakCity_Interior13",
   "layout": "LAYOUT_NEW_BARK_TOWN_INTERIOR4",
-  "music": "MUS_SS_ANNE",
+  "music": "MUS_HG_ECRUTEAK",
   "region_map_section": "MAPSEC_ECRUTEAK_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

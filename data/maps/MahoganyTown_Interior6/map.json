@@ -2,7 +2,7 @@
   "id": "MAP_MAHOGANY_TOWN_INTERIOR6",
   "name": "MahoganyTown_Interior6",
   "layout": "LAYOUT_ROUTE26_AREA1",
-  "music": "MUS_SEVII_123",
+  "music": "MUS_HG_CHERRYGROVE",
   "region_map_section": "MAPSEC_MAHOGANY_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

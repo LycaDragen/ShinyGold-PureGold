@@ -207,13 +207,16 @@ GoldenrodCity_Interior2_EventScript_KimonoTransitionDone::
 GoldenrodCity_Interior2_EventScript_KimonoKuni::
 	lock
 	faceplayer
+	playbgm MUS_HG_ENCOUNTER_KIMONO, 0 @ Pure Gold: HGSS Kimono Girl encounter theme
 	goto_if_set FLAG_KIMONO_MET_KUNI, GoldenrodCity_Interior2_EventScript_KimonoKuniAgain
 	msgbox GoldenrodCity_Interior2_Text_KimonoKuni1, MSGBOX_DEFAULT
 	setflag FLAG_KIMONO_MET_KUNI
+	fadedefaultbgm
 	release
 	end
 
 GoldenrodCity_Interior2_EventScript_KimonoKuniAgain::
 	msgbox GoldenrodCity_Interior2_Text_KimonoKuni2, MSGBOX_DEFAULT
+	fadedefaultbgm
 	release
 	end

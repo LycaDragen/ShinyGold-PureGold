@@ -2,7 +2,7 @@
   "id": "MAP_GOLDENROD_CITY_INTERIOR23",
   "name": "GoldenrodCity_Interior23",
   "layout": "LAYOUT_ROUTE26_AREA1",
-  "music": "MUS_POKE_JUMP",
+  "music": "MUS_HG_GOLDENROD",
   "region_map_section": "MAPSEC_GOLDENROD_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

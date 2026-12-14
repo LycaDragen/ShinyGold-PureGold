@@ -51,6 +51,7 @@ IcePath_Cave1_EventScript_KimonoTransitionDone::
 IcePath_Cave1_EventScript_KimonoSayo::
 	lock
 	faceplayer
+	playbgm MUS_HG_ENCOUNTER_KIMONO, 0 @ Pure Gold: HGSS Kimono Girl encounter theme
 	msgbox IcePath_Cave1_Text_KimonoSayo1, MSGBOX_DEFAULT
 	fadescreen FADE_TO_BLACK
 	removeobject 5
@@ -59,5 +60,6 @@ IcePath_Cave1_EventScript_KimonoSayo::
 	delay 30
 	fadescreen FADE_FROM_BLACK
 	msgbox IcePath_Cave1_Text_KimonoSayo2, MSGBOX_DEFAULT
+	fadedefaultbgm
 	release
 	end

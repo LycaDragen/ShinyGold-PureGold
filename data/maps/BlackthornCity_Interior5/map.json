@@ -2,7 +2,7 @@
   "id": "MAP_BLACKTHORN_CITY_INTERIOR5",
   "name": "BlackthornCity_Interior5",
   "layout": "LAYOUT_PEWTER_CITY_INTERIOR5",
-  "music": "MUS_SEVII_45",
+  "music": "MUS_HG_AZALEA",
   "region_map_section": "MAPSEC_BLACKTHORN_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

@@ -351,6 +351,18 @@ gSongTable::
 	song mus_hg_ho_oh_appear, 0, 0
 	song mus_hg_vs_ho_oh, 0, 0
 	song mus_hg_vs_rocket, 0, 0
+	song mus_hg_azalea, 0, 0
+	song mus_hg_bell_tower, 0, 0
+	song mus_hg_burned_tower, 0, 0
+	song mus_hg_cherrygrove, 0, 0
+	song mus_hg_cianwood, 0, 0
+	song mus_hg_ecruteak, 0, 0
+	song mus_hg_encounter_kimono, 0, 0
+	song mus_hg_goldenrod, 0, 0
+	song mus_hg_route29, 0, 0
+	song mus_hg_route34, 0, 0
+	song mus_hg_route26, 0, 0
+	song mus_hg_lighthouse, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

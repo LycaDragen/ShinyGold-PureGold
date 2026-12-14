@@ -358,6 +358,18 @@
 #define MUS_HG_HO_OH_APPEAR       349 // Pure Gold: HGSS Ho-Oh appears (Tin Tower roof)
 #define MUS_HG_VS_HO_OH           350 // Pure Gold: HGSS Ho-Oh battle
 #define MUS_HG_VS_ROCKET          351 // Pure Gold: HGSS Team Rocket battle
+#define MUS_HG_AZALEA             352 // Pure Gold: HGSS Azalea Town / Blackthorn City
+#define MUS_HG_BELL_TOWER         353 // Pure Gold: HGSS Bell Tower (Tin Tower)
+#define MUS_HG_BURNED_TOWER       354 // Pure Gold: HGSS Burned Tower
+#define MUS_HG_CHERRYGROVE        355 // Pure Gold: HGSS Cherrygrove City / Mahogany Town
+#define MUS_HG_CIANWOOD           356 // Pure Gold: HGSS Cianwood City
+#define MUS_HG_ECRUTEAK           357 // Pure Gold: HGSS Ecruteak City
+#define MUS_HG_ENCOUNTER_KIMONO   358 // Pure Gold: HGSS Encounter! Kimono Girl
+#define MUS_HG_GOLDENROD          359 // Pure Gold: HGSS Goldenrod City
+#define MUS_HG_ROUTE29            360 // Pure Gold: HGSS Route 29
+#define MUS_HG_ROUTE34            361 // Pure Gold: HGSS Routes 34-37
+#define MUS_HG_ROUTE26            362 // Pure Gold: HGSS Routes 26-27
+#define MUS_HG_LIGHTHOUSE         363 // Pure Gold: HGSS Olivine Lighthouse / Mt. Silver
 
 #define MUS_NONE                    0xFFFF
 

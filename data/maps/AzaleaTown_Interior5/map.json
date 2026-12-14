@@ -2,7 +2,7 @@
   "id": "MAP_AZALEA_TOWN_INTERIOR5",
   "name": "AzaleaTown_Interior5",
   "layout": "LAYOUT_AZALEA_TOWN_INTERIOR5",
-  "music": "MUS_SEVII_45",
+  "music": "MUS_HG_AZALEA",
   "region_map_section": "MAPSEC_AZALEA_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

@@ -2,7 +2,7 @@
   "id": "MAP_LIGHTHOUSE_INTERIOR2",
   "name": "Lighthouse_Interior2",
   "layout": "LAYOUT_LIGHTHOUSE_INTERIOR2",
-  "music": "MUS_NET_CENTER",
+  "music": "MUS_HG_LIGHTHOUSE",
   "region_map_section": "MAPSEC_LIGHTHOUSE",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",

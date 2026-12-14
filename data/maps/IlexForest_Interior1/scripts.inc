@@ -549,6 +549,7 @@ IlexForest_Interior1_EventScript_KimonoTransitionDone::
 IlexForest_Interior1_EventScript_KimonoNaoko::
 	lock
 	faceplayer
+	playbgm MUS_HG_ENCOUNTER_KIMONO, 0 @ Pure Gold: HGSS Kimono Girl encounter theme
 	msgbox IlexForest_Interior1_Text_KimonoNaoko1, MSGBOX_DEFAULT
 	fadescreen FADE_TO_BLACK
 	removeobject 32
@@ -557,5 +558,6 @@ IlexForest_Interior1_EventScript_KimonoNaoko::
 	delay 30
 	fadescreen FADE_FROM_BLACK
 	msgbox IlexForest_Interior1_Text_KimonoNaoko2, MSGBOX_DEFAULT
+	fadedefaultbgm
 	release
 	end

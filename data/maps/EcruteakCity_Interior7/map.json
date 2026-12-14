@@ -2,7 +2,7 @@
   "id": "MAP_ECRUTEAK_CITY_INTERIOR7",
   "name": "EcruteakCity_Interior7",
   "layout": "LAYOUT_ECRUTEAK_CITY_INTERIOR7",
-  "music": "MUS_SS_ANNE",
+  "music": "MUS_HG_ECRUTEAK",
   "region_map_section": "MAPSEC_ECRUTEAK_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

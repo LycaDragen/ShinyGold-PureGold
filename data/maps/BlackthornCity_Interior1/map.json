@@ -2,7 +2,7 @@
   "id": "MAP_BLACKTHORN_CITY_INTERIOR1",
   "name": "BlackthornCity_Interior1",
   "layout": "LAYOUT_CERULEAN_CITY_INTERIOR2",
-  "music": "MUS_SEVII_45",
+  "music": "MUS_HG_AZALEA",
   "region_map_section": "MAPSEC_BLACKTHORN_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

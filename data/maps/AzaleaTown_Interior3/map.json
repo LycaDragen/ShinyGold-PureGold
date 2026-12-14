@@ -2,7 +2,7 @@
   "id": "MAP_AZALEA_TOWN_INTERIOR3",
   "name": "AzaleaTown_Interior3",
   "layout": "LAYOUT_NEW_BARK_TOWN_INTERIOR4",
-  "music": "MUS_SEVII_45",
+  "music": "MUS_HG_AZALEA",
   "region_map_section": "MAPSEC_AZALEA_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

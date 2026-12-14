@@ -2,7 +2,7 @@
   "id": "MAP_CIANWOOD_CITY_INTERIOR6",
   "name": "CianwoodCity_Interior6",
   "layout": "LAYOUT_CIANWOOD_CITY_INTERIOR6",
-  "music": "MUS_VERMILLION",
+  "music": "MUS_HG_CIANWOOD",
   "region_map_section": "MAPSEC_CIANWOOD_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
