@@ -288,6 +288,10 @@ DirectSoundWaveData_sc88pro_harp::
 	.incbin "sound/direct_sound_samples/sc88pro_harp.bin"
 
 	.align 2
+DirectSoundWaveData_puregold_koto:: @ Pure Gold: synthesized koto (plucked string)
+	.incbin "sound/direct_sound_samples/puregold_koto.bin"
+
+	.align 2
 DirectSoundWaveData_sc88pro_xylophone::
 	.incbin "sound/direct_sound_samples/sc88pro_xylophone.bin"
 
