@@ -271,7 +271,7 @@ VioletCity_OnTransition::
 VioletCity_EventScript_KimonoTransition::
 	setflag FLAG_KIMONO_HIDE_ZUKI
 	goto_if_set FLAG_KIMONO_MET_ZUKI, VioletCity_EventScript_KimonoTransitionDone
-	goto_if_unset 0x1044, VioletCity_EventScript_KimonoTransitionDone
+	goto_if_unset 0x1203, VioletCity_EventScript_KimonoTransitionDone @ Pure Gold: 0x1203 is set only when the Togepi egg is received
 	clearflag FLAG_KIMONO_HIDE_ZUKI
 VioletCity_EventScript_KimonoTransitionDone::
 	return
