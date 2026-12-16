@@ -159,3 +159,9 @@ EcruteakCity_Interior4_Text_MikiAlone::
 	.string "JOHTO right now.\p"
 	.string "When all five of us are together\n"
 	.string "again, come and see us dance!$"
+
+EcruteakCity_Interior4_Text_MikiScared::
+	.string "MIKI: Oh, please...\n"
+	.string "That man won't leave us alone!\p"
+	.string "He wants to take my FLAREON...\n"
+	.string "Please, make him go away!$"

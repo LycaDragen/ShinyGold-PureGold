@@ -58,7 +58,12 @@ EcruteakCity_Interior4_EventScript_KimonoGirlMiki::
 	end
 
 EcruteakCity_Interior4_EventScript_MikiAlone::
+	goto_if_unset 0x10A9, EcruteakCity_Interior4_EventScript_MikiScared
 	msgbox EcruteakCity_Interior4_Text_MikiAlone, MSGBOX_NPC
+	end
+
+EcruteakCity_Interior4_EventScript_MikiScared::
+	msgbox EcruteakCity_Interior4_Text_MikiScared, MSGBOX_NPC
 	end
 
 EcruteakCity_Interior4_OnTransition::
