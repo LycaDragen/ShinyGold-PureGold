@@ -1919,8 +1919,16 @@ DirectSoundWaveData_sd90_enhanced_delay_shaku::
 
 @PUREGOLD_PG_BEGIN
 	.align 2
+DirectSoundWaveData_pgsf_0_32_0_0:: @ Bass Drum
+	.incbin "sound/direct_sound_samples/pgsf_0_32_0_0.bin"
+
+	.align 2
 DirectSoundWaveData_pgsf_3_49_0_0:: @ Crash Cymbal
 	.incbin "sound/direct_sound_samples/pgsf_3_49_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_3_58_0_0:: @ Crash Cymbal
+	.incbin "sound/direct_sound_samples/pgsf_3_58_0_0.bin"
 
 	.align 2
 DirectSoundWaveData_pgsf_11_60_0_0:: @ Jingle Bells
@@ -1931,12 +1939,60 @@ DirectSoundWaveData_pgsf_13_60_0_0:: @ Taiko Drum
 	.incbin "sound/direct_sound_samples/pgsf_13_60_0_0.bin"
 
 	.align 2
+DirectSoundWaveData_pgsf_13_84_0_0:: @ Taiko Drum
+	.incbin "sound/direct_sound_samples/pgsf_13_84_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_15_26_0_0:: @ Rock Tom
+	.incbin "sound/direct_sound_samples/pgsf_15_26_0_0.bin"
+
+	.align 2
 DirectSoundWaveData_pgsf_15_28_0_0:: @ Rock Tom
 	.incbin "sound/direct_sound_samples/pgsf_15_28_0_0.bin"
 
 	.align 2
+DirectSoundWaveData_pgsf_15_31_0_0:: @ Rock Tom
+	.incbin "sound/direct_sound_samples/pgsf_15_31_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_15_33_0_0:: @ Rock Tom
+	.incbin "sound/direct_sound_samples/pgsf_15_33_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_15_35_0_0:: @ Rock Tom
+	.incbin "sound/direct_sound_samples/pgsf_15_35_0_0.bin"
+
+	.align 2
 DirectSoundWaveData_pgsf_16_60_0_0:: @ Sample @0x6dfca4
 	.incbin "sound/direct_sound_samples/pgsf_16_60_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_17_36_38_0:: @ square 50%A
+	.incbin "sound/direct_sound_samples/pgsf_17_36_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_18_48_38_0:: @ square 50%B
+	.incbin "sound/direct_sound_samples/pgsf_18_48_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_19_60_38_0:: @ square 50%C
+	.incbin "sound/direct_sound_samples/pgsf_19_60_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_20_72_38_0:: @ square 50%D
+	.incbin "sound/direct_sound_samples/pgsf_20_72_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_21_84_38_0:: @ square 50%E
+	.incbin "sound/direct_sound_samples/pgsf_21_84_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_24_72_0_22:: @ Tubular Bell
+	.incbin "sound/direct_sound_samples/pgsf_24_72_0_22.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_25_84_0_22:: @ Harp
+	.incbin "sound/direct_sound_samples/pgsf_25_84_0_22.bin"
 
 	.align 2
 DirectSoundWaveData_pgsf_26_84_0_22:: @ Strings (high)
@@ -1955,8 +2011,56 @@ DirectSoundWaveData_pgsf_37_84_0_22:: @ Flute
 	.incbin "sound/direct_sound_samples/pgsf_37_84_0_22.bin"
 
 	.align 2
+DirectSoundWaveData_pgsf_38_36_38_0:: @ square 25%A
+	.incbin "sound/direct_sound_samples/pgsf_38_36_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_39_48_38_0:: @ square 25%B
+	.incbin "sound/direct_sound_samples/pgsf_39_48_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_40_60_38_0:: @ square 25%C
+	.incbin "sound/direct_sound_samples/pgsf_40_60_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_41_72_38_0:: @ square 25%D
+	.incbin "sound/direct_sound_samples/pgsf_41_72_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_42_84_38_0:: @ square 25%E
+	.incbin "sound/direct_sound_samples/pgsf_42_84_38_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_48_53_24_0:: @ GB3 @0x6b4870A
+	.incbin "sound/direct_sound_samples/pgsf_48_53_24_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_49_65_24_0:: @ GB3 @0x6b4870B
+	.incbin "sound/direct_sound_samples/pgsf_49_65_24_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_50_77_24_0:: @ GB3 @0x6b4870C
+	.incbin "sound/direct_sound_samples/pgsf_50_77_24_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_51_89_24_0:: @ GB3 @0x6b4870D
+	.incbin "sound/direct_sound_samples/pgsf_51_89_24_0.bin"
+
+	.align 2
 DirectSoundWaveData_pgsf_56_60_600_0:: @ Sample @0x6c4344
 	.incbin "sound/direct_sound_samples/pgsf_56_60_600_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_63_34_0_0:: @ Acoustic Snare
+	.incbin "sound/direct_sound_samples/pgsf_63_34_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_66_60_0_0:: @ Overdriven Guitar
+	.incbin "sound/direct_sound_samples/pgsf_66_60_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_68_72_0_0:: @ Nylon Guitar
+	.incbin "sound/direct_sound_samples/pgsf_68_72_0_0.bin"
 
 	.align 2
 DirectSoundWaveData_pgsf_70_60_0_0:: @ Koto
@@ -1971,12 +2075,60 @@ DirectSoundWaveData_pgsf_73_36_0_125:: @ Fretless Bass
 	.incbin "sound/direct_sound_samples/pgsf_73_36_0_125.bin"
 
 	.align 2
+DirectSoundWaveData_pgsf_74_72_0_0:: @ Accordion
+	.incbin "sound/direct_sound_samples/pgsf_74_72_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_76_60_0_0:: @ Distortion Guitar
+	.incbin "sound/direct_sound_samples/pgsf_76_60_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_81_51_965_0:: @ Synth Bass 2
+	.incbin "sound/direct_sound_samples/pgsf_81_51_965_0.bin"
+
+	.align 2
 DirectSoundWaveData_pgsf_94_72_0_0:: @ Pizzicato Strings
 	.incbin "sound/direct_sound_samples/pgsf_94_72_0_0.bin"
 
 	.align 2
+DirectSoundWaveData_pgsf_95_72_0_0:: @ Percussive Organ
+	.incbin "sound/direct_sound_samples/pgsf_95_72_0_0.bin"
+
+	.align 2
 DirectSoundWaveData_pgsf_173_72_0_0:: @ E. Piano
 	.incbin "sound/direct_sound_samples/pgsf_173_72_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_179_53_24_0:: @ GB3 @0x6b4830A-1
+	.incbin "sound/direct_sound_samples/pgsf_179_53_24_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_180_65_24_0:: @ GB3 @0x6b4830B-1
+	.incbin "sound/direct_sound_samples/pgsf_180_65_24_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_181_77_24_0:: @ GB3 @0x6b4830C-1
+	.incbin "sound/direct_sound_samples/pgsf_181_77_24_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_182_89_24_0:: @ GB3 @0x6b4830D-1
+	.incbin "sound/direct_sound_samples/pgsf_182_89_24_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_186_43_0_65:: @ 000116
+	.incbin "sound/direct_sound_samples/pgsf_186_43_0_65.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_187_55_0_65:: @ 000117
+	.incbin "sound/direct_sound_samples/pgsf_187_55_0_65.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_188_80_0_165:: @ 000118
+	.incbin "sound/direct_sound_samples/pgsf_188_80_0_165.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_189_109_13_157:: @ 000119
+	.incbin "sound/direct_sound_samples/pgsf_189_109_13_157.bin"
 
 	.align 2
 DirectSoundWaveData_pgsf_190_60_0_0:: @ Piano 2, 0
@@ -1995,6 +2147,14 @@ DirectSoundWaveData_pgsf_194_96_0_0:: @ Bright Piano (high)
 	.incbin "sound/direct_sound_samples/pgsf_194_96_0_0.bin"
 
 	.align 2
+DirectSoundWaveData_pgsf_195_42_0_0:: @ Dcymclosed(L)
+	.incbin "sound/direct_sound_samples/pgsf_195_42_0_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_196_46_0_0:: @ Dcymopen(L)
+	.incbin "sound/direct_sound_samples/pgsf_196_46_0_0.bin"
+
+	.align 2
 DirectSoundWaveData_pgsf_198_80_0_0:: @ zzTriangleMuted
 	.incbin "sound/direct_sound_samples/pgsf_198_80_0_0.bin"
 
@@ -2009,6 +2169,10 @@ DirectSoundWaveData_pgsf_202_57_0_0:: @ Bongo
 	.align 2
 DirectSoundWaveData_pgsf_224_62_978_0:: @ PB Clarinet
 	.incbin "sound/direct_sound_samples/pgsf_224_62_978_0.bin"
+
+	.align 2
+DirectSoundWaveData_pgsf_230_70_49_0:: @ PB Picked Bass
+	.incbin "sound/direct_sound_samples/pgsf_230_70_49_0.bin"
 
 	.align 2
 DirectSoundWaveData_pgsf_242_48_0_22:: @ Timpani
