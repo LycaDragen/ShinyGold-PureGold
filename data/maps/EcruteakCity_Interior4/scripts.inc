@@ -78,7 +78,12 @@ EcruteakCity_Interior4_EventScript_KimonoTransition::
 	goto_if_unset FLAG_KIMONO_MET_KUNI, EcruteakCity_Interior4_EventScript_KimonoGrunt
 	goto_if_unset FLAG_KIMONO_MET_SAYO, EcruteakCity_Interior4_EventScript_KimonoGrunt
 	clearflag FLAG_KIMONO_HIDE_THEATER_GIRLS
+	setobjectxyperm 9, 18, 7
+	return
 EcruteakCity_Interior4_EventScript_KimonoGrunt::
+	@ Pure Gold: while Miki is alone she stands in the middle of the stage, with the grunt in front of her
+	setobjectxyperm 9, 12, 6
+	setobjectxyperm 10, 12, 7
 	clearflag FLAG_KIMONO_HIDE_THEATER_GRUNT
 	goto_if_set FLAG_KIMONO_SAVED_MIKI, EcruteakCity_Interior4_EventScript_KimonoHideGrunt
 	goto_if_set 0x10A9, EcruteakCity_Interior4_EventScript_KimonoHideGrunt
