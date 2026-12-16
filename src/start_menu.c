@@ -1,4 +1,8 @@
 #include "global.h"
+#include "gold_phone.h"
+#include "item.h"
+#include "constants/items.h"
+#include "constants/gold_phone.h"
 #include "gflib.h"
 #include "scanline_effect.h"
 #include "overworld.h"
@@ -49,6 +53,7 @@ enum StartMenuOption
     STARTMENU_EXIT,
     STARTMENU_RETIRE,
     STARTMENU_PLAYER2,
+    STARTMENU_POKEGEAR, // Pure Gold
     MAX_STARTMENU_ITEMS
 };
 
@@ -89,6 +94,7 @@ static bool8 StartMenuOptionCallback(void);
 static bool8 StartMenuExitCallback(void);
 static bool8 StartMenuSafariZoneRetireCallback(void);
 static bool8 StartMenuLinkPlayerCallback(void);
+static bool8 StartMenuPokegearCallback(void);
 static bool8 StartCB_Save1(void);
 static bool8 StartCB_Save2(void);
 static void StartMenu_PrepareForSave(void);
@@ -114,6 +120,9 @@ static void PrintSaveStats(void);
 static void CloseSaveStatsWindow(void);
 static void CloseStartMenu(void);
 
+static const u8 sText_MenuPokegear[] = _("POKéGEAR");
+static const u8 sStartMenuDesc_Pokegear[] = _("Call the people you met. They can\ncall you, too.");
+
 static const struct MenuAction sStartMenuActionTable[] = {
     [STARTMENU_POKEDEX] = { gText_MenuPokedex, {.u8_void = StartMenuPokedexCallback} },
     [STARTMENU_POKEMON] = { gText_MenuPokemon, {.u8_void = StartMenuPokemonCallback} },
@@ -123,7 +132,8 @@ static const struct MenuAction sStartMenuActionTable[] = {
     [STARTMENU_OPTION]  = { gText_MenuOption,  {.u8_void = StartMenuOptionCallback} },
     [STARTMENU_EXIT]    = { gText_MenuExit,    {.u8_void = StartMenuExitCallback} },
     [STARTMENU_RETIRE]  = { gText_MenuRetire,  {.u8_void = StartMenuSafariZoneRetireCallback} },
-    [STARTMENU_PLAYER2] = { gText_MenuPlayer,  {.u8_void = StartMenuLinkPlayerCallback} }
+    [STARTMENU_PLAYER2] = { gText_MenuPlayer,  {.u8_void = StartMenuLinkPlayerCallback} },
+    [STARTMENU_POKEGEAR] = { sText_MenuPokegear, {.u8_void = StartMenuPokegearCallback} }
 };
 
 static const struct WindowTemplate sSafariZoneStatsWindowTemplate = {
@@ -145,7 +155,8 @@ static const u8 *const sStartMenuDescPointers[] = {
     gStartMenuDesc_Option,
     gStartMenuDesc_Exit,
     gStartMenuDesc_Retire,
-    gStartMenuDesc_Player
+    gStartMenuDesc_Player,
+    sStartMenuDesc_Pokegear
 };
 
 static const struct BgTemplate sBGTemplates_AfterLinkSaveMessage[] = {
@@ -218,6 +229,8 @@ static void SetUpStartMenu_NormalField(void)
     if (FlagGet(FLAG_SYS_POKEMON_GET) == TRUE)
         AppendToStartMenuItems(STARTMENU_POKEMON);
     AppendToStartMenuItems(STARTMENU_BAG);  // ShinyGold's flag 0x856 that hid the BAG is only set by removed content
+    if (CheckBagHasItem(ITEM_POKEGEAR, 1))
+        AppendToStartMenuItems(STARTMENU_POKEGEAR);
     AppendToStartMenuItems(STARTMENU_PLAYER);
     AppendToStartMenuItems(STARTMENU_SAVE);
     AppendToStartMenuItems(STARTMENU_OPTION);
@@ -448,6 +461,7 @@ static bool8 StartCB_HandleInput(void)
 static void StartMenu_FadeScreenIfLeavingOverworld(void)
 {
     if (sStartMenuCallback != StartMenuSaveCallback
+     && sStartMenuCallback != StartMenuPokegearCallback
      && sStartMenuCallback != StartMenuExitCallback
      && sStartMenuCallback != StartMenuSafariZoneRetireCallback)
     {
@@ -541,6 +555,16 @@ static bool8 StartMenuExitCallback(void)
     DestroySafariZoneStatsWindow();
     DestroyHelpMessageWindow_();
     CloseStartMenu();
+    return TRUE;
+}
+
+// Pure Gold: the phone list, then the call, on the field like a phone booth.
+static bool8 StartMenuPokegearCallback(void)
+{
+    DestroySafariZoneStatsWindow();
+    DestroyHelpMessageWindow_();
+    CloseStartMenu();
+    StartPokegearScript();
     return TRUE;
 }
 

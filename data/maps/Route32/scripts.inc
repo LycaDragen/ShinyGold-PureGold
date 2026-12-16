@@ -100,6 +100,7 @@ Route32_EventScript_Picnicker153::
 	trainerbattle_single TRAINER_PICNICKER_LIZ, Route32_Text_Picnicker153Intro, Route32_Text_Picnicker153Defeat
 	call_if_set 0x1304, Route32_EventScript_Picnicker153_1
 	setvar 0x700C, 4
+	call_if_set FLAG_PHONE_GIFT_BASE + 4, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1334, Route35_EventScript_Juggler228_2
 	msgbox Route32_Text_Picnicker153, MSGBOX_NPC
@@ -167,6 +168,7 @@ Route32_EventScript_Fisherman146::
 	trainerbattle_single TRAINER_FISHERMAN_RALPH, Route32_Text_Fisherman146Intro, Route32_Text_Fisherman146Defeat
 	call_if_set 0x1303, Route32_EventScript_Fisherman146_1
 	setvar 0x700C, 3
+	call_if_set FLAG_PHONE_GIFT_BASE + 3, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1333, Route35_EventScript_Juggler228_2
 	msgbox Route32_Text_Fisherman146, MSGBOX_NPC

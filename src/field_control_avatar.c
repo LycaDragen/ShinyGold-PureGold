@@ -1,4 +1,5 @@
 #include "global.h"
+#include "gold_phone.h"
 #include "gflib.h"
 #include "bike.h"
 #include "coord_event_weather.h"
@@ -677,6 +678,10 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
         {
             IncrementGameStat(GAME_STAT_HATCHED_EGGS);
             ScriptContext_SetupScript(EventScript_EggHatch);
+            return TRUE;
+        }
+        else if (TryStartIncomingPhoneCall() == TRUE) // Pure Gold: POKéGEAR calls
+        {
             return TRUE;
         }
     }

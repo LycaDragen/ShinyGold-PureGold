@@ -95,17 +95,18 @@ Route36_EventScript_PsychicMark::
 
 Route36_EventScript_Schoolboy306::
 	trainerbattle_single TRAINER_SCHOOLBOY_ALAN, Route36_Text_Schoolboy306Intro, Route36_Text_Schoolboy306Defeat
-	call_if_set 0x1310, Route36_EventScript_Schoolboy306_1
-	setvar 0x700C, 16
+	call_if_set 0x1312, Route36_EventScript_Schoolboy306_1
+	setvar 0x700C, 18 @ Pure Gold: was 16, the phone's id for Jack (Alan's calls said "This is JACK")
+	call_if_set FLAG_PHONE_GIFT_BASE + 18, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
-	call_if_set 0x1340, Route35_EventScript_Juggler228_2
+	call_if_set 0x1342, Route35_EventScript_Juggler228_2
 	msgbox Route36_Text_Schoolboy306, MSGBOX_NPC
-	setflag 0x1340
+	setflag 0x1342
 	call Route35_EventScript_Juggler228_3
 	end
 
 Route36_EventScript_Schoolboy306_1::
-	clearflag 0x1310
+	clearflag 0x1312
 	msgbox Route35_Text_Juggler228_2, MSGBOX_NPC
 	call_if_set 0x030, Route36_EventScript_Schoolboy306_2
 	call_if_set 0x115F, Route36_EventScript_Schoolboy306_3

@@ -46,6 +46,7 @@ Route46_EventScript_Picnicker116::
 	trainerbattle_single TRAINER_PICNICKER_ERIN, Route46_Text_Picnicker116Intro, Route46_Text_Picnicker116Defeat
 	call_if_set 0x1316, Route46_EventScript_Picnicker116_1
 	setvar 0x700C, 22
+	call_if_set FLAG_PHONE_GIFT_BASE + 22, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1346, Route35_EventScript_Juggler228_2
 	msgbox Route46_Text_Picnicker116, MSGBOX_NPC

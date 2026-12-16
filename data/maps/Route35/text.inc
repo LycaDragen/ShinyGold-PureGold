@@ -70,12 +70,12 @@ Route35_Text_Juggler228Victory::
 	.string "$"
 
 Route35_Text_Juggler228_3::
-	.string "Your PHONE CARD doesn’t have enough\n"
+	.string "Your POKéGEAR doesn’t have enough\n"
 	.string "memory for more numbers.$"
 
 Route35_Text_Juggler228_4::
 	.string "Wow, you’re good at battling.\p"
-	.string "Want to add me on your PHONE CARD?\p"
+	.string "Want to add me on your POKéGEAR?\p"
 	.string "You can call me for another battle.$"
 
 Route35_Text_Juggler228_5::
@@ -88,7 +88,7 @@ Route35_Text_Juggler228_6::
 
 Route35_Text_Juggler228_7::
 	.string "The phone number was registered on\n"
-	.string "the PHONE CARD.$"
+	.string "the POKéGEAR.$"
 
 Route35_Text_Juggler228_8::
 	.string "Call me if something’s up.$"

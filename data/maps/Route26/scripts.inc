@@ -21,6 +21,7 @@ Route26_EventScript_Cooltrainer302::
 	trainerbattle_single TRAINER_COOLTRAINER_GAVEN_3, Route26_Text_Cooltrainer302Intro, Route26_Text_Cooltrainer302Defeat
 	call_if_set 0x1327, Route26_EventScript_Cooltrainer302_1
 	setvar 0x700C, 39
+	call_if_set FLAG_PHONE_GIFT_BASE + 39, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1357, Route35_EventScript_Juggler228_2
 	msgbox Route26_Text_Cooltrainer302, MSGBOX_NPC
@@ -72,6 +73,7 @@ Route26_EventScript_Cooltrainer518::
 	trainerbattle_single TRAINER_COOLTRAINER_BETH, Route26_Text_Cooltrainer518Intro, Route26_Text_Cooltrainer518Defeat
 	call_if_set 0x1325, Route26_EventScript_Cooltrainer518_1
 	setvar 0x700C, 37
+	call_if_set FLAG_PHONE_GIFT_BASE + 37, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1355, Route35_EventScript_Juggler228_2
 	msgbox Route26_Text_Cooltrainer518, MSGBOX_NPC

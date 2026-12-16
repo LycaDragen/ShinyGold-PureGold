@@ -14,6 +14,7 @@ Lighthouse_Interior2_EventScript_Sailor261::
 	trainerbattle_single TRAINER_SAILOR_HUEY_2, Lighthouse_Interior2_Text_Sailor261Intro, Lighthouse_Interior2_Text_Sailor261Defeat
 	call_if_set 0x1317, Lighthouse_Interior2_EventScript_Sailor261_1
 	setvar 0x700C, 23
+	call_if_set FLAG_PHONE_GIFT_BASE + 23, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1347, Route35_EventScript_Juggler228_2
 	msgbox Lighthouse_Interior2_Text_Sailor261, MSGBOX_NPC

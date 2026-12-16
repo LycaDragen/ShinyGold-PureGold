@@ -56,6 +56,7 @@ Route45_EventScript_Hiker172::
 	trainerbattle_single TRAINER_HIKER_PARRY_3, Route45_Text_Hiker172Intro, Route45_Text_Hiker172Defeat
 	call_if_set 0x1324, Route45_EventScript_Hiker172_1
 	setvar 0x700C, 36
+	call_if_set FLAG_PHONE_GIFT_BASE + 36, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1354, Route35_EventScript_Juggler228_2
 	msgbox Route45_Text_Hiker172, MSGBOX_NPC
@@ -105,6 +106,7 @@ Route45_EventScript_BlackBelt316::
 	trainerbattle_single TRAINER_BLACK_BELT_KENJI, Route45_Text_BlackBelt316Intro, Route45_Text_BlackBelt316Defeat
 	call_if_set 0x1323, Route45_EventScript_BlackBelt316_1
 	setvar 0x700C, 35
+	call_if_set FLAG_PHONE_GIFT_BASE + 35, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1353, Route35_EventScript_Juggler228_2
 	msgbox Route45_Text_BlackBelt316, MSGBOX_NPC

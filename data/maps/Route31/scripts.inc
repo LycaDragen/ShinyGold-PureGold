@@ -73,6 +73,7 @@ Route31_EventScript_BugCatcher309::
 	trainerbattle_single TRAINER_BUG_CATCHER_WADE, Route31_Text_BugCatcher309Intro, Route31_Text_BugCatcher309Defeat
 	call_if_set 0x1302, Route31_EventScript_BugCatcher309_1
 	setvar 0x700C, 2
+	call_if_set FLAG_PHONE_GIFT_BASE + 2, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1332, Route35_EventScript_Juggler228_2
 	msgbox Route31_Text_BugCatcher309, MSGBOX_NPC

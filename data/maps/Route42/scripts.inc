@@ -54,6 +54,7 @@ Route42_EventScript_Fisherman465::
 	trainerbattle_single TRAINER_FISHERMAN_CHRIS, Route42_Text_Fisherman465Intro, Route42_Text_Fisherman465Defeat
 	call_if_set 0x1318, Route42_EventScript_Fisherman465_1
 	setvar 0x700C, 24
+	call_if_set FLAG_PHONE_GIFT_BASE + 24, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1348, Route35_EventScript_Juggler228_2
 	msgbox Route42_Text_Fisherman465, MSGBOX_NPC

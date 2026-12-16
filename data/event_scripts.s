@@ -1341,5 +1341,6 @@ Text_TestMsg::
 @ ShinyGold: new shared content and vanilla per-map labels kept for C code / shared scripts
 	.include "data/scripts/shinygold_shared.inc"
 	.include "data/scripts/shinygold_compat.inc"
+	.include "data/scripts/gold_phone.inc"
 	.include "data/text/shinygold_shared.inc"
 	.include "data/text/shinygold_compat.inc"

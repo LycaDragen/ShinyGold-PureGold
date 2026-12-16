@@ -47,6 +47,7 @@ Route43_EventScript_Picnicker472::
 	trainerbattle_single TRAINER_PICNICKER_TIFFANY, Route43_Text_Picnicker472Intro, Route43_Text_Picnicker472Defeat
 	call_if_set 0x1319, Route43_EventScript_Picnicker472_1
 	setvar 0x700C, 25
+	call_if_set FLAG_PHONE_GIFT_BASE + 25, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1349, Route35_EventScript_Juggler228_2
 	msgbox Route43_Text_Picnicker472, MSGBOX_NPC
@@ -90,6 +91,7 @@ Route43_EventScript_Pokemaniac188::
 	call_if_set 0x1320, Route43_EventScript_Pokemaniac188_1
 	@ ShinyGold fix: was 16 (Schoolboy Alan's id); Brent's own flags 0x1320/0x1350 belong to id 32
 	setvar 0x700C, 32
+	call_if_set FLAG_PHONE_GIFT_BASE + 32, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1350, Route35_EventScript_Juggler228_2
 	msgbox Route43_Text_Pokemaniac188, MSGBOX_NPC

@@ -39,6 +39,7 @@
 #include "constants/moves.h"
 #include "constants/songs.h"
 #include "constants/field_weather.h"
+#include "gold_phone.h"
 
 static EWRAM_DATA void (*sItemUseOnFieldCB)(u8 taskId) = NULL;
 
@@ -742,6 +743,19 @@ void FieldUseFunc_VsSeeker(u8 taskId)
         sItemUseOnFieldCB = Task_VsSeeker_0;
         SetUpItemUseOnFieldCallback(taskId);
     }
+}
+
+// Pure Gold: POKéGEAR (the hack's PHONE CARD), from the bag or registered to SELECT.
+static void ItemUseOnFieldCB_Pokegear(u8 taskId)
+{
+    DestroyTask(taskId);
+    StartPokegearScript();
+}
+
+void FieldUseFunc_Pokegear(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseOnFieldCB_Pokegear;
+    SetUpItemUseOnFieldCallback(taskId);
 }
 
 void Task_ItemUse_CloseMessageBoxAndReturnToField_VsSeeker(u8 taskId)

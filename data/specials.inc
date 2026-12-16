@@ -456,4 +456,12 @@ gSpecials::
 	def_special HeadbuttWildEncounter
 	def_special NameRival @ Pure Gold
 	def_special GoldenrodHaircutServices @ Pure Gold
+	def_special Phone_FindContact @ Pure Gold
+	def_special Phone_GetFreeSlot @ Pure Gold
+	def_special Phone_RegisterContact @ Pure Gold
+	def_special Phone_DeleteContact @ Pure Gold
+	def_special Phone_ShowContactList @ Pure Gold
+	def_special Phone_SetGiftWaiting @ Pure Gold
+	def_special Phone_PrepareGift @ Pure Gold
+	def_special Phone_GiftReceived @ Pure Gold
 gSpecialsEnd::

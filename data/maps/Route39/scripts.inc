@@ -47,6 +47,7 @@ Route39_EventScript_Pokefan154::
 	trainerbattle_single TRAINER_POKEFAN_DEREK, Route39_Text_Pokefan154Intro, Route39_Text_Pokefan154Defeat
 	call_if_set 0x1315, Route39_EventScript_Pokefan154_1
 	setvar 0x700C, 21
+	call_if_set FLAG_PHONE_GIFT_BASE + 21, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1345, Route35_EventScript_Juggler228_2
 	msgbox Route39_Text_Pokefan154, MSGBOX_NPC

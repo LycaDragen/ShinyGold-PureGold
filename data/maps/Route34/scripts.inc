@@ -62,6 +62,7 @@ Route34_EventScript_Camper148::
 	trainerbattle_single TRAINER_CAMPER_TODD, Route34_Text_Camper148Intro, Route34_Text_Camper148Defeat
 	call_if_set 0x1306, Route34_EventScript_Camper148_1
 	setvar 0x700C, 6
+	call_if_set FLAG_PHONE_GIFT_BASE + 6, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1336, Route35_EventScript_Juggler228_2
 	msgbox Route34_Text_Camper148, MSGBOX_NPC
@@ -104,6 +105,7 @@ Route34_EventScript_Picnicker152::
 	trainerbattle_single TRAINER_PICNICKER_GINA, Route34_Text_Picnicker152Intro, Route34_Text_Picnicker152Defeat
 	call_if_set 0x1307, Route34_EventScript_Picnicker152_1
 	setvar 0x700C, 7
+	call_if_set FLAG_PHONE_GIFT_BASE + 7, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1337, Route35_EventScript_Juggler228_2
 	msgbox Route34_Text_Picnicker152, MSGBOX_NPC

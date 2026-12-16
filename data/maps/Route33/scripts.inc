@@ -42,6 +42,7 @@ Route33_EventScript_Hiker163::
 	trainerbattle_single TRAINER_HIKER_ANTHONY, Route33_Text_Hiker163Intro, Route33_Text_Hiker163Defeat
 	call_if_set 0x1305, Route33_EventScript_Hiker163_1
 	setvar 0x700C, 5
+	call_if_set FLAG_PHONE_GIFT_BASE + 5, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1335, Route35_EventScript_Juggler228_2
 	msgbox Route33_Text_Hiker163, MSGBOX_NPC

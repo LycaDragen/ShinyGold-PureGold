@@ -77,6 +77,7 @@ Route30_EventScript_Youngster89::
 	trainerbattle_single TRAINER_YOUNGSTER_JOEY_2, Route30_Text_Youngster89Intro, Route30_Text_Youngster89Defeat
 	call_if_set 0x1301, Route30_EventScript_Youngster89_1
 	setvar 0x700C, 1
+	call_if_set FLAG_PHONE_GIFT_BASE + 1, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1331, Route35_EventScript_Juggler228_2
 	msgbox Route30_Text_Youngster89, MSGBOX_NPC

@@ -1537,5 +1537,6 @@
 #include "constants/gold_kanto.h"
 #include "constants/gold_johto.h"
 #include "constants/gold_legendaries.h"
+#include "constants/gold_phone.h"
 
 #endif // GUARD_CONSTANTS_FLAGS_H

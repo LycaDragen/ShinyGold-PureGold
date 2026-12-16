@@ -56,6 +56,7 @@ Route44_EventScript_Fisherman244::
 	trainerbattle_single TRAINER_FISHERMAN_WILTON, Route44_Text_Fisherman244Intro, Route44_Text_Fisherman244Defeat
 	call_if_set 0x1321, Route44_EventScript_Fisherman244_1
 	setvar 0x700C, 33
+	call_if_set FLAG_PHONE_GIFT_BASE + 33, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1351, Route35_EventScript_Juggler228_2
 	msgbox Route44_Text_Fisherman244, MSGBOX_NPC
@@ -113,6 +114,7 @@ Route44_EventScript_BirdKeeper99::
 	trainerbattle_single TRAINER_BIRD_KEEPER_VANCE, Route44_Text_BirdKeeper99Intro, Route44_Text_BirdKeeper99Defeat
 	call_if_set 0x1322, Route44_EventScript_BirdKeeper99_1
 	setvar 0x700C, 34
+	call_if_set FLAG_PHONE_GIFT_BASE + 34, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1352, Route35_EventScript_Juggler228_2
 	msgbox Route44_Text_BirdKeeper99, MSGBOX_NPC

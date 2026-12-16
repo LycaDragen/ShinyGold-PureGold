@@ -72,6 +72,7 @@ Route35_EventScript_Juggler228::
 	trainerbattle_single TRAINER_JUGGLER_IRWIN, Route35_Text_Juggler228Intro, Route35_Text_Juggler228Defeat
 	call_if_set 0x1308, Route35_EventScript_Juggler228_1
 	setvar 0x700C, 8
+	call_if_set FLAG_PHONE_GIFT_BASE + 8, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1338, Route35_EventScript_Juggler228_2
 	msgbox Route35_Text_Juggler228_1, MSGBOX_NPC
@@ -91,16 +92,40 @@ Route35_EventScript_Juggler228_1::
 	end
 
 Route35_EventScript_Juggler228_2::
-	call Route35_EventScript_Juggler228_8
-	call_if_eq 0x7000, 0, Route35_EventScript_Juggler228_9
-	call_if_eq 0x7001, 0, Route35_EventScript_Juggler228_10
-	call_if_eq 0x7002, 0, Route35_EventScript_Juggler228_11
-	call_if_eq 0x7003, 0, Route35_EventScript_Juggler228_12
-	call_if_eq 0x7004, 0, Route35_EventScript_Juggler228_13
-	call_if_eq 0x7005, 0, Route35_EventScript_Juggler228_14
-	call_if_eq 0x7006, 0, Route35_EventScript_Juggler228_15
-	call_if_eq 0x7007, 0, Route35_EventScript_Juggler228_16
+	@ Pure Gold: shared by every phone contact (0x700C = contact id); ten slots, kept by src/gold_phone.c.
+	special Phone_FindContact
+	goto_if_ne VAR_RESULT, 0xFF, Route35_EventScript_Juggler228_AskDelete
+	special Phone_GetFreeSlot
+	goto_if_ne VAR_RESULT, 0xFF, Route35_EventScript_Juggler228_AskRegister
 	msgbox Route35_Text_Juggler228_3, MSGBOX_NPC
+	end
+
+Route35_EventScript_Juggler228_AskRegister::
+	goto_if_eq 0x700D, 1, Route35_EventScript_Juggler228_Register
+	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Route35_EventScript_Juggler228_Register
+	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
+	end
+
+Route35_EventScript_Juggler228_Register::
+	playfanfare MUS_MOVE_DELETED
+	msgbox Route35_Text_Juggler228_7
+	waitfanfare
+	special Phone_RegisterContact
+	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
+	release
+	end
+
+Route35_EventScript_Juggler228_AskDelete::
+	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Route35_EventScript_Juggler228_Delete
+	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
+	end
+
+Route35_EventScript_Juggler228_Delete::
+	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
+	special Phone_DeleteContact
+	release
 	end
 
 Route35_EventScript_Juggler228_3::
@@ -130,569 +155,6 @@ Route35_EventScript_Juggler228_7::
 	release
 	end
 
-Route35_EventScript_Juggler228_8::
-	goto_if_eq 0x700C, 1, Route35_EventScript_Juggler228_17
-	goto_if_eq 0x700C, 2, Route35_EventScript_Juggler228_18
-	goto_if_eq 0x700C, 3, Route35_EventScript_Juggler228_19
-	goto_if_eq 0x700C, 4, Route35_EventScript_Juggler228_20
-	goto_if_eq 0x700C, 5, Route35_EventScript_Juggler228_21
-	goto_if_eq 0x700C, 6, Route35_EventScript_Juggler228_22
-	goto_if_eq 0x700C, 7, Route35_EventScript_Juggler228_23
-	goto_if_eq 0x700C, 8, Route35_EventScript_Juggler228_24
-	goto_if_eq 0x700C, 9, Route35_EventScript_Juggler228_25
-	goto_if_eq 0x700C, 16, Route35_EventScript_Juggler228_26
-	goto_if_eq 0x700C, 17, Route35_EventScript_Juggler228_27
-	goto_if_eq 0x700C, 18, Route35_EventScript_Juggler228_28
-	goto_if_eq 0x700C, 19, Route35_EventScript_Juggler228_29
-	goto_if_eq 0x700C, 20, Route35_EventScript_Juggler228_30
-	goto_if_eq 0x700C, 21, Route35_EventScript_Juggler228_31
-	goto_if_eq 0x700C, 22, Route35_EventScript_Juggler228_32
-	goto_if_eq 0x700C, 23, Route35_EventScript_Juggler228_33
-	goto_if_eq 0x700C, 24, Route35_EventScript_Juggler228_34
-	goto_if_eq 0x700C, 25, Route35_EventScript_Juggler228_35
-	goto_if_eq 0x700C, 32, Route35_EventScript_Juggler228_36
-	goto_if_eq 0x700C, 33, Route35_EventScript_Juggler228_37
-	goto_if_eq 0x700C, 34, Route35_EventScript_Juggler228_38
-	goto_if_eq 0x700C, 35, Route35_EventScript_Juggler228_39
-	goto_if_eq 0x700C, 36, Route35_EventScript_Juggler228_40
-	goto_if_eq 0x700C, 37, Route35_EventScript_Juggler228_41
-	goto_if_eq 0x700C, 38, Route35_EventScript_Juggler228_42
-	goto_if_eq 0x700C, 39, Route35_EventScript_Juggler228_43
-	goto_if_eq 0x700C, 40, Route35_EventScript_Juggler228_44
-	return
-
-Route35_EventScript_Juggler228_9::
-	call_if_eq 0x700D, 1, Route35_EventScript_Juggler228_45
-	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_45
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_10::
-	call_if_eq 0x700D, 1, Route35_EventScript_Juggler228_46
-	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_46
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_11::
-	call_if_eq 0x700D, 1, Route35_EventScript_Juggler228_47
-	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_47
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_12::
-	call_if_eq 0x700D, 1, Route35_EventScript_Juggler228_48
-	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_48
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_13::
-	call_if_eq 0x700D, 1, Route35_EventScript_Juggler228_49
-	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_49
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_14::
-	call_if_eq 0x700D, 1, Route35_EventScript_Juggler228_50
-	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_50
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_15::
-	call_if_eq 0x700D, 1, Route35_EventScript_Juggler228_51
-	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_51
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_16::
-	call_if_eq 0x700D, 1, Route35_EventScript_Juggler228_52
-	msgbox Route35_Text_Juggler228_6, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_52
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_17::
-	call_if_eq 0x7000, 1, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 1, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 1, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 1, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 1, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 1, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 1, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 1, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_18::
-	call_if_eq 0x7000, 2, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 2, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 2, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 2, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 2, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 2, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 2, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 2, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_19::
-	call_if_eq 0x7000, 3, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 3, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 3, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 3, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 3, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 3, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 3, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 3, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_20::
-	call_if_eq 0x7000, 4, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 4, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 4, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 4, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 4, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 4, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 4, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 4, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_21::
-	call_if_eq 0x7000, 5, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 5, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 5, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 5, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 5, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 5, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 5, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 5, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_22::
-	call_if_eq 0x7000, 6, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 6, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 6, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 6, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 6, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 6, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 6, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 6, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_23::
-	call_if_eq 0x7000, 7, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 7, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 7, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 7, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 7, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 7, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 7, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 7, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_24::
-	call_if_eq 0x7000, 8, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 8, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 8, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 8, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 8, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 8, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 8, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 8, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_25::
-	call_if_eq 0x7000, 9, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 9, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 9, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 9, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 9, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 9, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 9, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 9, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_26::
-	call_if_eq 0x7000, 16, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 16, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 16, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 16, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 16, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 16, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 16, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 16, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_27::
-	call_if_eq 0x7000, 17, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 17, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 17, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 17, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 17, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 17, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 17, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 17, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_28::
-	call_if_eq 0x7000, 18, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 18, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 18, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 18, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 18, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 18, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 18, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 18, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_29::
-	call_if_eq 0x7000, 19, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 19, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 19, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 19, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 19, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 19, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 19, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 19, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_30::
-	call_if_eq 0x7000, 20, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 20, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 20, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 20, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 20, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 20, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 20, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 20, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_31::
-	call_if_eq 0x7000, 21, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 21, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 21, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 21, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 21, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 21, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 21, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 21, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_32::
-	call_if_eq 0x7000, 22, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 22, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 22, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 22, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 22, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 22, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 22, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 22, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_33::
-	call_if_eq 0x7000, 23, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 23, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 23, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 23, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 23, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 23, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 23, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 23, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_34::
-	call_if_eq 0x7000, 24, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 24, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 24, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 24, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 24, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 24, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 24, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 24, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_35::
-	call_if_eq 0x7000, 25, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 25, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 25, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 25, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 25, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 25, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 25, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 25, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_36::
-	call_if_eq 0x7000, 32, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 32, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 32, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 32, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 32, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 32, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 32, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 32, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_37::
-	call_if_eq 0x7000, 33, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 33, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 33, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 33, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 33, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 33, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 33, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 33, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_38::
-	call_if_eq 0x7000, 34, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 34, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 34, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 34, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 34, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 34, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 34, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 34, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_39::
-	call_if_eq 0x7000, 35, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 35, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 35, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 35, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 35, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 35, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 35, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 35, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_40::
-	call_if_eq 0x7000, 36, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 36, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 36, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 36, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 36, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 36, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 36, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 36, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_41::
-	call_if_eq 0x7000, 37, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 37, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 37, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 37, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 37, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 37, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 37, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 37, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_42::
-	call_if_eq 0x7000, 38, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 38, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 38, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 38, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 38, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 38, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 38, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 38, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_43::
-	call_if_eq 0x7000, 39, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 39, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 39, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 39, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 39, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 39, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 39, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 39, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_44::
-	call_if_eq 0x7000, 40, Route35_EventScript_Juggler228_53
-	call_if_eq 0x7001, 40, Route35_EventScript_Juggler228_54
-	call_if_eq 0x7002, 40, Route35_EventScript_Juggler228_55
-	call_if_eq 0x7003, 40, Route35_EventScript_Juggler228_56
-	call_if_eq 0x7004, 40, Route35_EventScript_Juggler228_57
-	call_if_eq 0x7005, 40, Route35_EventScript_Juggler228_58
-	call_if_eq 0x7006, 40, Route35_EventScript_Juggler228_59
-	call_if_eq 0x7007, 40, Route35_EventScript_Juggler228_60
-	return
-
-Route35_EventScript_Juggler228_45::
-	playfanfare MUS_MOVE_DELETED
-	msgbox Route35_Text_Juggler228_7
-	waitfanfare
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	copyvar 0x7000, 0x700C
-	release
-	end
-
-Route35_EventScript_Juggler228_46::
-	playfanfare MUS_MOVE_DELETED
-	msgbox Route35_Text_Juggler228_7
-	waitfanfare
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	copyvar 0x7001, 0x700C
-	release
-	end
-
-Route35_EventScript_Juggler228_47::
-	playfanfare MUS_MOVE_DELETED
-	msgbox Route35_Text_Juggler228_7
-	waitfanfare
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	copyvar 0x7002, 0x700C
-	release
-	end
-
-Route35_EventScript_Juggler228_48::
-	playfanfare MUS_MOVE_DELETED
-	msgbox Route35_Text_Juggler228_7
-	waitfanfare
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	copyvar 0x7003, 0x700C
-	release
-	end
-
-Route35_EventScript_Juggler228_49::
-	playfanfare MUS_MOVE_DELETED
-	msgbox Route35_Text_Juggler228_7
-	waitfanfare
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	copyvar 0x7004, 0x700C
-	release
-	end
-
-Route35_EventScript_Juggler228_50::
-	playfanfare MUS_MOVE_DELETED
-	msgbox Route35_Text_Juggler228_7
-	waitfanfare
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	copyvar 0x7005, 0x700C
-	release
-	end
-
-Route35_EventScript_Juggler228_51::
-	playfanfare MUS_MOVE_DELETED
-	msgbox Route35_Text_Juggler228_7
-	waitfanfare
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	copyvar 0x7006, 0x700C
-	release
-	end
-
-Route35_EventScript_Juggler228_52::
-	playfanfare MUS_MOVE_DELETED
-	msgbox Route35_Text_Juggler228_7
-	waitfanfare
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	copyvar 0x7007, 0x700C
-	release
-	end
-
-Route35_EventScript_Juggler228_53::
-	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_61
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_54::
-	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_62
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_55::
-	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_63
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_56::
-	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_64
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_57::
-	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_65
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_58::
-	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_66
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_59::
-	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_67
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_60::
-	msgbox Route35_Text_Juggler228_9, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route35_EventScript_Juggler228_68
-	msgbox Route35_Text_Juggler228_8, MSGBOX_NPC
-	end
-
-Route35_EventScript_Juggler228_61::
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	setvar 0x7000, 0
-	release
-	end
-
-Route35_EventScript_Juggler228_62::
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	setvar 0x7001, 0
-	release
-	end
-
-Route35_EventScript_Juggler228_63::
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	setvar 0x7002, 0
-	release
-	end
-
-Route35_EventScript_Juggler228_64::
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	setvar 0x7003, 0
-	release
-	end
-
-Route35_EventScript_Juggler228_65::
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	setvar 0x7004, 0
-	release
-	end
-
-Route35_EventScript_Juggler228_66::
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	setvar 0x7005, 0
-	release
-	end
-
-Route35_EventScript_Juggler228_67::
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	setvar 0x7006, 0
-	release
-	end
-
-Route35_EventScript_Juggler228_68::
-	msgbox Route35_Text_Juggler228_5, MSGBOX_NPC
-	setvar 0x7007, 0
-	release
-	end
-
 Route35_EventScript_OfficerDirk::
 	trainerbattle_single TRAINER_OFFICER_DIRK, Route35_Text_OfficerDirkIntro, Route35_Text_OfficerDirkDefeat
 	msgbox Route35_Text_OfficerDirk, MSGBOX_AUTOCLOSE
@@ -702,6 +164,7 @@ Route35_EventScript_BugCatcher95::
 	trainerbattle_single TRAINER_BUG_CATCHER_ARNIE, Route35_Text_BugCatcher95Intro, Route35_Text_BugCatcher95Defeat
 	call_if_set 0x1309, Route35_EventScript_BugCatcher95_1
 	setvar 0x700C, 9
+	call_if_set FLAG_PHONE_GIFT_BASE + 9, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1339, Route35_EventScript_Juggler228_2
 	msgbox Route35_Text_BugCatcher95, MSGBOX_NPC
@@ -778,16 +241,7 @@ Route35_EventScript_Sign4_1::
 	end
 
 Route35_EventScript_Sign4_2::
-	msgbox Route35_Text_Sign4_1
-	multichoice 0, 0, MULTICHOICE_TRAINER_CARD_ICON_TINT, 0
-	copyvar VAR_0x8009, VAR_RESULT
-	switch VAR_RESULT
-	call_if_eq VAR_0x8000, 0, Route35_EventScript_Sign4_3
-	call_if_eq VAR_0x8000, 1, Route35_EventScript_Sign4_4
-	call_if_eq VAR_0x8000, 2, Route35_EventScript_Sign4_5
-	call_if_eq VAR_0x8000, 3, Route35_EventScript_Sign4_6
-	call_if_eq VAR_0x8000, 127, Route35_EventScript_Sign4_6
-	end
+	goto EventScript_PhoneMenu @ Pure Gold: contact list with names (src/gold_phone.c)
 
 Route35_EventScript_Sign4_3::
 	call Route35_EventScript_Sign4_7

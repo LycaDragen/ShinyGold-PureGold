@@ -52,6 +52,7 @@ Route38_EventScript_Lass122::
 	trainerbattle_single TRAINER_LASS_DANA, Route38_Text_Lass122Intro, Route38_Text_Lass122Defeat
 	call_if_set 0x1313, Route38_EventScript_Lass122_1
 	setvar 0x700C, 19
+	call_if_set FLAG_PHONE_GIFT_BASE + 19, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1343, Route35_EventScript_Juggler228_2
 	msgbox Route38_Text_Lass122, MSGBOX_NPC
@@ -99,6 +100,7 @@ Route38_EventScript_Schoolboy285::
 	trainerbattle_single TRAINER_SCHOOLBOY_CHAD, Route38_Text_Schoolboy285Intro, Route38_Text_Schoolboy285Defeat
 	call_if_set 0x1314, Route38_EventScript_Schoolboy285_1
 	setvar 0x700C, 20
+	call_if_set FLAG_PHONE_GIFT_BASE + 20, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1344, Route35_EventScript_Juggler228_2
 	msgbox Route38_Text_Schoolboy285, MSGBOX_NPC

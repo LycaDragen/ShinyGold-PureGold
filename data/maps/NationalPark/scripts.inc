@@ -35,6 +35,7 @@ NationalPark_EventScript_Pokefan145::
 	trainerbattle_single TRAINER_POKEFAN_BEVERLY, NationalPark_Text_Pokefan145Intro, NationalPark_Text_Pokefan145Defeat
 	call_if_set 0x1311, NationalPark_EventScript_Pokefan145_1
 	setvar 0x700C, 17
+	call_if_set FLAG_PHONE_GIFT_BASE + 17, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1341, Route35_EventScript_Juggler228_2
 	msgbox NationalPark_Text_Pokefan145, MSGBOX_NPC
@@ -79,17 +80,18 @@ NationalPark_EventScript_Lass::
 
 NationalPark_EventScript_Schoolboy480::
 	trainerbattle_single TRAINER_SCHOOLBOY_JACK, NationalPark_Text_Schoolboy480Intro, NationalPark_Text_Schoolboy480Defeat
-	call_if_set 0x1312, NationalPark_EventScript_Schoolboy480_1
-	setvar 0x700C, 18
+	call_if_set 0x1310, NationalPark_EventScript_Schoolboy480_1
+	setvar 0x700C, 16 @ Pure Gold: was 18, the phone's id for Alan
+	call_if_set FLAG_PHONE_GIFT_BASE + 16, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
-	call_if_set 0x1342, Route35_EventScript_Juggler228_2
+	call_if_set 0x1340, Route35_EventScript_Juggler228_2
 	msgbox NationalPark_Text_Schoolboy480, MSGBOX_NPC
-	setflag 0x1342
+	setflag 0x1340
 	call Route35_EventScript_Juggler228_3
 	end
 
 NationalPark_EventScript_Schoolboy480_1::
-	clearflag 0x1312
+	clearflag 0x1310
 	msgbox Route35_Text_Juggler228_2, MSGBOX_NPC
 	call_if_set 0x030, NationalPark_EventScript_Schoolboy480_2
 	call_if_set 0x030, NationalPark_EventScript_Schoolboy480_3

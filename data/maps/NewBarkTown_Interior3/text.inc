@@ -386,7 +386,7 @@ NewBarkTown_Interior3_Text_ItemBall_15::
 
 NewBarkTown_Interior3_Text_ItemBall_16::
 	.string "Oh, allow me to register my\n"
-	.string "phone number on your PHONE CARD.\p"
+	.string "phone number on your POKéGEAR.\p"
 	.string "Call me if something comes up.$"
 
 NewBarkTown_Interior3_Text_ItemBall_17::

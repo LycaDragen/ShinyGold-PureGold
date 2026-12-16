@@ -87,6 +87,16 @@ in the unused part of the save block extension), `src/gold_whirlpool.c` (HM06 as
 named HM WHIRLPOOL by the hack; teaches Whirlpool from the bag, G/S HM06 learnset), `src/gold_lucky_number.c`.
 New flags/vars are in `include/constants/gold_*.h`.
 
+POKéGEAR phone (`src/gold_phone.c`, `data/scripts/gold_phone.inc`, `include/constants/gold_phone.h`): the hack's
+PHONE CARD key item is the POKéGEAR. It opens from the START menu, the bag or SELECT, and the hack's 21 phone booths
+open the same list: MOM, PROF. ELM and the registered trainers by name and class (they were "MEM3".."MEM6"). Ten
+trainer slots (vars 0x7000-0x7007 plus 0x4600-0x4601). Registered trainers call while walking outside (at least
+600 steps apart, then 1 in 300 per step): a chat, a rematch on their route, or Crystal's phone gifts (Alan Fire
+Stone, Gina Leaf Stone, Dana Thunderstone, Chris Water Stone, Jose Star Piece, Derek and Beverly Nugget, Tiffany
+Silk Scarf for the Pink Bow, Wilton balls, Wade berries, Joey one HP Up), picked up by talking to them. The calls
+themselves are the hack's Route 35 "Sign4" scripts. Alan and Jack had each other's phone id (Alan's calls said
+"This is JACK" and sent you to the National Park); Alan is id 18 and Jack 16 now.
+
 Where G/S needs a clock (ShinyGold has none): the S.S. Aqua sails whenever you have the ticket, the Bug-Catching
 Contest keeps the hack's availability, Kurt's "come back tomorrow" is 500 steps, and a Lucky Number "week" is 7
 hours of play time.

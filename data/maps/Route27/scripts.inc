@@ -40,6 +40,7 @@ Route27_EventScript_BirdKeeper549::
 	trainerbattle_single TRAINER_BIRD_KEEPER_JOSE_3, Route27_Text_BirdKeeper549Intro, Route27_Text_BirdKeeper549Defeat
 	call_if_set 0x1326, Route27_EventScript_BirdKeeper549_1
 	setvar 0x700C, 38
+	call_if_set FLAG_PHONE_GIFT_BASE + 38, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1356, Route35_EventScript_Juggler228_2
 	msgbox Route27_Text_BirdKeeper549, MSGBOX_NPC
@@ -85,6 +86,7 @@ Route27_EventScript_Cooltrainer222::
 	trainerbattle_single TRAINER_COOLTRAINER_REENA_4, Route27_Text_Cooltrainer222Intro, Route27_Text_Cooltrainer222Defeat
 	call_if_set 0x1328, Route27_EventScript_Cooltrainer222_1
 	setvar 0x700C, 40
+	call_if_set FLAG_PHONE_GIFT_BASE + 40, EventScript_PhoneGiftPickup
 	setvar 0x700D, 0
 	call_if_set 0x1358, Route35_EventScript_Juggler228_2
 	msgbox Route27_Text_Cooltrainer222, MSGBOX_NPC
