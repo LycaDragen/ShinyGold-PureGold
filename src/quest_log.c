@@ -457,7 +457,8 @@ void TryStartQuestLogPlayback(u8 taskId)
             sNumScenes++;
     }
 
-    if (sNumScenes != 0)
+    // Pure Gold: no "Previously on your quest" recap when continuing; the game starts right away
+    if (FALSE && sNumScenes != 0)
     {
         gHelpSystemEnabled = FALSE;
         Task_BeginQuestLogPlayback(taskId);

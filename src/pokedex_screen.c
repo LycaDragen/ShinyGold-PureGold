@@ -875,12 +875,282 @@ void CB2_PokedexScreen(void)
     }
 }
 
+// Pure Gold: Johto Pokédex order (Gold/Silver New Pokédex order)
+static const u16 sJohtoDexOrder[JOHTO_DEX_COUNT] = {
+    SPECIES_CHIKORITA,
+    SPECIES_BAYLEEF,
+    SPECIES_MEGANIUM,
+    SPECIES_CYNDAQUIL,
+    SPECIES_QUILAVA,
+    SPECIES_TYPHLOSION,
+    SPECIES_TOTODILE,
+    SPECIES_CROCONAW,
+    SPECIES_FERALIGATR,
+    SPECIES_PIDGEY,
+    SPECIES_PIDGEOTTO,
+    SPECIES_PIDGEOT,
+    SPECIES_SPEAROW,
+    SPECIES_FEAROW,
+    SPECIES_HOOTHOOT,
+    SPECIES_NOCTOWL,
+    SPECIES_RATTATA,
+    SPECIES_RATICATE,
+    SPECIES_SENTRET,
+    SPECIES_FURRET,
+    SPECIES_PICHU,
+    SPECIES_PIKACHU,
+    SPECIES_RAICHU,
+    SPECIES_CATERPIE,
+    SPECIES_METAPOD,
+    SPECIES_BUTTERFREE,
+    SPECIES_WEEDLE,
+    SPECIES_KAKUNA,
+    SPECIES_BEEDRILL,
+    SPECIES_LEDYBA,
+    SPECIES_LEDIAN,
+    SPECIES_SPINARAK,
+    SPECIES_ARIADOS,
+    SPECIES_GEODUDE,
+    SPECIES_GRAVELER,
+    SPECIES_GOLEM,
+    SPECIES_ZUBAT,
+    SPECIES_GOLBAT,
+    SPECIES_CROBAT,
+    SPECIES_CLEFFA,
+    SPECIES_CLEFAIRY,
+    SPECIES_CLEFABLE,
+    SPECIES_IGGLYBUFF,
+    SPECIES_JIGGLYPUFF,
+    SPECIES_WIGGLYTUFF,
+    SPECIES_TOGEPI,
+    SPECIES_TOGETIC,
+    SPECIES_SANDSHREW,
+    SPECIES_SANDSLASH,
+    SPECIES_EKANS,
+    SPECIES_ARBOK,
+    SPECIES_DUNSPARCE,
+    SPECIES_MAREEP,
+    SPECIES_FLAAFFY,
+    SPECIES_AMPHAROS,
+    SPECIES_WOOPER,
+    SPECIES_QUAGSIRE,
+    SPECIES_GASTLY,
+    SPECIES_HAUNTER,
+    SPECIES_GENGAR,
+    SPECIES_UNOWN,
+    SPECIES_ONIX,
+    SPECIES_STEELIX,
+    SPECIES_BELLSPROUT,
+    SPECIES_WEEPINBELL,
+    SPECIES_VICTREEBEL,
+    SPECIES_HOPPIP,
+    SPECIES_SKIPLOOM,
+    SPECIES_JUMPLUFF,
+    SPECIES_PARAS,
+    SPECIES_PARASECT,
+    SPECIES_POLIWAG,
+    SPECIES_POLIWHIRL,
+    SPECIES_POLIWRATH,
+    SPECIES_POLITOED,
+    SPECIES_MAGIKARP,
+    SPECIES_GYARADOS,
+    SPECIES_GOLDEEN,
+    SPECIES_SEAKING,
+    SPECIES_SLOWPOKE,
+    SPECIES_SLOWBRO,
+    SPECIES_SLOWKING,
+    SPECIES_ODDISH,
+    SPECIES_GLOOM,
+    SPECIES_VILEPLUME,
+    SPECIES_BELLOSSOM,
+    SPECIES_DROWZEE,
+    SPECIES_HYPNO,
+    SPECIES_ABRA,
+    SPECIES_KADABRA,
+    SPECIES_ALAKAZAM,
+    SPECIES_DITTO,
+    SPECIES_PINECO,
+    SPECIES_FORRETRESS,
+    SPECIES_NIDORAN_F,
+    SPECIES_NIDORINA,
+    SPECIES_NIDOQUEEN,
+    SPECIES_NIDORAN_M,
+    SPECIES_NIDORINO,
+    SPECIES_NIDOKING,
+    SPECIES_YANMA,
+    SPECIES_SUNKERN,
+    SPECIES_SUNFLORA,
+    SPECIES_EXEGGCUTE,
+    SPECIES_EXEGGUTOR,
+    SPECIES_SUDOWOODO,
+    SPECIES_WOBBUFFET,
+    SPECIES_VENONAT,
+    SPECIES_VENOMOTH,
+    SPECIES_SCYTHER,
+    SPECIES_SCIZOR,
+    SPECIES_PINSIR,
+    SPECIES_HERACROSS,
+    SPECIES_KOFFING,
+    SPECIES_WEEZING,
+    SPECIES_GRIMER,
+    SPECIES_MUK,
+    SPECIES_MAGNEMITE,
+    SPECIES_MAGNETON,
+    SPECIES_VOLTORB,
+    SPECIES_ELECTRODE,
+    SPECIES_AIPOM,
+    SPECIES_SNUBBULL,
+    SPECIES_GRANBULL,
+    SPECIES_VULPIX,
+    SPECIES_NINETALES,
+    SPECIES_GROWLITHE,
+    SPECIES_ARCANINE,
+    SPECIES_STANTLER,
+    SPECIES_MARILL,
+    SPECIES_AZUMARILL,
+    SPECIES_DIGLETT,
+    SPECIES_DUGTRIO,
+    SPECIES_MANKEY,
+    SPECIES_PRIMEAPE,
+    SPECIES_MEOWTH,
+    SPECIES_PERSIAN,
+    SPECIES_PSYDUCK,
+    SPECIES_GOLDUCK,
+    SPECIES_MACHOP,
+    SPECIES_MACHOKE,
+    SPECIES_MACHAMP,
+    SPECIES_TYROGUE,
+    SPECIES_HITMONLEE,
+    SPECIES_HITMONCHAN,
+    SPECIES_HITMONTOP,
+    SPECIES_GIRAFARIG,
+    SPECIES_TAUROS,
+    SPECIES_MILTANK,
+    SPECIES_MAGBY,
+    SPECIES_MAGMAR,
+    SPECIES_SMOOCHUM,
+    SPECIES_JYNX,
+    SPECIES_ELEKID,
+    SPECIES_ELECTABUZZ,
+    SPECIES_MR_MIME,
+    SPECIES_SMEARGLE,
+    SPECIES_FARFETCHD,
+    SPECIES_NATU,
+    SPECIES_XATU,
+    SPECIES_QWILFISH,
+    SPECIES_TENTACOOL,
+    SPECIES_TENTACRUEL,
+    SPECIES_KRABBY,
+    SPECIES_KINGLER,
+    SPECIES_SHUCKLE,
+    SPECIES_STARYU,
+    SPECIES_STARMIE,
+    SPECIES_SHELLDER,
+    SPECIES_CLOYSTER,
+    SPECIES_CORSOLA,
+    SPECIES_REMORAID,
+    SPECIES_OCTILLERY,
+    SPECIES_CHINCHOU,
+    SPECIES_LANTURN,
+    SPECIES_SEEL,
+    SPECIES_DEWGONG,
+    SPECIES_LICKITUNG,
+    SPECIES_TANGELA,
+    SPECIES_EEVEE,
+    SPECIES_VAPOREON,
+    SPECIES_JOLTEON,
+    SPECIES_FLAREON,
+    SPECIES_ESPEON,
+    SPECIES_UMBREON,
+    SPECIES_HORSEA,
+    SPECIES_SEADRA,
+    SPECIES_KINGDRA,
+    SPECIES_GLIGAR,
+    SPECIES_DELIBIRD,
+    SPECIES_SWINUB,
+    SPECIES_PILOSWINE,
+    SPECIES_TEDDIURSA,
+    SPECIES_URSARING,
+    SPECIES_PHANPY,
+    SPECIES_DONPHAN,
+    SPECIES_MANTINE,
+    SPECIES_SKARMORY,
+    SPECIES_DODUO,
+    SPECIES_DODRIO,
+    SPECIES_PONYTA,
+    SPECIES_RAPIDASH,
+    SPECIES_CUBONE,
+    SPECIES_MAROWAK,
+    SPECIES_KANGASKHAN,
+    SPECIES_RHYHORN,
+    SPECIES_RHYDON,
+    SPECIES_MURKROW,
+    SPECIES_HOUNDOUR,
+    SPECIES_HOUNDOOM,
+    SPECIES_SLUGMA,
+    SPECIES_MAGCARGO,
+    SPECIES_SNEASEL,
+    SPECIES_MISDREAVUS,
+    SPECIES_PORYGON,
+    SPECIES_PORYGON2,
+    SPECIES_CHANSEY,
+    SPECIES_BLISSEY,
+    SPECIES_LAPRAS,
+    SPECIES_OMANYTE,
+    SPECIES_OMASTAR,
+    SPECIES_KABUTO,
+    SPECIES_KABUTOPS,
+    SPECIES_AERODACTYL,
+    SPECIES_SNORLAX,
+    SPECIES_BULBASAUR,
+    SPECIES_IVYSAUR,
+    SPECIES_VENUSAUR,
+    SPECIES_CHARMANDER,
+    SPECIES_CHARMELEON,
+    SPECIES_CHARIZARD,
+    SPECIES_SQUIRTLE,
+    SPECIES_WARTORTLE,
+    SPECIES_BLASTOISE,
+    SPECIES_ARTICUNO,
+    SPECIES_ZAPDOS,
+    SPECIES_MOLTRES,
+    SPECIES_RAIKOU,
+    SPECIES_ENTEI,
+    SPECIES_SUICUNE,
+    SPECIES_DRATINI,
+    SPECIES_DRAGONAIR,
+    SPECIES_DRAGONITE,
+    SPECIES_LARVITAR,
+    SPECIES_PUPITAR,
+    SPECIES_TYRANITAR,
+    SPECIES_LUGIA,
+    SPECIES_HO_OH,
+    SPECIES_MEWTWO,
+    SPECIES_MEW,
+    SPECIES_CELEBI,
+};
+
+// Pure Gold: the Pokédex shows the Johto dex until the Hall of Fame, then the National dex too
+static bool8 DexUI_NatDex(void)
+{
+    return IsNationalPokedexEnabled() && FlagGet(FLAG_SYS_GAME_CLEAR);
+}
+
+static u16 SpeciesToJohtoDexNum(u16 species)
+{
+    s32 i;
+    for (i = 0; i < JOHTO_DEX_COUNT; i++)
+        if (sJohtoDexOrder[i] == species)
+            return i + 1;
+    return 0;
+}
+
 void DexScreen_LoadResources(void)
 {
     bool8 natDex;
     u8 taskId;
 
-    natDex = IsNationalPokedexEnabled();
+    natDex = DexUI_NatDex();
     m4aSoundVSyncOff();
     SetVBlankCallback(NULL);
     ResetPaletteFade();
@@ -1029,7 +1299,7 @@ static void Task_PokedexScreen(u8 taskId)
         break;
     case 5:
         ListMenuGetScrollAndRow(sPokedexScreenData->modeSelectListMenuId, &sPokedexScreenData->modeSelectCursorPosBak, NULL);
-        if (IsNationalPokedexEnabled())
+        if (DexUI_NatDex())
             sPokedexScreenData->scrollArrowsTaskId = AddScrollIndicatorArrowPair(&sScrollArrowsTemplate_NatDex, &sPokedexScreenData->modeSelectCursorPosBak);
         else
             sPokedexScreenData->scrollArrowsTaskId = AddScrollIndicatorArrowPair(&sScrollArrowsTemplate_KantoDex, &sPokedexScreenData->modeSelectCursorPosBak);
@@ -1130,7 +1400,7 @@ static void DexScreen_InitGfxForTopMenu(void)
     sPokedexScreenData->modeSelectWindowId = AddWindow(&sWindowTemplate_ModeSelect);
     sPokedexScreenData->selectionIconWindowId = AddWindow(&sWindowTemplate_SelectionIcon);
     sPokedexScreenData->dexCountsWindowId = AddWindow(&sWindowTemplate_DexCounts);
-    if (IsNationalPokedexEnabled())
+    if (DexUI_NatDex())
     {
         listMenuTemplate = sListMenuTemplate_NatDexModeSelect;
         listMenuTemplate.windowId = sPokedexScreenData->modeSelectWindowId;
@@ -1370,7 +1640,7 @@ static void DexScreen_CreateCharacteristicListMenu(void)
 
 static u16 DexScreen_CountMonsInOrderedList(u8 orderIdx)
 {
-    s32 max_n = IsNationalPokedexEnabled() ? NATIONAL_DEX_COUNT : KANTO_DEX_COUNT;
+    s32 max_n = DexUI_NatDex() ? NATIONAL_DEX_COUNT : JOHTO_DEX_COUNT;
     u16 ndex_num;
     u16 ret = NATIONAL_DEX_NONE;
     s32 i;
@@ -1380,22 +1650,22 @@ static u16 DexScreen_CountMonsInOrderedList(u8 orderIdx)
     switch (orderIdx)
     {
     default:
-    case DEX_ORDER_NUMERICAL_KANTO:
-        for (i = 0; i < KANTO_DEX_COUNT; i++)
+    case DEX_ORDER_NUMERICAL_KANTO: // Pure Gold: Johto order
+        for (i = 0; i < JOHTO_DEX_COUNT; i++)
         {
-            ndex_num = i + 1;
+            ndex_num = SpeciesToNationalPokedexNum(sJohtoDexOrder[i]);
             seen = DexScreen_GetSetPokedexFlag(ndex_num, FLAG_GET_SEEN, FALSE);
             caught = DexScreen_GetSetPokedexFlag(ndex_num, FLAG_GET_CAUGHT, FALSE);
             if (seen)
             {
-                sPokedexScreenData->listItems[i].label = gSpeciesNames[NationalPokedexNumToSpecies(ndex_num)];
-                ret = ndex_num;
+                sPokedexScreenData->listItems[i].label = gSpeciesNames[sJohtoDexOrder[i]];
+                ret = i + 1;
             }
             else
             {
                 sPokedexScreenData->listItems[i].label = gText_5Dashes;
             }
-            sPokedexScreenData->listItems[i].index = (caught << 17) + (seen << 16) + NationalPokedexNumToSpecies(ndex_num);
+            sPokedexScreenData->listItems[i].index = (caught << 17) + (seen << 16) + sJohtoDexOrder[i];
         }
         break;
     case DEX_ORDER_ATOZ:
@@ -2215,6 +2485,8 @@ static void DexScreen_LoadMonPicInWindow(u8 windowId, u16 species, u16 paletteOf
 static void DexScreen_PrintMonDexNo(u8 windowId, u8 fontId, u16 species, u8 x, u8 y)
 {
     u16 dexNum = SpeciesToNationalPokedexNum(species);
+    if ((!DexUI_NatDex() || sPokedexScreenData->dexOrderId == DEX_ORDER_NUMERICAL_KANTO) && SpeciesToJohtoDexNum(species) != 0)
+        dexNum = SpeciesToJohtoDexNum(species);
     DexScreen_AddTextPrinterParameterized(windowId, fontId, gText_PokedexNo, x, y, 0);
     DexScreen_PrintNum3LeadingZeroes(windowId, fontId, dexNum, x + 9, y, 0);
 }
@@ -2275,8 +2547,8 @@ static u16 DexScreen_GetDexCount(u8 caseId, bool8 whichDex)
 
     switch (whichDex)
     {
-    case 0: // Kanto
-        for (i = 0; i < KANTO_DEX_COUNT; i++)
+    case 0: // Kanto (Pure Gold: Johto, which is national 1-251)
+        for (i = 0; i < JOHTO_DEX_COUNT; i++)
         {
             if (DexScreen_GetSetPokedexFlag(i + 1, caseId, FALSE))
                 count++;
@@ -2504,7 +2776,7 @@ bool8 DexScreen_TurnCategoryPage_BgEffect(u8 page)
 static bool8 DexScreen_FlipCategoryPageInDirection(u8 direction)
 {
     u16 color;
-    if (IsNationalPokedexEnabled())
+    if (DexUI_NatDex())
         color = sNationalDexPalette[7];
     else
         color = sKantoDexPalette[7];
@@ -3166,9 +3438,9 @@ u8 DexScreen_DestroyAreaScreenResources(void)
 
 static int DexScreen_CanShowMonInDex(u16 species)
 {
-    if (IsNationalPokedexEnabled() == TRUE)
+    if (DexUI_NatDex() == TRUE)
         return TRUE;
-    if (SpeciesToNationalPokedexNum(species) <= KANTO_DEX_COUNT)
+    if (SpeciesToNationalPokedexNum(species) <= JOHTO_DEX_COUNT)
         return TRUE;
     return FALSE;
 }
@@ -3308,7 +3580,7 @@ u8 DexScreen_RegisterMonToPokedex(u16 species)
     DexScreen_GetSetPokedexFlag(species, FLAG_SET_SEEN, TRUE);
     DexScreen_GetSetPokedexFlag(species, FLAG_SET_CAUGHT, TRUE);
 
-    if (!IsNationalPokedexEnabled() && SpeciesToNationalPokedexNum(species) > KANTO_DEX_COUNT)
+    if (!DexUI_NatDex() && SpeciesToNationalPokedexNum(species) > JOHTO_DEX_COUNT)
         return CreateTask(Task_DexScreen_RegisterNonKantoMonBeforeNationalDex, 0);
 
     DexScreen_LoadResources();
