@@ -42,7 +42,7 @@ GoldenrodCity_Interior2_EventScript_Man::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GoldenrodCity_Interior2_EventScript_Man_1
+	call_if_lt VAR_HAIRCUT_COOLDOWN_STEP_COUNTER, 0x1F4, GoldenrodCity_Interior2_EventScript_Man_1
 	showmoneybox 0, 0
 	msgbox GoldenrodCity_Interior2_Text_Man_1, MSGBOX_YESNO
 	call_if_eq VAR_RESULT, 1, GoldenrodCity_Interior2_EventScript_Man_2
@@ -91,7 +91,7 @@ GoldenrodCity_Interior2_EventScript_Man_4::
 	fadescreen FADE_TO_BLACK
 	playfanfare MUS_HEAL
 	waitfanfare
-	special DaisyMassageServices
+	special GoldenrodHaircutServices
 	fadescreen FADE_FROM_BLACK
 	special BufferMonNickname
 	msgbox GoldenrodCity_Interior2_Text_Man_7, MSGBOX_NPC

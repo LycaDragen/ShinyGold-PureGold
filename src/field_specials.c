@@ -1935,6 +1935,17 @@ void RunMassageCooldownStepCounter(void)
     SaveBlockExt_UpdateStepCounter(); // ShinyGold
     if (count < 500)
         VarSet(VAR_MASSAGE_COOLDOWN_STEP_COUNTER, count + 1);
+    count = VarGet(VAR_HAIRCUT_COOLDOWN_STEP_COUNTER);
+    if (count < 500)
+        VarSet(VAR_HAIRCUT_COOLDOWN_STEP_COUNTER, count + 1);
+}
+
+// Pure Gold: the Goldenrod haircut has its own cooldown, so picking fruit
+// from trees no longer blocks it.
+void GoldenrodHaircutServices(void)
+{
+    AdjustFriendship(&gPlayerParty[gSpecialVar_0x8004], FRIENDSHIP_EVENT_MASSAGE);
+    VarSet(VAR_HAIRCUT_COOLDOWN_STEP_COUNTER, 0);
 }
 
 void DaisyMassageServices(void)

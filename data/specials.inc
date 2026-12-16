@@ -455,4 +455,5 @@ gSpecials::
 	def_special InitRoamMons @ Pure Gold: start the roaming beasts (Burned Tower scene)
 	def_special HeadbuttWildEncounter
 	def_special NameRival @ Pure Gold
+	def_special GoldenrodHaircutServices @ Pure Gold
 gSpecialsEnd::
