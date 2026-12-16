@@ -2652,9 +2652,9 @@
                 "species": "SPECIES_DITTO"
               },
               {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_PIDGEY"
+                "min_level": 12,
+                "max_level": 12,
+                "species": "SPECIES_YANMA"
               },
               {
                 "min_level": 14,
@@ -8073,12 +8073,12 @@
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_GEODUDE"
+                "species": "SPECIES_DUNSPARCE"
               },
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_DUNSPARCE"
               },
               {
                 "min_level": 4,
@@ -8671,9 +8671,9 @@
                 "species": "SPECIES_STANTLER"
               },
               {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_PIDGEY"
+                "min_level": 14,
+                "max_level": 14,
+                "species": "SPECIES_MURKROW"
               },
               {
                 "min_level": 15,
@@ -8834,9 +8834,9 @@
                 "species": "SPECIES_KOFFING"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_RATTATA"
+                "min_level": 14,
+                "max_level": 14,
+                "species": "SPECIES_HOUNDOUR"
               },
               {
                 "min_level": 15,
@@ -8861,17 +8861,17 @@
               {
                 "min_level": 15,
                 "max_level": 15,
-                "species": "SPECIES_RATICATE"
+                "species": "SPECIES_MISDREAVUS"
+              },
+              {
+                "min_level": 14,
+                "max_level": 14,
+                "species": "SPECIES_SLUGMA"
               },
               {
                 "min_level": 15,
                 "max_level": 15,
-                "species": "SPECIES_RATTATA"
-              },
-              {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_SLUGMA"
               },
               {
                 "min_level": 15,
@@ -8920,7 +8920,7 @@
               {
                 "min_level": 14,
                 "max_level": 14,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_HOUNDOUR"
               },
               {
                 "min_level": 14,
@@ -8930,17 +8930,17 @@
               {
                 "min_level": 15,
                 "max_level": 15,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_MISDREAVUS"
               },
               {
                 "min_level": 14,
-                "max_level": 16,
-                "species": "SPECIES_RATTATA"
+                "max_level": 14,
+                "species": "SPECIES_SLUGMA"
               },
               {
                 "min_level": 16,
                 "max_level": 16,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_SLUGMA"
               },
               {
                 "min_level": 16,
@@ -9002,9 +9002,9 @@
                 "species": "SPECIES_MILTANK"
               },
               {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_MEOWTH"
+                "min_level": 14,
+                "max_level": 14,
+                "species": "SPECIES_SNUBBULL"
               },
               {
                 "min_level": 13,
@@ -9012,9 +9012,9 @@
                 "species": "SPECIES_TAUROS"
               },
               {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_MEOWTH"
+                "min_level": 13,
+                "max_level": 13,
+                "species": "SPECIES_SNUBBULL"
               },
               {
                 "min_level": 13,
@@ -9693,7 +9693,7 @@
               {
                 "min_level": 27,
                 "max_level": 27,
-                "species": "SPECIES_GRAVELER"
+                "species": "SPECIES_SKARMORY"
               },
               {
                 "min_level": 27,
@@ -10030,7 +10030,7 @@
               {
                 "min_level": 15,
                 "max_level": 15,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_MARILL"
               },
               {
                 "min_level": 14,
@@ -10405,9 +10405,9 @@
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 15,
+                "max_level": 15,
+                "species": "SPECIES_MARILL"
               },
               {
                 "min_level": 16,
@@ -11295,12 +11295,12 @@
               {
                 "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_SNEASEL"
               },
               {
                 "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_SNEASEL"
               },
               {
                 "min_level": 20,
@@ -11364,12 +11364,12 @@
               {
                 "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_SNEASEL"
               },
               {
                 "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_SNEASEL"
               },
               {
                 "min_level": 20,
@@ -11431,14 +11431,14 @@
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_SNEASEL"
               },
               {
                 "min_level": 21,
@@ -11500,14 +11500,14 @@
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_SNEASEL"
               },
               {
                 "min_level": 22,
@@ -11569,14 +11569,14 @@
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_SNEASEL"
               },
               {
                 "min_level": 21,
@@ -11638,14 +11638,14 @@
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_SNEASEL"
               },
               {
                 "min_level": 21,
