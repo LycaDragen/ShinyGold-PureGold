@@ -171,8 +171,9 @@
 #define OBJ_EVENT_GFX_PRYCE 165
 #define OBJ_EVENT_GFX_CLAIR 166
 #define OBJ_EVENT_GFX_KURT 167
+#define OBJ_EVENT_GFX_MILTANK 168
 
-#define NUM_OBJ_EVENT_GFX     168
+#define NUM_OBJ_EVENT_GFX     169
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

@@ -1742,39 +1742,39 @@ static const struct SpriteFrameImage sPicTable_Mew[] = {
 };
 
 static const struct SpriteFrameImage sPicTable_Entei[] = {
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Entei, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Entei, 4, 4, 8),
 };
 
 static const struct SpriteFrameImage sPicTable_Raikou[] = {
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Raikou, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Raikou, 4, 4, 8),
 };
 
 static const struct SpriteFrameImage sPicTable_Suicune[] = {
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Suicune, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Suicune, 4, 4, 8),
 };
 
 static const struct SpriteFrameImage sPicTable_Lugia[] = {
@@ -1943,4 +1943,16 @@ static const struct SpriteFrameImage sPicTable_Kurt[] = {
     overworld_frame(gObjectEventPic_Kurt, 2, 4, 6),
     overworld_frame(gObjectEventPic_Kurt, 2, 4, 7),
     overworld_frame(gObjectEventPic_Kurt, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Miltank[] = {
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Miltank, 4, 4, 8),
 };

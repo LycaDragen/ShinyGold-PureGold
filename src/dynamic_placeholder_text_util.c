@@ -93,6 +93,7 @@ static const u8 sTextColorTable[] =
     [OBJ_EVENT_GFX_EUSINE / 2] = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_MALE), // Eusine (162), Chuck (163)
     [OBJ_EVENT_GFX_JASMINE / 2] = COLORS(NPC_TEXT_COLOR_FEMALE, NPC_TEXT_COLOR_MALE), // Jasmine (164), Pryce (165)
     [OBJ_EVENT_GFX_CLAIR / 2] = COLORS(NPC_TEXT_COLOR_FEMALE, NPC_TEXT_COLOR_MALE), // Clair (166), Kurt (167)
+    [OBJ_EVENT_GFX_MILTANK / 2] = COLORS(NPC_TEXT_COLOR_MON, NPC_TEXT_COLOR_MON), // Miltank (168)
 };
 
 void DynamicPlaceholderTextUtil_Reset(void)
