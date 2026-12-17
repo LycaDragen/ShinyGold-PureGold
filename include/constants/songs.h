@@ -371,6 +371,7 @@
 #define MUS_HG_ROUTE26            362 // Pure Gold: HGSS Routes 26-27
 #define MUS_HG_LIGHTHOUSE         363 // Pure Gold: HGSS Olivine Lighthouse / Mt. Silver
 #define MUS_HG_NATIONAL_PARK      364 // Pure Gold: GSC National Park
+#define MUS_HG_ILEX_FOREST        365 // Pure Gold: GSC Ilex Forest
 
 #define MUS_NONE                    0xFFFF
 

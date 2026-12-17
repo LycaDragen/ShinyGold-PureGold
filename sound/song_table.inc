@@ -364,6 +364,7 @@ gSongTable::
 	song mus_hg_route26, 0, 0
 	song mus_hg_lighthouse, 0, 0
 	song mus_hg_national_park, 0, 0
+	song mus_hg_ilex_forest, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

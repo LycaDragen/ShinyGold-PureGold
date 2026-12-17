@@ -990,6 +990,7 @@ SECTIONS {
         sound/songs/midi/mus_hg_route26.o(.rodata);
         sound/songs/midi/mus_hg_lighthouse.o(.rodata);
         sound/songs/midi/mus_hg_national_park.o(.rodata);
+        sound/songs/midi/mus_hg_ilex_forest.o(.rodata);
     } > ROM =0
 
     lib_rodata :
