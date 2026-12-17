@@ -2,7 +2,7 @@
   "id": "MAP_VERMILION_CITY_INTERIOR15",
   "name": "VermilionCity_Interior15",
   "layout": "LAYOUT_VIRIDIAN_CITY_INTERIOR3",
-  "music": "MUS_POKE_CENTER",
+  "music": "MUS_VERMILLION",
   "region_map_section": "MAPSEC_VERMILION_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

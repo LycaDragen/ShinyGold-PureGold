@@ -2,7 +2,7 @@
   "id": "MAP_ECRUTEAK_CITY_INTERIOR9",
   "name": "EcruteakCity_Interior9",
   "layout": "LAYOUT_VIRIDIAN_CITY_INTERIOR3",
-  "music": "MUS_POKE_CENTER",
+  "music": "MUS_HG_ECRUTEAK",
   "region_map_section": "MAPSEC_ECRUTEAK_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

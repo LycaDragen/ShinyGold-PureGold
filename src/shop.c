@@ -1001,12 +1001,27 @@ static void BuyMenuSubtractMoney(u8 taskId)
     gTasks[taskId].func = Task_ReturnToItemListAfterItemPurchase;
 }
 
+static const u8 sText_ThrowInPremierBall[] = _("I'll throw in a PREMIER BALL, too.{PAUSE_UNTIL_PRESS}");
+
 static void Task_ReturnToItemListAfterItemPurchase(u8 taskId)
 {
+    s16 *data = gTasks[taskId].data;
+
     if (JOY_NEW(A_BUTTON) || JOY_NEW(B_BUTTON))
     {
         PlaySE(SE_SELECT);
-        BuyMenuReturnToItemList(taskId);
+        // Pure Gold: buying 10 or more balls of any kind gets a free PREMIER BALL.
+        if (tItemCount >= 10 && tItemId != ITEM_PREMIER_BALL
+         && ItemId_GetPocket(tItemId) == POCKET_POKE_BALLS
+         && AddBagItem(ITEM_PREMIER_BALL, 1) == TRUE)
+        {
+            tItemCount = 0;
+            BuyMenuDisplayMessage(taskId, sText_ThrowInPremierBall, BuyMenuReturnToItemList);
+        }
+        else
+        {
+            BuyMenuReturnToItemList(taskId);
+        }
     }
 }
 

@@ -2,7 +2,7 @@
   "id": "MAP_LAVENDER_TOWN_INTERIOR5",
   "name": "LavenderTown_Interior5",
   "layout": "LAYOUT_VIRIDIAN_CITY_INTERIOR3",
-  "music": "MUS_POKE_CENTER",
+  "music": "MUS_LAVENDER",
   "region_map_section": "MAPSEC_LAVENDER_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
