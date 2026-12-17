@@ -40,7 +40,7 @@ AzaleaTown_Interior5_Text_BaldingMan_4::
 
 AzaleaTown_Interior5_Text_BaldingMan_6::
 	.string "KURT: Ah, {PLAYER}!\n"
-	.string "I’ve just finished your BALL.\l"
+	.string "I’ve just finished your BALLS.\l"
 	.string "Here!$"
 
 AzaleaTown_Interior5_Text_BaldingMan_7::
@@ -49,41 +49,41 @@ AzaleaTown_Interior5_Text_BaldingMan_7::
 
 AzaleaTown_Interior5_Text_BaldingMan_10::
 	.string "You have a WHITE APRICORN, I could\n"
-	.string "make a DIVE BALL out of it\l"
-	.string "Do you want me to make one?$"
+	.string "make 5 DIVE BALLS out of it.\p"
+	.string "Do you want me to make them?$"
 
 AzaleaTown_Interior5_Text_BaldingMan_11::
 	.string "You have a GREEN APRICORN, I could\n"
-	.string "make a LUXURY BALL out of it\l"
-	.string "Do you want me to make one?$"
+	.string "make 5 LUXURY BALLS out of it.\p"
+	.string "Do you want me to make them?$"
 
 AzaleaTown_Interior5_Text_BaldingMan_12::
 	.string "You have a BLACK APRICORN, I could\n"
-	.string "make a TIMER BALL out of it\l"
-	.string "Do you want me to make one?$"
+	.string "make 5 TIMER BALLS out of it.\p"
+	.string "Do you want me to make them?$"
 
 AzaleaTown_Interior5_Text_BaldingMan_13::
 	.string "You have a RED APRICORN, I could\n"
-	.string "make a NEST BALL out of it\l"
-	.string "Do you want me to make one?$"
+	.string "make 5 NEST BALLS out of it.\p"
+	.string "Do you want me to make them?$"
 
 AzaleaTown_Interior5_Text_BaldingMan_14::
 	.string "You have a PINK APRICORN, I could\n"
-	.string "make a REPEAT BALL out of it\l"
-	.string "Do you want me to make one?$"
+	.string "make 5 REPEAT BALLS out of it.\p"
+	.string "Do you want me to make them?$"
 
 AzaleaTown_Interior5_Text_BaldingMan_15::
 	.string "You have a BLUE APRICORN, I could\n"
-	.string "make a NET BALL out of it\l"
-	.string "Do you want me to make one?$"
+	.string "make 5 NET BALLS out of it.\p"
+	.string "Do you want me to make them?$"
 
 AzaleaTown_Interior5_Text_BaldingMan_16::
 	.string "You have a YELLOW APRICORN, I could\n"
-	.string "make a PREMIER BALL out of it\l"
-	.string "Do you want me to make one?$"
+	.string "make 5 PREMIER BALLS out of it.\p"
+	.string "Do you want me to make them?$"
 
 AzaleaTown_Interior5_Text_BaldingMan_17::
-	.string "It’ll take a while to make the BALL.\p"
+	.string "It’ll take a while to make the BALLS.\p"
 	.string "Come back for it later.$"
 
 AzaleaTown_Interior5_Text_LittleGirl_1::
@@ -119,3 +119,11 @@ AzaleaTown_Interior5_Text_KurtAhHaISee::
 AzaleaTown_Interior5_Text_LittleGirlGSBall::
 	.string "Grandpa’s checking a BALL right now.\p"
 	.string "So I’m waiting till he’s done.$"
+
+AzaleaTown_Interior5_Text_KurtWhichApricorn::
+	.string "KURT: Which APRICORN should I\n"
+	.string "make into BALLS?$"
+
+AzaleaTown_Interior5_Text_KurtNoApricorn::
+	.string "KURT: You don't have that\n"
+	.string "APRICORN.$"

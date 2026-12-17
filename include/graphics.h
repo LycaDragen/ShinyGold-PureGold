@@ -3161,6 +3161,15 @@ extern const u32 gItemIcon_Stick[];
 extern const u32 gItemIconPalette_Stick[];
 extern const u32 gItemIcon_Scarf[];
 extern const u32 gItemIconPalette_RedScarf[];
+// Pure Gold
+extern const u32 gItemIcon_Apricorn[];
+extern const u32 gItemIconPalette_ApricornRed[];
+extern const u32 gItemIconPalette_ApricornBlue[];
+extern const u32 gItemIconPalette_ApricornPink[];
+extern const u32 gItemIconPalette_ApricornGreen[];
+extern const u32 gItemIconPalette_ApricornYellow[];
+extern const u32 gItemIconPalette_ApricornWhite[];
+extern const u32 gItemIconPalette_ApricornBlack[];
 extern const u32 gItemIconPalette_BlueScarf[];
 extern const u32 gItemIconPalette_PinkScarf[];
 extern const u32 gItemIconPalette_GreenScarf[];

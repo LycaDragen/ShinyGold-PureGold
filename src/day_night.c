@@ -155,7 +155,8 @@ void DayNight_ApplyTintToPltt(void)
 {
     const u8 *tint;
 
-    if (!sTintActive)
+    // Only on the overworld: menus opened from the map (BAG, POKéMON, ...) keep their own colours
+    if (!sTintActive || !IsOverworldCallback2())
         return;
     tint = sTints[sTimeOfDay];
     // Map tileset palettes (0-12); the window and text palettes (13-15) stay as they are

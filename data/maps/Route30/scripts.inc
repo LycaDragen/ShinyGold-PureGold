@@ -217,20 +217,28 @@ Route30_EventScript_Sign5::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GreenPlains_EventScript_Sign3_1
+	setvar VAR_0x8004, 7
+	callnative PureGold_CheckTree
+	call_if_eq VAR_RESULT, FALSE, GreenPlains_EventScript_Sign3_1
 	msgbox Route30_Text_Sign5, MSGBOX_NPC
 	giveitem ITEM_ORAN_BERRY
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
 	releaseall
-	special DaisyMassageServices
+	setvar VAR_0x8004, 7
+	callnative PureGold_PickTree
 	end
 
 Route30_EventScript_Sign6::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GreenPlains_EventScript_Sign3_1
+	setvar VAR_0x8004, 8
+	callnative PureGold_CheckTree
+	call_if_eq VAR_RESULT, FALSE, GreenPlains_EventScript_Sign3_1
 	msgbox Route30_Text_Sign6, MSGBOX_NPC
 	giveitem ITEM_PECHA_BERRY
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
 	releaseall
-	special DaisyMassageServices
+	setvar VAR_0x8004, 8
+	callnative PureGold_PickTree
 	end

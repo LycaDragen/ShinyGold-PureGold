@@ -1929,10 +1929,13 @@ bool8 BufferTMHMMoveName(void)
         return FALSE;
 }
 
+void PureGold_UpdateTrees(void);
+
 void RunMassageCooldownStepCounter(void)
 {
     u16 count = VarGet(VAR_MASSAGE_COOLDOWN_STEP_COUNTER);
     SaveBlockExt_UpdateStepCounter(); // ShinyGold
+    PureGold_UpdateTrees(); // Pure Gold: every tree regrows on its own
     if (count < 500)
         VarSet(VAR_MASSAGE_COOLDOWN_STEP_COUNTER, count + 1);
     count = VarGet(VAR_HAIRCUT_COOLDOWN_STEP_COUNTER);

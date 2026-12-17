@@ -303,10 +303,20 @@ enum
 #define WILD_CHECK_REPEL    0x1
 #define WILD_CHECK_KEEN_EYE 0x2
 
+void BugContest_CreateEncounter(void);
+
 static bool8 TryGenerateWildMon(const struct WildPokemonInfo * info, u8 area, u8 flags)
 {
     u8 slot = 0;
     u8 level;
+    // Pure Gold: the Bug-Catching Contest is held in the real NATIONAL PARK; its bugs come from the G/S table.
+    if (area == WILD_AREA_LAND
+     && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_NATIONAL_PARK_BUG_CONTEST)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_NATIONAL_PARK_BUG_CONTEST))
+    {
+        BugContest_CreateEncounter();
+        return TRUE;
+    }
     switch (area)
     {
     case WILD_AREA_LAND:

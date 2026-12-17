@@ -128,31 +128,43 @@ Route42_EventScript_Sign5::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GreenPlains_EventScript_Sign3_1
+	setvar VAR_0x8004, 4
+	callnative PureGold_CheckTree
+	call_if_eq VAR_RESULT, FALSE, GreenPlains_EventScript_Sign3_1
 	msgbox Route42_Text_Sign5, MSGBOX_NPC
 	giveitem ITEM_PINK_SCARF
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
 	releaseall
-	special DaisyMassageServices
+	setvar VAR_0x8004, 4
+	callnative PureGold_PickTree
 	end
 
 Route42_EventScript_Sign6::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GreenPlains_EventScript_Sign3_1
+	setvar VAR_0x8004, 5
+	callnative PureGold_CheckTree
+	call_if_eq VAR_RESULT, FALSE, GreenPlains_EventScript_Sign3_1
 	msgbox Route42_Text_Sign6, MSGBOX_NPC
 	giveitem ITEM_GREEN_SCARF
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
 	releaseall
-	special DaisyMassageServices
+	setvar VAR_0x8004, 5
+	callnative PureGold_PickTree
 	end
 
 Route42_EventScript_Sign7::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GreenPlains_EventScript_Sign3_1
+	setvar VAR_0x8004, 6
+	callnative PureGold_CheckTree
+	call_if_eq VAR_RESULT, FALSE, GreenPlains_EventScript_Sign3_1
 	msgbox Route42_Text_Sign7, MSGBOX_NPC
 	giveitem ITEM_YELLOW_SCARF
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
 	releaseall
-	special DaisyMassageServices
+	setvar VAR_0x8004, 6
+	callnative PureGold_PickTree
 	end

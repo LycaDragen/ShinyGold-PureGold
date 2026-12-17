@@ -27,13 +27,9 @@ AzaleaTown_Interior5_EventScript_KurtMakesBalls::
 @ meanwhile he works at his desk (object 3).
 AzaleaTown_Interior5_EventScript_KurtTryTakeGSBall::
 	@ a BALL made from an APRICORN comes first
-	goto_if_set 0x1138, AzaleaTown_Interior5_EventScript_KurtMakesBalls
-	goto_if_set 0x1139, AzaleaTown_Interior5_EventScript_KurtMakesBalls
-	goto_if_set 0x113A, AzaleaTown_Interior5_EventScript_KurtMakesBalls
-	goto_if_set 0x113B, AzaleaTown_Interior5_EventScript_KurtMakesBalls
-	goto_if_set 0x113C, AzaleaTown_Interior5_EventScript_KurtMakesBalls
-	goto_if_set 0x113D, AzaleaTown_Interior5_EventScript_KurtMakesBalls
-	goto_if_set 0x113E, AzaleaTown_Interior5_EventScript_KurtMakesBalls
+	callnative PureGold_KurtConvertOldFlags
+	callnative PureGold_KurtHasPending
+	goto_if_eq VAR_RESULT, TRUE, AzaleaTown_Interior5_EventScript_KurtMakesBalls
 	checkitem ITEM_RED_ORB
 	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtMakesBalls
 	msgbox AzaleaTown_Interior5_Text_KurtWhatIsThat, MSGBOX_NPC
@@ -84,31 +80,162 @@ AzaleaTown_Interior5_EventScript_BaldingMan_2::
 	setflag 0x1065
 	end
 
+@ Pure Gold: pick one APRICORN from a menu; after 500 steps KURT gives 5 BALLS of its kind.
 AzaleaTown_Interior5_EventScript_BaldingMan_4::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
-	call_if_set 0x1138, AzaleaTown_Interior5_EventScript_BaldingMan_7
-	call_if_set 0x1139, AzaleaTown_Interior5_EventScript_BaldingMan_8
-	call_if_set 0x113A, AzaleaTown_Interior5_EventScript_BaldingMan_9
-	call_if_set 0x113B, AzaleaTown_Interior5_EventScript_BaldingMan_10
-	call_if_set 0x113C, AzaleaTown_Interior5_EventScript_BaldingMan_11
-	call_if_set 0x113D, AzaleaTown_Interior5_EventScript_BaldingMan_12
-	call_if_set 0x113E, AzaleaTown_Interior5_EventScript_BaldingMan_13
-	checkitem ITEM_UP_GRADE
-	call_if_ge VAR_RESULT, 1, AzaleaTown_Interior5_EventScript_BaldingMan_15
-	checkitem ITEM_GREEN_SCARF
-	call_if_ge VAR_RESULT, 1, AzaleaTown_Interior5_EventScript_BaldingMan_16
-	checkitem ITEM_DEEP_SEA_TOOTH
-	call_if_ge VAR_RESULT, 1, AzaleaTown_Interior5_EventScript_BaldingMan_17
-	checkitem ITEM_RED_SCARF
-	call_if_ge VAR_RESULT, 1, AzaleaTown_Interior5_EventScript_BaldingMan_18
-	checkitem ITEM_PINK_SCARF
-	call_if_ge VAR_RESULT, 1, AzaleaTown_Interior5_EventScript_BaldingMan_19
-	checkitem ITEM_BLUE_SCARF
-	call_if_ge VAR_RESULT, 1, AzaleaTown_Interior5_EventScript_BaldingMan_20
-	checkitem ITEM_YELLOW_SCARF
-	call_if_ge VAR_RESULT, 1, AzaleaTown_Interior5_EventScript_BaldingMan_21
+	callnative PureGold_KurtConvertOldFlags
+	callnative PureGold_KurtHasPending
+	goto_if_eq VAR_RESULT, TRUE, AzaleaTown_Interior5_EventScript_KurtBallsPending
+	callnative PureGold_PlayerHasApricorns
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
+	message AzaleaTown_Interior5_Text_KurtWhichApricorn
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_PG_APRICORNS, FALSE
+	goto_if_eq VAR_RESULT, 0, AzaleaTown_Interior5_EventScript_KurtPickRed
+	goto_if_eq VAR_RESULT, 1, AzaleaTown_Interior5_EventScript_KurtPickBlue
+	goto_if_eq VAR_RESULT, 2, AzaleaTown_Interior5_EventScript_KurtPickYellow
+	goto_if_eq VAR_RESULT, 3, AzaleaTown_Interior5_EventScript_KurtPickGreen
+	goto_if_eq VAR_RESULT, 4, AzaleaTown_Interior5_EventScript_KurtPickPink
+	goto_if_eq VAR_RESULT, 5, AzaleaTown_Interior5_EventScript_KurtPickWhite
+	goto_if_eq VAR_RESULT, 6, AzaleaTown_Interior5_EventScript_KurtPickBlack
+	closemessage
+	release
 	end
+
+AzaleaTown_Interior5_EventScript_KurtPickRed::
+	setvar VAR_0x8004, 3
+	callnative PureGold_KurtCheckApricorn
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtNoApricorn
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_13, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_ReleaseEnd
+	setvar VAR_0x8004, 3
+	goto AzaleaTown_Interior5_EventScript_KurtStartBalls
+
+AzaleaTown_Interior5_EventScript_KurtPickBlue::
+	setvar VAR_0x8004, 5
+	callnative PureGold_KurtCheckApricorn
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtNoApricorn
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_15, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_ReleaseEnd
+	setvar VAR_0x8004, 5
+	goto AzaleaTown_Interior5_EventScript_KurtStartBalls
+
+AzaleaTown_Interior5_EventScript_KurtPickYellow::
+	setvar VAR_0x8004, 6
+	callnative PureGold_KurtCheckApricorn
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtNoApricorn
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_16, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_ReleaseEnd
+	setvar VAR_0x8004, 6
+	goto AzaleaTown_Interior5_EventScript_KurtStartBalls
+
+AzaleaTown_Interior5_EventScript_KurtPickGreen::
+	setvar VAR_0x8004, 1
+	callnative PureGold_KurtCheckApricorn
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtNoApricorn
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_11, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_ReleaseEnd
+	setvar VAR_0x8004, 1
+	goto AzaleaTown_Interior5_EventScript_KurtStartBalls
+
+AzaleaTown_Interior5_EventScript_KurtPickPink::
+	setvar VAR_0x8004, 4
+	callnative PureGold_KurtCheckApricorn
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtNoApricorn
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_14, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_ReleaseEnd
+	setvar VAR_0x8004, 4
+	goto AzaleaTown_Interior5_EventScript_KurtStartBalls
+
+AzaleaTown_Interior5_EventScript_KurtPickWhite::
+	setvar VAR_0x8004, 0
+	callnative PureGold_KurtCheckApricorn
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtNoApricorn
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_10, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_ReleaseEnd
+	setvar VAR_0x8004, 0
+	goto AzaleaTown_Interior5_EventScript_KurtStartBalls
+
+AzaleaTown_Interior5_EventScript_KurtPickBlack::
+	setvar VAR_0x8004, 2
+	callnative PureGold_KurtCheckApricorn
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtNoApricorn
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_12, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_ReleaseEnd
+	setvar VAR_0x8004, 2
+	goto AzaleaTown_Interior5_EventScript_KurtStartBalls
+
+AzaleaTown_Interior5_EventScript_KurtNoApricorn::
+	msgbox AzaleaTown_Interior5_Text_KurtNoApricorn, MSGBOX_NPC
+	release
+	end
+
+AzaleaTown_Interior5_EventScript_KurtStartBalls::
+	callnative PureGold_KurtStartBalls
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_17, MSGBOX_NPC
+	release
+	end
+
+AzaleaTown_Interior5_EventScript_KurtBallsPending::
+	callnative CheckSaveBlockExtStepCounter
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_BaldingMan_23
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_6, MSGBOX_NPC
+	call_if_ne 0x4650, 0, AzaleaTown_Interior5_EventScript_KurtGive0
+	call_if_ne 0x4651, 0, AzaleaTown_Interior5_EventScript_KurtGive1
+	call_if_ne 0x4652, 0, AzaleaTown_Interior5_EventScript_KurtGive2
+	call_if_ne 0x4653, 0, AzaleaTown_Interior5_EventScript_KurtGive3
+	call_if_ne 0x4654, 0, AzaleaTown_Interior5_EventScript_KurtGive4
+	call_if_ne 0x4655, 0, AzaleaTown_Interior5_EventScript_KurtGive5
+	call_if_ne 0x4656, 0, AzaleaTown_Interior5_EventScript_KurtGive6
+	msgbox AzaleaTown_Interior5_Text_BaldingMan_7, MSGBOX_NPC
+	release
+	end
+
+AzaleaTown_Interior5_EventScript_KurtGive0::
+	giveitem ITEM_DIVE_BALL, 0x4650
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtGiveDone
+	setvar 0x4650, 0
+	return
+
+AzaleaTown_Interior5_EventScript_KurtGive1::
+	giveitem ITEM_LUXURY_BALL, 0x4651
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtGiveDone
+	setvar 0x4651, 0
+	return
+
+AzaleaTown_Interior5_EventScript_KurtGive2::
+	giveitem ITEM_TIMER_BALL, 0x4652
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtGiveDone
+	setvar 0x4652, 0
+	return
+
+AzaleaTown_Interior5_EventScript_KurtGive3::
+	giveitem ITEM_NEST_BALL, 0x4653
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtGiveDone
+	setvar 0x4653, 0
+	return
+
+AzaleaTown_Interior5_EventScript_KurtGive4::
+	giveitem ITEM_REPEAT_BALL, 0x4654
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtGiveDone
+	setvar 0x4654, 0
+	return
+
+AzaleaTown_Interior5_EventScript_KurtGive5::
+	giveitem ITEM_NET_BALL, 0x4655
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtGiveDone
+	setvar 0x4655, 0
+	return
+
+AzaleaTown_Interior5_EventScript_KurtGive6::
+	giveitem ITEM_PREMIER_BALL, 0x4656
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_Interior5_EventScript_KurtGiveDone
+	setvar 0x4656, 0
+	return
+
+AzaleaTown_Interior5_EventScript_KurtGiveDone::
+	return
 
 AzaleaTown_Interior5_Movement_BaldingMan_1::
 	walk_fast_left

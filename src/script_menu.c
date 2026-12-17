@@ -518,6 +518,25 @@ static const struct MenuAction sMultichoiceList_SG_Empty[] = {
     { gText_EmptyLinkService1 }
 };
 
+// Pure Gold: KURT's APRICORN menu, in Gold/Silver order.
+static const u8 sText_PG_Red[] = _("RED");
+static const u8 sText_PG_Blue[] = _("BLUE");
+static const u8 sText_PG_Yellow[] = _("YELLOW");
+static const u8 sText_PG_Green[] = _("GREEN");
+static const u8 sText_PG_Pink[] = _("PINK");
+static const u8 sText_PG_White[] = _("WHITE");
+static const u8 sText_PG_BlackApricorn[] = _("BLACK");
+
+static const struct MenuAction sMultichoiceList_PG_Apricorns[] = {
+    { sText_PG_Red },
+    { sText_PG_Blue },
+    { sText_PG_Yellow },
+    { sText_PG_Green },
+    { sText_PG_Pink },
+    { sText_PG_White },
+    { sText_PG_BlackApricorn }
+};
+
 static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_YES_NO]                                     = MULTICHOICE(sMultichoiceList_YesNo),
     [MULTICHOICE_EEVEELUTIONS]                               = MULTICHOICE(sMultichoiceList_Eeveelutions),
@@ -590,6 +609,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_SG_67]                                      = MULTICHOICE(sMultichoiceList_SG_Empty),
     [MULTICHOICE_SG_68]                                      = MULTICHOICE(sMultichoiceList_SG_Empty),
     [MULTICHOICE_SG_69]                                      = MULTICHOICE(sMultichoiceList_SG_Empty),
+    [MULTICHOICE_PG_APRICORNS]                               = MULTICHOICE(sMultichoiceList_PG_Apricorns),
 };
 
 // From Cool to Berries goes unused

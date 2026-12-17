@@ -711,3 +711,13 @@ const u32 gItemIconPalette_PowderJar[] = INCBIN_U32("graphics/items/icon_palette
 const u32 gItemIconPalette_Ruby[] = INCBIN_U32("graphics/items/icon_palettes/ruby.gbapal.lz");
 const u32 gItemIcon_Gem[] = INCBIN_U32("graphics/items/icons/gem.4bpp.lz");
 const u32 gItemIconPalette_Sapphire[] = INCBIN_U32("graphics/items/icon_palettes/sapphire.gbapal.lz");
+
+// Pure Gold: one APRICORN icon, recoloured for each colour.
+const u32 gItemIcon_Apricorn[] = INCBIN_U32("graphics/items/icons/apricorn.4bpp.lz");
+const u32 gItemIconPalette_ApricornRed[] = INCBIN_U32("graphics/items/icon_palettes/apricorn_red.gbapal.lz");
+const u32 gItemIconPalette_ApricornBlue[] = INCBIN_U32("graphics/items/icon_palettes/apricorn_blue.gbapal.lz");
+const u32 gItemIconPalette_ApricornPink[] = INCBIN_U32("graphics/items/icon_palettes/apricorn_pink.gbapal.lz");
+const u32 gItemIconPalette_ApricornGreen[] = INCBIN_U32("graphics/items/icon_palettes/apricorn_green.gbapal.lz");
+const u32 gItemIconPalette_ApricornYellow[] = INCBIN_U32("graphics/items/icon_palettes/apricorn_yellow.gbapal.lz");
+const u32 gItemIconPalette_ApricornWhite[] = INCBIN_U32("graphics/items/icon_palettes/apricorn_white.gbapal.lz");
+const u32 gItemIconPalette_ApricornBlack[] = INCBIN_U32("graphics/items/icon_palettes/apricorn_black.gbapal.lz");

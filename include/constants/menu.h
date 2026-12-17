@@ -75,6 +75,8 @@
 #define MULTICHOICE_SG_67                                      67
 #define MULTICHOICE_SG_68                                      68
 #define MULTICHOICE_SG_69                                      69
+// Pure Gold
+#define MULTICHOICE_PG_APRICORNS                               70
 
 #define MULTICHOICE_NONE                                      255
 

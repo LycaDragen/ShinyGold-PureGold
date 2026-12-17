@@ -65,11 +65,15 @@ Route37_EventScript_Sign2::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GreenPlains_EventScript_Sign3_1
+	setvar VAR_0x8004, 1
+	callnative PureGold_CheckTree
+	call_if_eq VAR_RESULT, FALSE, GreenPlains_EventScript_Sign3_1
 	msgbox Route37_Text_Sign2, MSGBOX_NPC
 	giveitem ITEM_RED_SCARF
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
 	releaseall
-	special DaisyMassageServices
+	setvar VAR_0x8004, 1
+	callnative PureGold_PickTree
 	end
 
 @ ShinyGold: moved from data/maps/GreenPlains/scripts.inc (map removed)
@@ -77,11 +81,15 @@ GreenPlains_EventScript_Sign3::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GreenPlains_EventScript_Sign3_1
+	setvar VAR_0x8004, 2
+	callnative PureGold_CheckTree
+	call_if_eq VAR_RESULT, FALSE, GreenPlains_EventScript_Sign3_1
 	msgbox GreenPlains_Text_Sign3_1, MSGBOX_NPC
 	giveitem ITEM_DEEP_SEA_TOOTH
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
 	releaseall
-	special DaisyMassageServices
+	setvar VAR_0x8004, 2
+	callnative PureGold_PickTree
 	end
 
 @ ShinyGold: moved from data/maps/GreenPlains/scripts.inc (map removed)
@@ -89,9 +97,13 @@ GreenPlains_EventScript_Sign4::
 	special GetQuestLogState
 	call_if_eq VAR_RESULT, 2, EventScript_ReleaseEnd
 	special QuestLog_CutRecording
-	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, GreenPlains_EventScript_Sign3_1
+	setvar VAR_0x8004, 3
+	callnative PureGold_CheckTree
+	call_if_eq VAR_RESULT, FALSE, GreenPlains_EventScript_Sign3_1
 	msgbox GreenPlains_Text_Sign4, MSGBOX_NPC
 	giveitem ITEM_BLUE_SCARF
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ReleaseEnd
 	releaseall
-	special DaisyMassageServices
+	setvar VAR_0x8004, 3
+	callnative PureGold_PickTree
 	end

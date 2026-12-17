@@ -3,7 +3,51 @@
 @ you enter with one POKéMON, and catching a bug ends the contest. The hack has no clock, so the contest is
 @ open after certain story events instead of on Tuesdays, Thursdays and Saturdays (see NationalPark_Interior1).
 NationalPark_BugContest_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, NationalPark_BugContest_OnResume
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, NationalPark_BugContest_OnFrame
 	.byte 0
+
+@ Pure Gold: the contest now uses the real NATIONAL PARK and its normal grass encounters
+@ (src/wild_encounter.c picks the bug). After a battle, a caught bug ends the contest.
+NationalPark_BugContest_OnResume::
+	getpartysize
+	copyvar VAR_TEMP_1, VAR_RESULT
+	end
+
+NationalPark_BugContest_OnFrame::
+	map_script_2 VAR_TEMP_1, 2, NationalPark_BugContest_EventScript_CaughtBugFrame
+	.2byte 0
+
+NationalPark_BugContest_EventScript_CaughtBugFrame::
+	setvar VAR_TEMP_1, 0
+	goto NationalPark_BugContest_EventScript_CaughtBug
+
+@ Walking to a gate asks whether to finish the contest.
+NationalPark_BugContest_EventScript_LeaveSouth::
+	lockall
+	msgbox NationalPark_BugContest_Text_FinishNow, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, NationalPark_BugContest_EventScript_Judging
+	applymovement OBJ_EVENT_ID_PLAYER, NationalPark_BugContest_Movement_StepUp
+	waitmovement 0
+	releaseall
+	end
+
+NationalPark_BugContest_EventScript_LeaveEast::
+	lockall
+	msgbox NationalPark_BugContest_Text_FinishNow, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, NationalPark_BugContest_EventScript_Judging
+	applymovement OBJ_EVENT_ID_PLAYER, NationalPark_BugContest_Movement_StepLeft
+	waitmovement 0
+	releaseall
+	end
+
+NationalPark_BugContest_Movement_StepUp:
+	walk_up
+	step_end
+
+NationalPark_BugContest_Movement_StepLeft:
+	walk_left
+	step_end
 
 @ The guard at the gate: talk to him to finish early.
 NationalPark_BugContest_EventScript_Guard::
