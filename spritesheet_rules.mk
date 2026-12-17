@@ -157,6 +157,9 @@ $(OBJEVENTGFXDIR)/pokemon/suicune.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/pokemon/miltank.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 
+$(OBJEVENTGFXDIR)/pokemon/ampharos.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/pryce.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
