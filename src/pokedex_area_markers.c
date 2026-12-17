@@ -26,9 +26,9 @@ struct PAM_TaskData
 };
 
 enum {
-    MARKER_CIRCULAR,
-    MARKER_SMALL_H,
-    MARKER_SMALL_V,
+    MARKER_CIRCULAR_ = MARKER_CIRCULAR,
+    MARKER_SMALL_H_ = MARKER_SMALL_H,
+    MARKER_SMALL_V_ = MARKER_SMALL_V,
     MARKER_MED_H,
     MARKER_MED_V,
     MARKER_LARGE_H,
@@ -265,6 +265,13 @@ void GetAreaMarkerSubsprite(s32 i, s32 dexArea, struct Subsprite * subsprites)
     subsprites[i] = *sSubsprites[sAreaMarkers[dexArea][0]];
     subsprites[i].x = sAreaMarkers[dexArea][1];
     subsprites[i].y = sAreaMarkers[dexArea][2];
+}
+
+void GetAreaMarkerSubspriteXY(s32 i, s32 shape, s32 x, s32 y, struct Subsprite * subsprites)
+{
+    subsprites[i] = *sSubsprites[shape];
+    subsprites[i].x = x;
+    subsprites[i].y = y;
 }
 
 u8 GetNumPokedexAreaMarkers(u8 taskId)

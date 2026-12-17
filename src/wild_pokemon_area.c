@@ -146,6 +146,81 @@ static const struct
     { sDexAreas_Sevii7, ARRAY_COUNT(sDexAreas_Sevii7) }
 };
 
+// Pure Gold: markers on the Johto area map (map pixel + 32 in x), several per map section.
+static const struct { u8 mapSec; u8 shape; s8 x; s8 y; } sJohtoAreaMarkers[] = {
+    { MAPSEC_NEW_BARK_TOWN, MARKER_CIRCULAR, 97, 48 },
+    { MAPSEC_CHERRYGROVE_CITY, MARKER_CIRCULAR, 85, 48 },
+    { MAPSEC_VIOLET_CITY, MARKER_CIRCULAR, 75, 29 },
+    { MAPSEC_AZALEA_TOWN, MARKER_CIRCULAR, 67, 57 },
+    { MAPSEC_GOLDENROD_CITY, MARKER_CIRCULAR, 60, 45 },
+    { MAPSEC_ECRUTEAK_CITY, MARKER_CIRCULAR, 68, 17 },
+    { MAPSEC_OLIVINE_CITY, MARKER_CIRCULAR, 49, 30 },
+    { MAPSEC_CIANWOOD_CITY, MARKER_CIRCULAR, 36, 42 },
+    { MAPSEC_MAHOGANY_TOWN, MARKER_CIRCULAR, 80, 17 },
+    { MAPSEC_BLACKTHORN_CITY, MARKER_CIRCULAR, 95, 15 },
+    { MAPSEC_INDIGO_PLATEAU, MARKER_CIRCULAR, 115, 10 },
+    { MAPSEC_SPROUT_TOWER, MARKER_CIRCULAR, 75, 29 },
+    { MAPSEC_SLOWPOKE_WELL, MARKER_CIRCULAR, 67, 57 },
+    { MAPSEC_RADIO_TOWER, MARKER_CIRCULAR, 60, 45 },
+    { MAPSEC_LIGHTHOUSE, MARKER_CIRCULAR, 49, 30 },
+    { MAPSEC_DRAGONS_DEN, MARKER_CIRCULAR, 95, 15 },
+    { MAPSEC_ROUTE_29, MARKER_CIRCULAR, 91, 48 },
+    { MAPSEC_ROUTE_30, MARKER_SMALL_V, 85, 34 },
+    { MAPSEC_ROUTE_31, MARKER_CIRCULAR, 81, 29 },
+    { MAPSEC_ROUTE_32, MARKER_SMALL_V, 75, 34 },
+    { MAPSEC_ROUTE_32, MARKER_SMALL_V, 75, 44 },
+    { MAPSEC_ROUTE_33, MARKER_CIRCULAR, 73, 57 },
+    { MAPSEC_ROUTE_34, MARKER_SMALL_V, 60, 49 },
+    { MAPSEC_ROUTE_35, MARKER_SMALL_V, 60, 31 },
+    { MAPSEC_ROUTE_36, MARKER_SMALL_H, 62, 29 },
+    { MAPSEC_ROUTE_37, MARKER_SMALL_V, 66, 21 },
+    { MAPSEC_ROUTE_38, MARKER_SMALL_H, 50, 17 },
+    { MAPSEC_ROUTE_38, MARKER_SMALL_H, 57, 17 },
+    { MAPSEC_ROUTE_39, MARKER_SMALL_V, 51, 16 },
+    { MAPSEC_ROUTE_39, MARKER_SMALL_V, 51, 23 },
+    { MAPSEC_ROUTE_39, MARKER_CIRCULAR, 52, 30 },
+    { MAPSEC_ROUTE_40, MARKER_SMALL_V, 45, 29 },
+    { MAPSEC_ROUTE_40, MARKER_SMALL_V, 45, 36 },
+    { MAPSEC_ROUTE_40, MARKER_CIRCULAR, 45, 30 },
+    { MAPSEC_ROUTE_41, MARKER_CIRCULAR, 42, 42 },
+    { MAPSEC_ROUTE_42, MARKER_CIRCULAR, 74, 17 },
+    { MAPSEC_ROUTE_43, MARKER_SMALL_V, 80, 4 },
+    { MAPSEC_ROUTE_44, MARKER_SMALL_H, 86, 17 },
+    { MAPSEC_ROUTE_45, MARKER_SMALL_V, 94, 20 },
+    { MAPSEC_ROUTE_45, MARKER_SMALL_V, 94, 29 },
+    { MAPSEC_ROUTE_46, MARKER_SMALL_V, 94, 39 },
+    { MAPSEC_ROUTE_27, MARKER_SMALL_H, 100, 48 },
+    { MAPSEC_ROUTE_27, MARKER_SMALL_H, 108, 48 },
+    { MAPSEC_ROUTE_26, MARKER_SMALL_V, 115, 32 },
+    { MAPSEC_ROUTE_26, MARKER_SMALL_V, 115, 40 },
+    { MAPSEC_ROUTE_28, MARKER_SMALL_H, 107, 32 },
+    { MAPSEC_VICTORY_ROAD_2, MARKER_CIRCULAR, 115, 19 },
+    { MAPSEC_MT_SILVER, MARKER_CIRCULAR, 107, 32 },
+    { MAPSEC_TOHJO_FALLS, MARKER_CIRCULAR, 107, 48 },
+    { MAPSEC_DARK_CAVE, MARKER_CIRCULAR, 84, 29 },
+    { MAPSEC_DARK_CAVE, MARKER_CIRCULAR, 94, 29 },
+    { MAPSEC_MT_MORTAR, MARKER_CIRCULAR, 74, 17 },
+    { MAPSEC_LAKE_OF_RAGE, MARKER_CIRCULAR, 80, 4 },
+    { MAPSEC_ICE_PATH, MARKER_CIRCULAR, 89, 17 },
+    { MAPSEC_NATIONAL_PARK, MARKER_CIRCULAR, 60, 29 },
+    { MAPSEC_ILEX_FOREST, MARKER_CIRCULAR, 60, 57 },
+    { MAPSEC_UNION_CAVE, MARKER_CIRCULAR, 75, 57 },
+    { MAPSEC_RUINS_OF_ALPH, MARKER_CIRCULAR, 71, 36 },
+    { MAPSEC_WHIRL_ISLANDS, MARKER_CIRCULAR, 41, 42 },
+};
+
+static s32 AddJohtoMarkers(u16 mapSecId, s32 areaCount, struct Subsprite * subsprites, u8 * seen)
+{
+    s32 i;
+    if (mapSecId >= MAPSEC_NONE || seen[mapSecId])
+        return areaCount;
+    seen[mapSecId] = TRUE;
+    for (i = 0; i < (s32)ARRAY_COUNT(sJohtoAreaMarkers) && areaCount < 120; i++)
+        if (sJohtoAreaMarkers[i].mapSec == mapSecId)
+            GetAreaMarkerSubspriteXY(areaCount++, sJohtoAreaMarkers[i].shape, sJohtoAreaMarkers[i].x, sJohtoAreaMarkers[i].y, subsprites);
+    return areaCount;
+}
+
 // Scans for the given species and populates 'subsprites' with the area markers.
 // Returns the number of areas where the species was found.
 s32 GetSpeciesPokedexAreaMarkers(u16 species, struct Subsprite * subsprites)
@@ -162,6 +237,15 @@ s32 GetSpeciesPokedexAreaMarkers(u16 species, struct Subsprite * subsprites)
 
     if (IsRoamerSpecies(species))
         return GetRoamerPokedexAreaMarkers(species, subsprites);
+
+    // Pure Gold: only Johto is drawn; Kanto-only species show AREA UNKNOWN.
+    {
+        u8 seen[MAPSEC_NONE + 1] = {0};
+        for (i = 0, areaCount = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+            if (IsSpeciesOnMap(&gWildMonHeaders[i], species))
+                areaCount = AddJohtoMarkers(GetMapSecIdFromWildMonHeader(&gWildMonHeaders[i]), areaCount, subsprites, seen);
+        return areaCount;
+    }
 
     seviiAreas = GetUnlockedSeviiAreas();
     alteringCaveCount = 0;
@@ -221,6 +305,10 @@ static s32 GetRoamerPokedexAreaMarkers(u16 species, struct Subsprite * subsprite
     mapSecId = GetRoamerLocationMapSectionId(species);
     if (mapSecId == MAPSEC_NONE)
         return 0;
+    {
+        u8 seen[MAPSEC_NONE + 1] = {0};
+        return AddJohtoMarkers(mapSecId, 0, subsprites, seen);
+    }
 
     areaCount = 0;
     tableIndex = 0;

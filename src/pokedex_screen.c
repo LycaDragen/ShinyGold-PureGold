@@ -3296,7 +3296,7 @@ u8 DexScreen_DrawMonAreaPage(void)
     FillBgTilemapBufferRect_Palette0(2, 0, 0, 0, 30, 20);
     FillBgTilemapBufferRect_Palette0(1, 0, 0, 0, 30, 20);
 
-    sPokedexScreenData->unlockedSeviiAreas = GetUnlockedSeviiAreas();
+    sPokedexScreenData->unlockedSeviiAreas = 0; // Pure Gold: Johto map only, no Sevii panels
     kantoMapVoff = 4;
     // If any of the postgame islands are unlocked, Kanto map needs to be flush with the
     // top of the screen.
