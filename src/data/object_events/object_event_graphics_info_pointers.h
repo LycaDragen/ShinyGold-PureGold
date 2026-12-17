@@ -85,6 +85,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Erika;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Koga;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Falkner;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Clair;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Kurt;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pryce;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Chuck;
@@ -335,4 +336,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_JASMINE] = &gObjectEventGraphicsInfo_Jasmine,
     [OBJ_EVENT_GFX_PRYCE] = &gObjectEventGraphicsInfo_Pryce,
     [OBJ_EVENT_GFX_CLAIR] = &gObjectEventGraphicsInfo_Clair,
+    [OBJ_EVENT_GFX_KURT] = &gObjectEventGraphicsInfo_Kurt,
 };

@@ -486,6 +486,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_JASMINE 0x1129
 #define OBJ_EVENT_PAL_TAG_PRYCE 0x112A
 #define OBJ_EVENT_PAL_TAG_CLAIR 0x112B
+#define OBJ_EVENT_PAL_TAG_KURT 0x112C
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -517,6 +518,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Seagallop,               OBJ_EVENT_PAL_TAG_SEAGALLOP},
     {gObjectEventPal_Falkner,                 OBJ_EVENT_PAL_TAG_FALKNER},
     {gObjectEventPal_Clair, OBJ_EVENT_PAL_TAG_CLAIR},
+    {gObjectEventPal_Kurt, OBJ_EVENT_PAL_TAG_KURT},
     {gObjectEventPal_Pryce, OBJ_EVENT_PAL_TAG_PRYCE},
     {gObjectEventPal_Jasmine, OBJ_EVENT_PAL_TAG_JASMINE},
     {gObjectEventPal_Chuck, OBJ_EVENT_PAL_TAG_CHUCK},
