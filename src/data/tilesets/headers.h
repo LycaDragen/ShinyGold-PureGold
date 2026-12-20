@@ -769,3 +769,15 @@ const struct Tileset gTileset_HnsRuinsOfAlphOutside =
     .metatileAttributes = gMetatileAttributes_HnsRuinsOfAlphOutside,
     .callback = NULL,
 };
+
+// Pure Gold: tileset from Pokemon Heart & Soul (credits: Crystal Advance/Kertra, Ekat99, TheDeadHeroAlistair, Johto Redrawn Team)
+const struct Tileset gTileset_HnsGoldenrod =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsGoldenrod,
+    .palettes = gTilesetPalettes_HnsGoldenrod,
+    .metatiles = gMetatiles_HnsGoldenrod,
+    .metatileAttributes = gMetatileAttributes_HnsGoldenrod,
+    .callback = NULL,
+};

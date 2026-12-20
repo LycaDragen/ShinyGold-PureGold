@@ -1613,6 +1613,18 @@
       "blockdata_filepath": "data/layouts/GoldenrodCity/map.bin"
     },
     {
+      "id": "LAYOUT_GOLDENROD_CITY_HNS",
+      "name": "GoldenrodCityHnS_Layout",
+      "width": 58,
+      "height": 46,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsGoldenrod",
+      "border_filepath": "data/layouts/GoldenrodCityHnS/border.bin",
+      "blockdata_filepath": "data/layouts/GoldenrodCityHnS/map.bin"
+    },
+    {
       "id": "LAYOUT_ECRUTEAK_CITY",
       "name": "EcruteakCity_Layout",
       "width": 44,
@@ -1768,6 +1780,18 @@
       "secondary_tileset": "gTileset_SaffronCity",
       "border_filepath": "data/layouts/Route34/border.bin",
       "blockdata_filepath": "data/layouts/Route34/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE34_HNS",
+      "name": "Route34HnS_Layout",
+      "width": 60,
+      "height": 90,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsGoldenrod",
+      "border_filepath": "data/layouts/Route34HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route34HnS/map.bin"
     },
     {},
     {},

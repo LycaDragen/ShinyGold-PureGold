@@ -15,7 +15,7 @@ GoldenrodCity_EventScript_OnTransition_1::
 
 GoldenrodCity_EventScript_OnTransition_2::
 	goto_if_unset FLAG_PENDING_DAYCARE_EGG, GoldenrodCity_EventScript_OnTransition_3
-	setobjectxyperm 1, 16, 14
+	setobjectxyperm 1, 31, 39
 
 GoldenrodCity_EventScript_OnTransition_3::
 	return

@@ -205,3 +205,6 @@ const u32 gMetatileAttributes_HnsJohtoNorthEast[] = INCBIN_U32("data/tilesets/pr
 
 const u16 gMetatiles_HnsRuinsOfAlphOutside[] = INCBIN_U16("data/tilesets/secondary/hns_ruins_of_alph_outside/metatiles.bin");
 const u32 gMetatileAttributes_HnsRuinsOfAlphOutside[] = INCBIN_U32("data/tilesets/secondary/hns_ruins_of_alph_outside/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsGoldenrod[] = INCBIN_U16("data/tilesets/secondary/hns_goldenrod/metatiles.bin");
+const u32 gMetatileAttributes_HnsGoldenrod[] = INCBIN_U32("data/tilesets/secondary/hns_goldenrod/metatile_attributes.bin");
