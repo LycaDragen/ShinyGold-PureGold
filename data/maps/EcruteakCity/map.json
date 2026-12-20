@@ -1,7 +1,7 @@
 {
   "id": "MAP_ECRUTEAK_CITY",
   "name": "EcruteakCity",
-  "layout": "LAYOUT_ECRUTEAK_CITY",
+  "layout": "LAYOUT_ECRUTEAK_CITY_HNS",
   "music": "MUS_HG_ECRUTEAK",
   "region_map_section": "MAPSEC_ECRUTEAK_CITY",
   "requires_flash": false,
@@ -16,7 +16,7 @@
   "connections": [
     {
       "map": "MAP_ROUTE37",
-      "offset": 12,
+      "offset": 24,
       "direction": "down"
     },
     {
@@ -29,8 +29,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS",
-      "x": 25,
-      "y": 30,
+      "x": 35,
+      "y": 43,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
       "movement_range_x": 1,
@@ -43,8 +43,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN",
-      "x": 13,
-      "y": 22,
+      "x": 22,
+      "y": 42,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
       "movement_range_x": 1,
@@ -57,8 +57,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_2",
-      "x": 26,
-      "y": 23,
+      "x": 36,
+      "y": 32,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -71,8 +71,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN",
-      "x": 14,
-      "y": 16,
+      "x": 51,
+      "y": 34,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 0,
@@ -85,8 +85,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-      "x": 22,
-      "y": 17,
+      "x": 19,
+      "y": 22,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 0,
@@ -99,8 +99,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
-      "x": 7,
-      "y": 10,
+      "x": 52,
+      "y": 49,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
@@ -113,8 +113,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RED_NORMAL",
-      "x": 25,
-      "y": 14,
+      "x": 19,
+      "y": 15,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_INVISIBLE",
       "movement_range_x": 0,
@@ -127,8 +127,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POKE_MANIAC",
-      "x": 15,
-      "y": 7,
+      "x": 27,
+      "y": 18,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
@@ -141,85 +141,85 @@
   ],
   "warp_events": [
     {
-      "x": 33,
-      "y": 23,
+      "x": 48,
+      "y": 40,
       "elevation": 3,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR9",
       "dest_warp_id": "0"
     },
     {
-      "x": 27,
-      "y": 28,
+      "x": 39,
+      "y": 47,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR10",
       "dest_warp_id": "0"
     },
     {
-      "x": 9,
-      "y": 22,
+      "x": 19,
+      "y": 40,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR13",
       "dest_warp_id": "0"
     },
     {
-      "x": 17,
-      "y": 28,
+      "x": 28,
+      "y": 47,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR12",
       "dest_warp_id": "0"
     },
     {
-      "x": 27,
-      "y": 22,
+      "x": 39,
+      "y": 40,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR4",
       "dest_warp_id": "0"
     },
     {
-      "x": 9,
-      "y": 6,
+      "x": 22,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR1",
       "dest_warp_id": "0"
     },
     {
-      "x": 10,
-      "y": 28,
+      "x": 20,
+      "y": 48,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR5",
       "dest_warp_id": "0"
     },
     {
-      "x": 22,
-      "y": 13,
+      "x": 39,
+      "y": 22,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR6",
       "dest_warp_id": "0"
     },
     {
-      "x": 24,
-      "y": 3,
+      "x": 57,
+      "y": 25,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR7",
       "dest_warp_id": "1"
     },
     {
-      "x": 41,
-      "y": 8,
+      "x": 58,
+      "y": 26,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR8",
       "dest_warp_id": "0"
     },
     {
-      "x": 4,
-      "y": 19,
+      "x": 8,
+      "y": 35,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR2",
       "dest_warp_id": "0"
     },
     {
-      "x": 39,
-      "y": 27,
+      "x": 55,
+      "y": 42,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR3",
       "dest_warp_id": "0"
@@ -229,48 +229,48 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 13,
-      "y": 28,
+      "x": 22,
+      "y": 48,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EcruteakCity_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 19,
-      "y": 22,
+      "x": 27,
+      "y": 40,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EcruteakCity_EventScript_Sign2"
     },
     {
       "type": "sign",
-      "x": 25,
-      "y": 22,
+      "x": 36,
+      "y": 40,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EcruteakCity_EventScript_Sign3"
     },
     {
       "type": "sign",
-      "x": 6,
-      "y": 11,
+      "x": 24,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EcruteakCity_EventScript_Sign4"
     },
     {
       "type": "sign",
-      "x": 43,
-      "y": 11,
+      "x": 41,
+      "y": 25,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EcruteakCity_EventScript_Sign5"
     },
     {
       "type": "sign",
-      "x": 24,
-      "y": 21,
+      "x": 41,
+      "y": 39,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EcruteakCity_EventScript_Sign6"

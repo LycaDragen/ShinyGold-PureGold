@@ -1589,6 +1589,18 @@
       "blockdata_filepath": "data/layouts/EcruteakCity/map.bin"
     },
     {
+      "id": "LAYOUT_ECRUTEAK_CITY_HNS",
+      "name": "EcruteakCityHnS_Layout",
+      "width": 66,
+      "height": 61,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthWest",
+      "secondary_tileset": "gTileset_HnsEcruteakCity",
+      "border_filepath": "data/layouts/EcruteakCityHnS/border.bin",
+      "blockdata_filepath": "data/layouts/EcruteakCityHnS/map.bin"
+    },
+    {
       "id": "LAYOUT_CIANWOOD_CITY",
       "name": "CianwoodCity_Layout",
       "width": 37,

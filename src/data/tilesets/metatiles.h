@@ -177,3 +177,9 @@ const u32 gMetatileAttributes_HnsJohtoGeneral[] = INCBIN_U32("data/tilesets/prim
 
 const u16 gMetatiles_HnsCherrygroveCity[] = INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/metatiles.bin");
 const u32 gMetatileAttributes_HnsCherrygroveCity[] = INCBIN_U32("data/tilesets/secondary/hns_cherrygrove_city/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsJohtoNorthWest[] = INCBIN_U16("data/tilesets/primary/hns_johto_north_west/metatiles.bin");
+const u32 gMetatileAttributes_HnsJohtoNorthWest[] = INCBIN_U32("data/tilesets/primary/hns_johto_north_west/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsEcruteakCity[] = INCBIN_U16("data/tilesets/secondary/hns_ecruteak_city/metatiles.bin");
+const u32 gMetatileAttributes_HnsEcruteakCity[] = INCBIN_U32("data/tilesets/secondary/hns_ecruteak_city/metatile_attributes.bin");
