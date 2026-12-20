@@ -96,6 +96,12 @@ Stone, Gina Leaf Stone, Dana Thunderstone, Chris Water Stone, Jose Star Piece, D
 Silk Scarf for the Pink Bow, Wilton balls, Wade berries, Joey one HP Up), picked up by talking to them. The calls
 themselves are the hack's Route 35 "Sign4" scripts. Alan and Jack had each other's phone id (Alan's calls said
 "This is JACK" and sent you to the National Park); Alan is id 18 and Jack 16 now.
+POKéGEAR radio: with the RADIO-VISIO (`ITEM_RADIO_CARD` = ITEM_TEACHY_TV, from the Goldenrod Radio Tower quiz) the
+POKéGEAR opens a PHONE/RADIO menu, and the RADIO-VISIO in the bag opens the radio directly. Channels: POKéMON MARCH,
+POKéMON LULLABY, POKé FLUTE (needs the EXPN CARD, `ITEM_EXPN_CARD` = ITEM_POKE_FLUTE) and the Unown signal (only in
+MAPSEC_RUINS_OF_ALPH). A channel only replaces the map music (`Overworld_ChangeMusicTo`), until the next map change or
+battle. SNORLAX in Vermilion wakes only while the POKé FLUTE channel plays (`Radio_IsPokeFlutePlaying`). The songs
+(MUS_RADIO_* 366-369, voicegroups 197-200) come from pokecrystal's asm via `tools/shinygold/music/gsc_to_midi.py`.
 
 Where G/S needs a clock (ShinyGold has none): the S.S. Aqua sails whenever you have the ticket, the Bug-Catching
 Contest keeps the hack's availability, Kurt's "come back tomorrow" is 500 steps, and a Lucky Number "week" is 7

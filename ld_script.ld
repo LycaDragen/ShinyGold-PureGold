@@ -991,6 +991,10 @@ SECTIONS {
         sound/songs/midi/mus_hg_lighthouse.o(.rodata);
         sound/songs/midi/mus_hg_national_park.o(.rodata);
         sound/songs/midi/mus_hg_ilex_forest.o(.rodata);
+        sound/songs/midi/mus_radio_march.o(.rodata);
+        sound/songs/midi/mus_radio_lullaby.o(.rodata);
+        sound/songs/midi/mus_radio_poke_flute.o(.rodata);
+        sound/songs/midi/mus_radio_unown.o(.rodata);
     } > ROM =0
 
     lib_rodata :

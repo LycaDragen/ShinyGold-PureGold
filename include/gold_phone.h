@@ -3,5 +3,6 @@
 
 bool8 TryStartIncomingPhoneCall(void);
 void StartPokegearScript(void);
+void StartRadioScript(void);
 
 #endif // GUARD_GOLD_PHONE_H

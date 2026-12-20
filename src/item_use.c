@@ -758,6 +758,19 @@ void FieldUseFunc_Pokegear(u8 taskId)
     SetUpItemUseOnFieldCallback(taskId);
 }
 
+// Pure Gold: the RADIO-VISIO opens the POKéGEAR's radio.
+static void ItemUseOnFieldCB_Radio(u8 taskId)
+{
+    DestroyTask(taskId);
+    StartRadioScript();
+}
+
+void FieldUseFunc_Radio(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseOnFieldCB_Radio;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
 void Task_ItemUse_CloseMessageBoxAndReturnToField_VsSeeker(u8 taskId)
 {
     Task_ItemUse_CloseMessageBoxAndReturnToField(taskId);

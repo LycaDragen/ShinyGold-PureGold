@@ -12,13 +12,9 @@ VermilionCity_Text_Man::
 VermilionCity_Text_Snorlax_1::
 	.string "SNORLAX is snoring peacefully...$"
 
-VermilionCity_Text_Snorlax_2::
-	.string "Do you want to tune in the POKéFLUTE\n"
-	.string "CHANNEL on your RADIO-VISIO?$"
-
 VermilionCity_Text_Snorlax_3::
-	.string "The RADIO-VISIO was placed near the\n"
-	.string "sleeping SNORLAX...$"
+	.string "The POKé FLUTE tune on the radio\n"
+	.string "reached the sleeping SNORLAX...$"
 
 VermilionCity_Text_Snorlax_4::
 	.string "...\p"

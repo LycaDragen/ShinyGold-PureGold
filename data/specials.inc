@@ -464,4 +464,9 @@ gSpecials::
 	def_special Phone_SetGiftWaiting @ Pure Gold
 	def_special Phone_PrepareGift @ Pure Gold
 	def_special Phone_GiftReceived @ Pure Gold
+	def_special Pokegear_HasRadio @ Pure Gold
+	def_special Pokegear_ShowMainMenu @ Pure Gold
+	def_special Radio_ShowChannels @ Pure Gold
+	def_special Radio_PlayChannel @ Pure Gold
+	def_special Radio_IsPokeFlutePlaying @ Pure Gold
 gSpecialsEnd::
