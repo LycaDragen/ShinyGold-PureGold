@@ -528,7 +528,7 @@ const struct TrainerMoney gTrainerMoneyTable[] =
     {TRAINER_CLASS_GUITARIST, 8},
     {TRAINER_CLASS_RS_GENTLEMAN, 20},
     {TRAINER_CLASS_RS_CHAMPION, 50},
-    {TRAINER_CLASS_MAGMA_LEADER, 20},
+    {TRAINER_CLASS_MAGMA_LEADER, 25},
     {TRAINER_CLASS_BATTLE_GIRL, 6},
     {TRAINER_CLASS_RS_SWIMMER_M, 2},
     {TRAINER_CLASS_POKEFAN, 20},
@@ -3757,6 +3757,7 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_TEAM_ROCKET:
         case TRAINER_CLASS_COOLTRAINER:
         case TRAINER_CLASS_ELITE_FOUR:
+        case TRAINER_CLASS_MAGMA_LEADER:
         case TRAINER_CLASS_GENTLEMAN:
         default:
             PlayBGM(MUS_VICTORY_TRAINER);

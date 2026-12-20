@@ -4816,7 +4816,7 @@ const struct Trainer gTrainers[] = {
     },
 
     [TRAINER_ELITETRAINER_LANCE] = {
-        .trainerClass = TRAINER_CLASS_ELITE_FOUR, // "ELITETRAINER"
+        .trainerClass = TRAINER_CLASS_MAGMA_LEADER, // "THE CHAMPION"
         .encounterMusic_gender = 96,
         .trainerPic = TRAINER_PIC_CUE_BALL,
         .trainerName = _("LANCE"),
