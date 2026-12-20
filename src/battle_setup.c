@@ -372,6 +372,12 @@ void StartLegendaryBattle(void)
         // Pure Gold: HGSS Ho-Oh battle theme
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_HG_VS_HO_OH);
         break;
+    case SPECIES_RAIKOU:
+    case SPECIES_ENTEI:
+    case SPECIES_SUICUNE:
+        // Pure Gold: HGSS legendary beasts battle theme
+        CreateBattleStartTask(B_TRANSITION_BLUR, MUS_HG_VS_BEASTS);
+        break;
     case SPECIES_CELEBI:
         // Pure Gold: the ILEX FOREST shrine's CELEBI is an ordinary wild battle in Crystal (wild battle music)
         CreateBattleStartTask(GetWildBattleTransition(), 0);

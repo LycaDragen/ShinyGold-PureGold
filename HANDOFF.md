@@ -25,6 +25,7 @@ Respaldo pendiente: Lyca quiere una copia de todas las ramas en **crisalidafiref
 - **v30** (hilo de dificultad): niveles nuevos entre Chuck y Débora; ejecutivos Rocket con IVs altos e IA de líder; guardia del Concurso en la entrada; Monte Mortero con el tema de la Cueva Unión.
 - **v31:** prueba con mapas de Heart & Soul. Lyca encontró texturas rotas y un bloqueo, así que **se descartó**.
 - **v32:** vuelta a los gráficos originales. Radio del POKéGEAR; arreglo del bloqueo de la Ruta 29; chicas kimono (Kuni y Sayo); Suicune fijo en la Torre Campana; Petrel con sus dos disfraces y revelación; Ariana, Archer, Mento y Karen con sprites nuevos; Dragonite con Lance; Murkrow en la Base Rocket.
+- **v34 (en preparación):** tema de combate de HGSS para Raikou, Entei y Suicune (MIDI de Lyca), tanto errantes como el Suicune fijo de la Torre Campana (`MUS_HG_VS_BEASTS`: `GetBattleBGM` en `src/pokemon.c` y `StartLegendaryBattle` en `src/battle_setup.c`).
 - **v33:** Lance campeón con el sprite retocado por Lyca y la clase "THE CHAMPION"; tema propio del campeón; tema de Eusine en sus escenas; el director real ya no aparece durante la toma de la Torre Radio.
 
 Notas detalladas para Lyca de cada versión: `novedades_v*.md` en la carpeta del proyecto `shinygold/`.
@@ -43,7 +44,7 @@ Notas detalladas para Lyca de cada versión: `novedades_v*.md` en la carpeta del
 ## Créditos de assets (ponerlos en los créditos del hack)
 - **Heart & Soul** (PokemonHnS-Development): sprites de combate de Petrel, Ariana, Archer, Mento y Karen; sprites de mapa de Petrel, Giovanni con sombrero, Murkrow y Dragonite. Sus tilesets (solo en `hns-prueba`) son de Crystal Advance (Kertra), Ekat99, TheDeadHeroAlistair y Johto Redrawn Team.
 - **aveontrainer:** hoja de mapa de Petrel.
-- **Lyca:** sprites de mapa de Mento, Karen, Ariana, Archer y Kurt; Lance campeón; MIDIs de Eusine, campeón y Cueva Unión.
+- **Lyca:** sprites de mapa de Mento, Karen, Ariana, Archer y Kurt; Lance campeón; MIDIs de Eusine, campeón, perros legendarios y Cueva Unión.
 
 ## Pendiente
 1. **Tema del Encinar, Cueva Unión y Monte Mortero:** a Lyca no le gusta el coro. Hay tres versiones para elegir (H&S, la nuestra o la nuestra sin coro v3) en `musica_johto/comparar_cueva_union/`. Falta que elija.

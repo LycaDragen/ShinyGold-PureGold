@@ -997,6 +997,7 @@ SECTIONS {
         sound/songs/midi/mus_radio_unown.o(.rodata);
         sound/songs/midi/mus_hg_eusine.o(.rodata);
         sound/songs/midi/mus_hg_vs_champion.o(.rodata);
+        sound/songs/midi/mus_hg_vs_legendary_beasts.o(.rodata);
     } > ROM =0
 
     lib_rodata :

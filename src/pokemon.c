@@ -5919,6 +5919,12 @@ static u16 GetBattleBGM(void)
             return MUS_VS_TRAINER;
         }
     }
+    // Pure Gold: HGSS battle theme for Raikou, Entei and Suicune (roaming and static)
+    {
+        u16 species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
+        if (species == SPECIES_RAIKOU || species == SPECIES_ENTEI || species == SPECIES_SUICUNE)
+            return MUS_HG_VS_BEASTS;
+    }
     return MUS_VS_WILD;
 }
 

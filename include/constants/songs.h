@@ -378,6 +378,7 @@
 #define MUS_RADIO_UNOWN           369 // Pure Gold: Ruins of Alph signal (GSC radio)
 #define MUS_HG_EUSINE             370 // Pure Gold: Eusine theme (MIDI from Lyca)
 #define MUS_HG_VS_CHAMPION        371 // Pure Gold: Champion Lance battle (MIDI from Lyca)
+#define MUS_HG_VS_BEASTS          372 // Pure Gold: HGSS Raikou/Entei/Suicune battle (MIDI from Lyca)
 
 #define MUS_NONE                    0xFFFF
 
