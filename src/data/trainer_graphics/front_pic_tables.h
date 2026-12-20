@@ -404,7 +404,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(ENGINEER, gTrainerPalette_Engineer),
     TRAINER_PAL(FISHERMAN, gTrainerPalette_Fisherman),
     TRAINER_PAL(SWIMMER_M, gTrainerPalette_SwimmerM),
-    TRAINER_PAL(CUE_BALL, gTrainerPalette_EliteFourLance), // ShinyGold: shares another palette (was gTrainerPalette_CueBall)
+    TRAINER_PAL(CUE_BALL, gTrainerPalette_PGLance), // Pure Gold: champion LANCE, sprite from Lyca
     TRAINER_PAL(GAMER, gTrainerPalette_Gamer),
     TRAINER_PAL(BEAUTY, gTrainerPalette_Beauty),
     TRAINER_PAL(SWIMMER_F, gTrainerPalette_SwimmerF),
@@ -420,10 +420,10 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(ROCKET_GRUNT_M, gTrainerPalette_RocketGruntM),
     TRAINER_PAL(COOLTRAINER_M, gTrainerPalette_CooltrainerM),
     TRAINER_PAL(COOLTRAINER_F, gTrainerPalette_Collector), // ShinyGold: shares another palette (was gTrainerPalette_CooltrainerF)
-    TRAINER_PAL(ELITE_FOUR_LORELEI, gTrainerPalette_EliteFourLorelei), // Pure Gold: WILL, Heart & Soul sprite
+    TRAINER_PAL(ELITE_FOUR_LORELEI, gTrainerPalette_PGWill), // Pure Gold: WILL, Heart & Soul sprite
     TRAINER_PAL(ELITE_FOUR_BRUNO, gTrainerPalette_EliteFourBruno),
     TRAINER_PAL(ELITE_FOUR_AGATHA, gTrainerPalette_LeaderKoga), // ShinyGold: shares another palette (was gTrainerPalette_EliteFourAgatha)
-    TRAINER_PAL(ELITE_FOUR_LANCE, gTrainerPalette_EliteFourLance), // Pure Gold: KAREN, Heart & Soul sprite
+    TRAINER_PAL(ELITE_FOUR_LANCE, gTrainerPalette_PGKaren), // Pure Gold: KAREN, Heart & Soul sprite
     TRAINER_PAL(LEADER_BROCK, gTrainerPalette_LeaderBrock),
     TRAINER_PAL(LEADER_MISTY, gTrainerPalette_LeaderMisty),
     TRAINER_PAL(LEADER_LT_SURGE, gTrainerPalette_LeaderLtSurge),
