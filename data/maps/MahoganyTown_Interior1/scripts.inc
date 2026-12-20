@@ -1,6 +1,26 @@
 MahoganyTown_Interior1_MapScripts::
-	@ ShinyGold: map script header pointer was NULL
+	map_script MAP_SCRIPT_ON_TRANSITION, MahoganyTown_Interior1_OnTransition
 	.byte 0
+
+MahoganyTown_Interior1_OnTransition::
+	setflag FLAG_LANCE_DRAGONITE_SHOP_HIDE
+	end
+
+@ Pure Gold: Lance sends out his DRAGONITE for the HYPER BEAM, then calls it back.
+MahoganyTown_Interior1_EventScript_DragoniteOut::
+	playse SE_BALL_OPEN
+	clearflag FLAG_LANCE_DRAGONITE_SHOP_HIDE
+	addobject 6
+	delay 16
+	return
+
+MahoganyTown_Interior1_EventScript_DragoniteBack::
+	delay 16
+	playse SE_BALL_OPEN
+	removeobject 6
+	setflag FLAG_LANCE_DRAGONITE_SHOP_HIDE
+	delay 16
+	return
 
 MahoganyTown_Interior1_EventScript_RedSurf::
 	lock
@@ -64,6 +84,7 @@ MahoganyTown_Interior1_EventScript_OldAmber::
 MahoganyTown_Interior1_EventScript_Trigger1::
 	call_if_set 0x10E6, MahoganyTown_Interior1_EventScript_Trigger1_1
 	call_if_unset 0x10E2, MahoganyTown_Interior1_EventScript_Trigger1_1
+	call MahoganyTown_Interior1_EventScript_DragoniteOut
 	msgbox MahoganyTown_Interior1_Text_Trigger1_1, MSGBOX_NPC
 	waitse
 	playmoncry SPECIES_DRAGONITE, 0x2800
@@ -71,6 +92,7 @@ MahoganyTown_Interior1_EventScript_Trigger1::
 	nop
 	applymovement 4, MahoganyTown_Interior1_Movement_Trigger1_1
 	delay 48
+	call MahoganyTown_Interior1_EventScript_DragoniteBack
 	applymovement LOCALID_PLAYER, MahoganyTown_Interior1_Movement_Trigger1_2
 	delay 48
 	call MahoganyTown_Interior1_EventScript_Trigger1_2
@@ -166,6 +188,7 @@ MahoganyTown_Interior1_Movement_Trigger1_11::
 MahoganyTown_Interior1_EventScript_Trigger2::
 	call_if_set 0x10E6, MahoganyTown_Interior1_EventScript_Trigger1_1
 	call_if_unset 0x10E2, MahoganyTown_Interior1_EventScript_Trigger1_1
+	call MahoganyTown_Interior1_EventScript_DragoniteOut
 	msgbox MahoganyTown_Interior1_Text_Trigger1_1, MSGBOX_NPC
 	waitse
 	playmoncry SPECIES_DRAGONITE, 0x2800
@@ -173,6 +196,7 @@ MahoganyTown_Interior1_EventScript_Trigger2::
 	nop
 	applymovement 4, MahoganyTown_Interior1_Movement_Trigger1_1
 	delay 48
+	call MahoganyTown_Interior1_EventScript_DragoniteBack
 	applymovement LOCALID_PLAYER, MahoganyTown_Interior1_Movement_Trigger2
 	delay 32
 	call MahoganyTown_Interior1_EventScript_Trigger1_2
@@ -186,6 +210,7 @@ MahoganyTown_Interior1_Movement_Trigger2::
 MahoganyTown_Interior1_EventScript_Trigger3::
 	call_if_set 0x10E6, MahoganyTown_Interior1_EventScript_Trigger1_1
 	call_if_unset 0x10E2, MahoganyTown_Interior1_EventScript_Trigger1_1
+	call MahoganyTown_Interior1_EventScript_DragoniteOut
 	msgbox MahoganyTown_Interior1_Text_Trigger1_1, MSGBOX_NPC
 	waitse
 	playmoncry SPECIES_DRAGONITE, 0x2800
@@ -193,6 +218,7 @@ MahoganyTown_Interior1_EventScript_Trigger3::
 	nop
 	applymovement 4, MahoganyTown_Interior1_Movement_Trigger1_1
 	delay 48
+	call MahoganyTown_Interior1_EventScript_DragoniteBack
 	applymovement LOCALID_PLAYER, MahoganyTown_Interior1_Movement_Trigger3
 	delay 16
 	call MahoganyTown_Interior1_EventScript_Trigger1_2

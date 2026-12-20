@@ -119,3 +119,6 @@ LakeOfRage_Text_Sign1::
 LakeOfRage_Text_Sign2::
 	.string "LAKE OF RAGE, also known as\n"
 	.string "GYARADOS LAKE.$"
+
+LakeOfRage_Text_Dragonite::
+	.string "DRAGONITE: Gyaoo!$"

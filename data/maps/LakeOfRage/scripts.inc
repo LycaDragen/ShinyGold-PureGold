@@ -184,3 +184,14 @@ LakeOfRage_EventScript_Sign1::
 LakeOfRage_EventScript_Sign2::
 	msgbox LakeOfRage_Text_Sign2, MSGBOX_AUTOCLOSE
 	end
+
+@ Pure Gold: Lance's DRAGONITE waits beside him.
+LakeOfRage_EventScript_Dragonite::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_DRAGONITE, CRY_MODE_NORMAL
+	msgbox LakeOfRage_Text_Dragonite, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
