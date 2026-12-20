@@ -11,7 +11,7 @@ ROM hack de Oro/Plata sobre la decomp `pret/pokefirered` (ScoopDunk/ShinyGold, r
 ## Ramas (en LycaDragen/ShinyGold-PureGold)
 | Rama | Qué es |
 |---|---|
-| `release-v33` / `release-v32` | **La buena.** Lo que hay en la v33 (3ac830e). Seguir trabajando aquí. |
+| `release-v34` (= `release-v32`, rama de trabajo) | **La buena.** Lo que hay en la v34. Seguir trabajando en `release-v32`. `release-v33` = v33. |
 | `balance-chuck-debora` | Dificultad v30 (curva de niveles 28 a 41 entre Chuck y Débora, ejecutivos Rocket difíciles). Ya está fusionada en release. |
 | `pegaso-johto` | Base anterior (v1 a v29): sprites de líderes, música HGSS, Pokédex de Johto, Apricorns, etc. |
 | `hns-prueba` | Conversión de mapas de **Heart & Soul** (tramos 1 a 6) + radio. **No está en ninguna versión** (ver decisiones). |
