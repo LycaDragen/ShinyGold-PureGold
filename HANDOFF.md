@@ -25,7 +25,7 @@ Respaldo pendiente: Lyca quiere una copia de todas las ramas en **crisalidafiref
 - **v30** (hilo de dificultad): niveles nuevos entre Chuck y Débora; ejecutivos Rocket con IVs altos e IA de líder; guardia del Concurso en la entrada; Monte Mortero con el tema de la Cueva Unión.
 - **v31:** prueba con mapas de Heart & Soul. Lyca encontró texturas rotas y un bloqueo, así que **se descartó**.
 - **v32:** vuelta a los gráficos originales. Radio del POKéGEAR; arreglo del bloqueo de la Ruta 29; chicas kimono (Kuni y Sayo); Suicune fijo en la Torre Campana; Petrel con sus dos disfraces y revelación; Ariana, Archer, Mento y Karen con sprites nuevos; Dragonite con Lance; Murkrow en la Base Rocket.
-- **v34 (en preparación):** tema de combate de HGSS para Raikou, Entei y Suicune (MIDI de Lyca), tanto errantes como el Suicune fijo de la Torre Campana (`MUS_HG_VS_BEASTS`: `GetBattleBGM` en `src/pokemon.c` y `StartLegendaryBattle` en `src/battle_setup.c`).
+- **v34:** tema de combate de HGSS para Raikou, Entei y Suicune (MIDI de Lyca), tanto errantes como el Suicune fijo de la Torre Campana (`MUS_HG_VS_BEASTS`: `GetBattleBGM` en `src/pokemon.c` y `StartLegendaryBattle` en `src/battle_setup.c`).
 - **v33:** Lance campeón con el sprite retocado por Lyca y la clase "THE CHAMPION"; tema propio del campeón; tema de Eusine en sus escenas; el director real ya no aparece durante la toma de la Torre Radio.
 
 Notas detalladas para Lyca de cada versión: `novedades_v*.md` en la carpeta del proyecto `shinygold/`.
