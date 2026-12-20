@@ -11,7 +11,7 @@ ROM hack de Oro/Plata sobre la decomp `pret/pokefirered` (ScoopDunk/ShinyGold, r
 ## Ramas (en LycaDragen/ShinyGold-PureGold)
 | Rama | Qué es |
 |---|---|
-| `release-v35` (= `release-v32`, rama de trabajo) | **La buena.** Lo que hay en la v35. Seguir trabajando en `release-v32`. `release-v33` = v33. |
+| `release-v36` (= `release-v32`, rama de trabajo) | **La buena.** Lo que hay en la v36. Seguir trabajando en `release-v32`. `release-v33` = v33. |
 | `balance-chuck-debora` | Dificultad v30 (curva de niveles 28 a 41 entre Chuck y Débora, ejecutivos Rocket difíciles). Ya está fusionada en release. |
 | `pegaso-johto` | Base anterior (v1 a v29): sprites de líderes, música HGSS, Pokédex de Johto, Apricorns, etc. |
 | `hns-prueba` | Conversión de mapas de **Heart & Soul** (tramos 1 a 6) + radio. **No está en ninguna versión** (ver decisiones). |
@@ -25,6 +25,7 @@ Respaldo pendiente: Lyca quiere una copia de todas las ramas en **crisalidafiref
 - **v30** (hilo de dificultad): niveles nuevos entre Chuck y Débora; ejecutivos Rocket con IVs altos e IA de líder; guardia del Concurso en la entrada; Monte Mortero con el tema de la Cueva Unión.
 - **v31:** prueba con mapas de Heart & Soul. Lyca encontró texturas rotas y un bloqueo, así que **se descartó**.
 - **v32:** vuelta a los gráficos originales. Radio del POKéGEAR; arreglo del bloqueo de la Ruta 29; chicas kimono (Kuni y Sayo); Suicune fijo en la Torre Campana; Petrel con sus dos disfraces y revelación; Ariana, Archer, Mento y Karen con sprites nuevos; Dragonite con Lance; Murkrow en la Base Rocket.
+- **v36:** arreglo del bloqueo después de nombrar al rival (escena del policía en `NewBarkTown_Interior3`, Trigger4/5/6). La misma causa que la v35: scripts de casilla (coord events) que terminan con `end` sin `releaseall` después de mover al jugador. Con un script (`/tmp/chk.py`, no guardado; es fácil de rehacer: recorrer los coord_events de cada map.json y seguir goto y goto_if hasta cada `end`) se encontraron 58 en 26 mapas de Johto, y a todos se les puso `releaseall` antes del `end`. No se tocaron el Coliseo ni el Centro de Intercambio (scripts originales de conexión). **Falta** una partida completa jugada de verdad hasta Ciudad Malva: se probó la intro, la escena del policía con el nombre del rival, la salida del laboratorio y el cruce de la Ruta 29 pasando el tutorial.
 - **v35:** arreglo del bloqueo en la Ruta 29 al salir de Primavera con el inicial. El aviso del tutorial de captura (coord events en 54,9 y 54,10) terminaba con `end` sin `releaseall` cuando el tutorial se salta (flag 0x1025 sin poner, es decir, antes del huevo), y dejaba al jugador bloqueado. En la v32 solo se había probado con 0x1025 puesta y con un Pokémon de prueba en el equipo, por eso no salió. **Lección:** probar los arreglos con el estado real de una partida nueva (sin `TESTFLAGS` extra y sin el Pidgeotto de prueba de `new_game.c`).
 - **v34:** tema de combate de HGSS para Raikou, Entei y Suicune (MIDI de Lyca), tanto errantes como el Suicune fijo de la Torre Campana (`MUS_HG_VS_BEASTS`: `GetBattleBGM` en `src/pokemon.c` y `StartLegendaryBattle` en `src/battle_setup.c`).
 - **v33:** Lance campeón con el sprite retocado por Lyca y la clase "THE CHAMPION"; tema propio del campeón; tema de Eusine en sus escenas; el director real ya no aparece durante la toma de la Torre Radio.
