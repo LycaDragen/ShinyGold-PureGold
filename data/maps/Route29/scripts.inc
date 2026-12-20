@@ -147,57 +147,57 @@ Unused_G2_M68_EventScript_Sign1::
 
 @ Route 29 copy of the catching-tutorial scripts (Route 46 shares the originals with other object ids)
 Route29_EventScript_TutorialTrigger5::
-	call_if_set 0x1025, Route29_EventScript_TutorialTrigger5_1
-	release
-	end
-
-Route29_EventScript_TutorialTrigger5_1::
-	call_if_set 0x1028, Unused_G2_M68_EventScript_Trigger5_2
+	goto_if_unset 0x1025, Route29_EventScript_TutorialEnd
+	goto_if_set 0x1028, Route29_EventScript_TutorialEnd
+	lockall
+	setvar VAR_TEMP_1, 0
 	applymovement 5, Unused_G2_M68_Movement_Trigger5_1
-	delay 80
-	msgbox Unused_G2_M68_Text_Trigger5_1, MSGBOX_NPC
-	msgbox Unused_G2_M68_Text_Trigger5_2, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route29_EventScript_TutorialTrigger5_3
-	msgbox Unused_G2_M68_Text_Trigger5_3, MSGBOX_NPC
-	applymovement 5, Unused_G2_M68_Movement_Trigger5_2
-	delay 80
-	setflag 0x1028
-	.byte 0xFF @ invalid opcode (script stops)
-
-Route29_EventScript_TutorialTrigger5_3::
-	applymovement 5, Unused_G2_M68_Movement_Trigger5_2
-	applymovement LOCALID_PLAYER, Unused_G2_M68_Movement_Trigger5_3
-	delay 80
-	special StartOldManTutorialBattle
-	delay 80
-	msgbox Unused_G2_M68_Text_Trigger5_4, MSGBOX_NPC
-	setflag 0x1028
-	.byte 0xFF @ invalid opcode (script stops)
+	waitmovement 5
+	goto Route29_EventScript_Tutorial
 
 Route29_EventScript_TutorialTrigger7::
-	call_if_set 0x1025, Route29_EventScript_TutorialTrigger7_1
-	release
+	goto_if_unset 0x1025, Route29_EventScript_TutorialEnd
+	goto_if_set 0x1028, Route29_EventScript_TutorialEnd
+	lockall
+	setvar VAR_TEMP_1, 1
+	applymovement 5, Unused_G2_M68_Movement_Trigger7_1
+	waitmovement 5
+	goto Route29_EventScript_Tutorial
+
+Route29_EventScript_TutorialEnd::
 	end
 
-Route29_EventScript_TutorialTrigger7_1::
-	call_if_set 0x1028, Unused_G2_M68_EventScript_Trigger5_2
-	applymovement 5, Unused_G2_M68_Movement_Trigger7_1
-	delay 80
-	msgbox Unused_G2_M68_Text_Trigger5_1, MSGBOX_NPC
-	msgbox Unused_G2_M68_Text_Trigger5_2, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, Route29_EventScript_TutorialTrigger7_2
-	msgbox Unused_G2_M68_Text_Trigger5_3, MSGBOX_NPC
-	applymovement 5, Unused_G2_M68_Movement_Trigger7_2
-	delay 80
-	setflag 0x1028
-	.byte 0xFF @ invalid opcode (script stops)
+Route29_EventScript_TutorialWorkerBack::
+	goto_if_eq VAR_TEMP_1, 1, Route29_EventScript_TutorialWorkerBack7
+	applymovement 5, Unused_G2_M68_Movement_Trigger5_2
+	waitmovement 5
+	return
 
-Route29_EventScript_TutorialTrigger7_2::
+Route29_EventScript_TutorialWorkerBack7::
 	applymovement 5, Unused_G2_M68_Movement_Trigger7_2
-	applymovement LOCALID_PLAYER, Unused_G2_M68_Movement_Trigger7_3
-	delay 80
-	special StartOldManTutorialBattle
-	delay 80
-	msgbox Unused_G2_M68_Text_Trigger5_4, MSGBOX_NPC
+	waitmovement 5
+	return
+
+Route29_EventScript_Tutorial::
+	turnobject LOCALID_PLAYER, DIR_WEST
+	msgbox Unused_G2_M68_Text_Trigger5_1, MSGBOX_DEFAULT
+	msgbox Unused_G2_M68_Text_Trigger5_2, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Route29_EventScript_TutorialYes
+	msgbox Unused_G2_M68_Text_Trigger5_3, MSGBOX_DEFAULT
+	closemessage
+	call Route29_EventScript_TutorialWorkerBack
 	setflag 0x1028
-	.byte 0xFF @ invalid opcode (script stops)
+	releaseall
+	end
+
+Route29_EventScript_TutorialYes::
+	closemessage
+	setflag 0x1028
+	special StartOldManTutorialBattle
+	waitstate
+	lockall
+	msgbox Unused_G2_M68_Text_Trigger5_4, MSGBOX_DEFAULT
+	closemessage
+	call Route29_EventScript_TutorialWorkerBack
+	releaseall
+	end
