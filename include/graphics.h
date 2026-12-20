@@ -2714,6 +2714,7 @@ extern const u32 gTrainerPalette_EliteFourLorelei[];
 extern const u32 gTrainerPalette_PGWill[];
 extern const u32 gTrainerPalette_PGKaren[];
 extern const u32 gTrainerPalette_PGLance[];
+extern const u32 gTrainerPalette_PGAriana[];
 extern const u32 gTrainerPalette_EliteFourBruno[];
 extern const u32 gTrainerPalette_EliteFourAgatha[];
 extern const u32 gTrainerPalette_EliteFourLance[];

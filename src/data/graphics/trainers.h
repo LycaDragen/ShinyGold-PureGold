@@ -339,6 +339,7 @@ const u32 gTrainerPalette_EliteFourLorelei[] = INCBIN_U32("graphics/trainers/pal
 const u32 gTrainerPalette_PGWill[] = INCBIN_U32("graphics/trainers/palettes/pg_will.gbapal.lz");
 const u32 gTrainerPalette_PGKaren[] = INCBIN_U32("graphics/trainers/palettes/pg_karen.gbapal.lz");
 const u32 gTrainerPalette_PGLance[] = INCBIN_U32("graphics/trainers/palettes/pg_lance.gbapal.lz");
+const u32 gTrainerPalette_PGAriana[] = INCBIN_U32("graphics/trainers/palettes/pg_ariana.gbapal.lz");
 
 const u32 gTrainerFrontPic_EliteFourBruno[] = INCBIN_U32("graphics/trainers/front_pics/elite_four_bruno_front_pic.4bpp.lz");
 const u32 gTrainerPalette_EliteFourBruno[] = INCBIN_U32("graphics/trainers/palettes/elite_four_bruno.gbapal.lz");
