@@ -248,15 +248,15 @@ Route32_EventScript_Trigger1_2::
 	end
 
 Route32_Movement_Trigger1_1::
-	face_left
-	step_end
-
-Route32_Movement_Trigger1_2::
 	face_right
 	step_end
 
+Route32_Movement_Trigger1_2::
+	face_left
+	step_end
+
 Route32_Movement_Trigger1_3::
-	walk_fast_left
+	walk_fast_right
 	walk_up
 	step_end
 
@@ -268,8 +268,8 @@ Route32_Movement_Trigger1_4::
 
 Route32_Movement_Trigger1_5::
 	walk_fast_down
-	walk_fast_right
-	face_left
+	walk_fast_left
+	face_right
 	step_end
 
 Route32_EventScript_Trigger2::
@@ -320,3 +320,61 @@ Route32_EventScript_Sign2::
 Route32_EventScript_Sign3::
 	msgbox Route32_Text_Sign3, MSGBOX_NPC
 	end
+
+@ Heart & Soul layout: line the player up before the scenes
+Route32_EventScript_TrigM::
+	lockall
+	applymovement LOCALID_PLAYER, Route32_Movement_L1
+	waitmovement 0
+	releaseall
+	goto Route32_EventScript_Trigger1
+
+Route32_EventScript_TrigR::
+	lockall
+	applymovement LOCALID_PLAYER, Route32_Movement_L2
+	waitmovement 0
+	releaseall
+	goto Route32_EventScript_Trigger1
+
+Route32_EventScript_Tail14::
+	goto_if_set 0x1051, Route32_EventScript_Trigger2_1
+	lockall
+	applymovement LOCALID_PLAYER, Route32_Movement_R2
+	waitmovement 0
+	releaseall
+	goto Route32_EventScript_Trigger2
+
+Route32_EventScript_Tail15::
+	goto_if_set 0x1051, Route32_EventScript_Trigger2_1
+	lockall
+	applymovement LOCALID_PLAYER, Route32_Movement_R1
+	waitmovement 0
+	releaseall
+	goto Route32_EventScript_Trigger2
+
+Route32_EventScript_Tail17::
+	goto_if_set 0x1051, Route32_EventScript_Trigger2_1
+	lockall
+	applymovement LOCALID_PLAYER, Route32_Movement_L1
+	waitmovement 0
+	releaseall
+	goto Route32_EventScript_Trigger2
+
+Route32_Movement_L1::
+	walk_left
+	step_end
+
+Route32_Movement_L2::
+	walk_left
+	walk_left
+	step_end
+
+Route32_Movement_R1::
+	walk_right
+	step_end
+
+Route32_Movement_R2::
+	walk_right
+	walk_right
+	step_end
+

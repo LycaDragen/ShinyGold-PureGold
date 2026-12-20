@@ -1,7 +1,7 @@
 {
   "id": "MAP_VIOLET_CITY",
   "name": "VioletCity",
-  "layout": "LAYOUT_VIOLET_CITY",
+  "layout": "LAYOUT_VIOLET_CITY_HNS",
   "music": "MUS_SEVII_67",
   "region_map_section": "MAPSEC_VIOLET_CITY",
   "requires_flash": false,
@@ -26,7 +26,7 @@
     },
     {
       "map": "MAP_ROUTE32",
-      "offset": 0,
+      "offset": -4,
       "direction": "down"
     }
   ],
@@ -49,8 +49,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-      "x": 19,
-      "y": 22,
+      "x": 28,
+      "y": 37,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
       "movement_range_x": 1,
@@ -63,8 +63,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
-      "x": 27,
-      "y": 28,
+      "x": 32,
+      "y": 48,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 1,
@@ -77,8 +77,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN",
-      "x": 13,
-      "y": 18,
+      "x": 18,
+      "y": 35,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -91,8 +91,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
-      "x": 6,
-      "y": 21,
+      "x": 10,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -105,8 +105,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CUT_TREE",
-      "x": 36,
-      "y": 21,
+      "x": 43,
+      "y": 38,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -119,8 +119,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 35,
-      "y": 7,
+      "x": 46,
+      "y": 33,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -133,8 +133,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 4,
-      "y": 2,
+      "x": 17,
+      "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -147,8 +147,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BOY",
-      "x": 24,
-      "y": 15,
+      "x": 28,
+      "y": 25,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 1,
@@ -175,8 +175,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_F",
-      "x": 4,
-      "y": 3,
+      "x": 17,
+      "y": 13,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
@@ -189,8 +189,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_KIMONO_GIRL",
-      "x": 33,
-      "y": 28,
+      "x": 43,
+      "y": 48,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
@@ -203,57 +203,57 @@
   ],
   "warp_events": [
     {
-      "x": 39,
-      "y": 27,
+      "x": 49,
+      "y": 46,
       "elevation": 0,
       "dest_map": "MAP_VIOLET_CITY_INTERIOR1",
       "dest_warp_id": "0"
     },
     {
-      "x": 21,
-      "y": 30,
+      "x": 29,
+      "y": 47,
       "elevation": 0,
       "dest_map": "MAP_VIOLET_CITY_INTERIOR7",
       "dest_warp_id": "0"
     },
     {
-      "x": 31,
-      "y": 27,
+      "x": 39,
+      "y": 45,
       "elevation": 0,
       "dest_map": "MAP_VIOLET_CITY_INTERIOR3",
       "dest_warp_id": "0"
     },
     {
-      "x": 29,
-      "y": 19,
+      "x": 39,
+      "y": 36,
       "elevation": 3,
       "dest_map": "MAP_VIOLET_CITY_INTERIOR2",
       "dest_warp_id": "1"
     },
     {
-      "x": 23,
-      "y": 7,
+      "x": 30,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_SPROUT_TOWER_INTERIOR1",
       "dest_warp_id": "0"
     },
     {
-      "x": 19,
-      "y": 19,
+      "x": 23,
+      "y": 36,
       "elevation": 0,
       "dest_map": "MAP_VIOLET_CITY_INTERIOR8",
       "dest_warp_id": "0"
     },
     {
-      "x": 9,
-      "y": 19,
+      "x": 16,
+      "y": 35,
       "elevation": 0,
       "dest_map": "MAP_VIOLET_CITY_INTERIOR5",
       "dest_warp_id": "0"
     },
     {
-      "x": 3,
-      "y": 17,
+      "x": 6,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_VIOLET_CITY_INTERIOR6",
       "dest_warp_id": "0"
@@ -262,8 +262,8 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 27,
-      "y": 25,
+      "x": 35,
+      "y": 43,
       "elevation": 3,
       "var": "0x0000",
       "var_value": "0",
@@ -271,8 +271,8 @@
     },
     {
       "type": "trigger",
-      "x": 18,
-      "y": 20,
+      "x": 22,
+      "y": 37,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -280,8 +280,8 @@
     },
     {
       "type": "trigger",
-      "x": 19,
-      "y": 21,
+      "x": 23,
+      "y": 38,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -289,8 +289,8 @@
     },
     {
       "type": "trigger",
-      "x": 20,
-      "y": 20,
+      "x": 24,
+      "y": 37,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -298,8 +298,8 @@
     },
     {
       "type": "trigger",
-      "x": 33,
-      "y": 28,
+      "x": 43,
+      "y": 48,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -307,17 +307,8 @@
     },
     {
       "type": "trigger",
-      "x": 33,
-      "y": 29,
-      "elevation": 3,
-      "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
-      "var_value": "0",
-      "script": "VioletCity_EventScript_Trigger5"
-    },
-    {
-      "type": "trigger",
-      "x": 33,
-      "y": 30,
+      "x": 43,
+      "y": 49,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -327,48 +318,48 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 27,
-      "y": 19,
+      "x": 37,
+      "y": 36,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VioletCity_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 27,
-      "y": 23,
+      "x": 36,
+      "y": 44,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VioletCity_EventScript_Sign2"
     },
     {
       "type": "sign",
-      "x": 24,
-      "y": 10,
+      "x": 32,
+      "y": 16,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VioletCity_EventScript_Sign3"
     },
     {
       "type": "sign",
-      "x": 15,
-      "y": 19,
+      "x": 25,
+      "y": 36,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VioletCity_EventScript_Sign4"
     },
     {
       "type": "sign",
-      "x": 26,
-      "y": 18,
+      "x": 41,
+      "y": 36,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VioletCity_EventScript_Sign5"
     },
     {
       "type": "sign",
-      "x": 15,
-      "y": 30,
+      "x": 14,
+      "y": 35,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route46_EventScript_Trigger2"

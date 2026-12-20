@@ -186,3 +186,10 @@ const u32 gMetatileAttributes_HnsEcruteakCity[] = INCBIN_U32("data/tilesets/seco
 
 const u16 gMetatiles_HnsNewBarkTown[] = INCBIN_U16("data/tilesets/secondary/hns_new_bark_town/metatiles.bin");
 const u32 gMetatileAttributes_HnsNewBarkTown[] = INCBIN_U32("data/tilesets/secondary/hns_new_bark_town/metatile_attributes.bin");
+
+
+const u16 gMetatiles_HnsVioletCity[] = INCBIN_U16("data/tilesets/secondary/hns_violet_city/metatiles.bin");
+const u32 gMetatileAttributes_HnsVioletCity[] = INCBIN_U32("data/tilesets/secondary/hns_violet_city/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsRoute32[] = INCBIN_U16("data/tilesets/secondary/hns_route_32/metatiles.bin");
+const u32 gMetatileAttributes_HnsRoute32[] = INCBIN_U32("data/tilesets/secondary/hns_route_32/metatile_attributes.bin");

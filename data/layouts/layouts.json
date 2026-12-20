@@ -1565,6 +1565,18 @@
       "blockdata_filepath": "data/layouts/VioletCity/map.bin"
     },
     {
+      "id": "LAYOUT_VIOLET_CITY_HNS",
+      "name": "VioletCityHnS_Layout",
+      "width": 54,
+      "height": 55,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsVioletCity",
+      "border_filepath": "data/layouts/VioletCityHnS/border.bin",
+      "blockdata_filepath": "data/layouts/VioletCityHnS/map.bin"
+    },
+    {
       "id": "LAYOUT_AZALEA_TOWN",
       "name": "AzaleaTown_Layout",
       "width": 44,
@@ -1719,6 +1731,18 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/Route32/border.bin",
       "blockdata_filepath": "data/layouts/Route32/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE32_HNS",
+      "name": "Route32HnS_Layout",
+      "width": 42,
+      "height": 103,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsRoute32",
+      "border_filepath": "data/layouts/Route32HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route32HnS/map.bin"
     },
     {},
     {
@@ -2360,6 +2384,18 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/Route31/border.bin",
       "blockdata_filepath": "data/layouts/Route31/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE31_HNS",
+      "name": "Route31HnS_Layout",
+      "width": 60,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsCherrygroveCity",
+      "border_filepath": "data/layouts/Route31HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route31HnS/map.bin"
     },
     {},
     {
