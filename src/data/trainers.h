@@ -3706,7 +3706,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_JED] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = 107,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("JED"),  // ShinyGold fix: was "JED!" (removed stray trailing characters)
         .items = {},
@@ -3728,7 +3728,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_MITCH] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = 107,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("MITCH"),  // ShinyGold fix: was "MITCH!" (removed stray trailing characters)
         .items = {},
@@ -3761,7 +3761,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_ROSS] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = 107,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("ROSS"),  // ShinyGold fix: was "ROSS!" (removed stray trailing characters)
         .items = {},
@@ -3772,7 +3772,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_PARKER] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = 107,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("PARKER"),  // ShinyGold fix: was "PARKER     " (removed stray trailing characters)
         .items = {},
@@ -3794,7 +3794,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_TRAVIS] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = 107,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("TRAVIS"),  // ShinyGold fix: was "TRAVIS     " (removed stray trailing characters)
         .items = {},
@@ -3805,7 +3805,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_MARC] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("MARC"),  // ShinyGold fix: was "MARC!" (removed stray trailing characters)
         .items = {},
@@ -3816,7 +3816,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_RICH] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = 107,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("RICH"),  // ShinyGold fix: was "RICH!" (removed stray trailing characters)
         .items = {},
@@ -5994,7 +5994,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_GIDEON_2] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = 107,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("GIDEON"),  // ShinyGold fix: was "-EDIT-" (vanilla FireRed name of this trainer slot)
         .items = {},
@@ -7644,7 +7644,7 @@ const struct Trainer gTrainers[] = {
 
     [TRAINER_SCIENTIST_RYAN] = {
         .trainerClass = TRAINER_CLASS_SCIENTIST,
-        .encounterMusic_gender = 107,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE, // Pure Gold: generic trainer encounter (was the Rocket/Magma one)
         .trainerPic = TRAINER_PIC_SCIENTIST,
         .trainerName = _("RYAN"),
         .items = {},
