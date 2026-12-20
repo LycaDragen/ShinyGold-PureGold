@@ -160,6 +160,9 @@ $(OBJEVENTGFXDIR)/people/ariana.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/archer.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/mary.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/kurt.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 

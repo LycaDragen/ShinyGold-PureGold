@@ -182,7 +182,8 @@
 
 #define OBJ_EVENT_GFX_ARIANA 176
 #define OBJ_EVENT_GFX_ARCHER 177
-#define NUM_OBJ_EVENT_GFX     178
+#define OBJ_EVENT_GFX_MARY 178
+#define NUM_OBJ_EVENT_GFX     179
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
