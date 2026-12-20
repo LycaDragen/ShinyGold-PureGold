@@ -165,6 +165,7 @@ Route29_EventScript_TutorialTrigger7::
 	goto Route29_EventScript_Tutorial
 
 Route29_EventScript_TutorialEnd::
+	releaseall
 	end
 
 Route29_EventScript_TutorialWorkerBack::
