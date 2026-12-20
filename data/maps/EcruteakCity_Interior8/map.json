@@ -35,8 +35,8 @@
       "x": 15,
       "y": 18,
       "elevation": 3,
-      "dest_map": "MAP_ECRUTEAK_CITY",
-      "dest_warp_id": "9"
+      "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR7",
+      "dest_warp_id": "1"
     },
     {
       "x": 15,

@@ -2576,6 +2576,18 @@
       "blockdata_filepath": "data/layouts/Route37/map.bin"
     },
     {
+      "id": "LAYOUT_ROUTE37_HNS",
+      "name": "Route37HnS_Layout",
+      "width": 44,
+      "height": 41,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsEcruteakCity",
+      "border_filepath": "data/layouts/Route37HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route37HnS/map.bin"
+    },
+    {
       "id": "LAYOUT_ROUTE38",
       "name": "Route38_Layout",
       "width": 40,

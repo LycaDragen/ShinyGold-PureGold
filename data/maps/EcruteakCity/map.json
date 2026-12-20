@@ -16,7 +16,7 @@
   "connections": [
     {
       "map": "MAP_ROUTE37",
-      "offset": 24,
+      "offset": 16,
       "direction": "down"
     },
     {
@@ -197,15 +197,15 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 57,
-      "y": 25,
+      "x": 0,
+      "y": 0,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR7",
       "dest_warp_id": "1"
     },
     {
-      "x": 58,
-      "y": 26,
+      "x": 0,
+      "y": 0,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR8",
       "dest_warp_id": "0"
@@ -223,6 +223,20 @@
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR3",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 33,
+      "y": 55,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE37",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 34,
+      "y": 55,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE37",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],

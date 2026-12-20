@@ -1,7 +1,7 @@
 {
   "id": "MAP_ROUTE37",
   "name": "Route37",
-  "layout": "LAYOUT_ROUTE37",
+  "layout": "LAYOUT_ROUTE37_HNS",
   "music": "MUS_HG_ROUTE34",
   "region_map_section": "MAPSEC_ROUTE_37",
   "requires_flash": false,
@@ -16,12 +16,12 @@
   "connections": [
     {
       "map": "MAP_ROUTE36",
-      "offset": -28,
+      "offset": -22,
       "direction": "down"
     },
     {
       "map": "MAP_ECRUTEAK_CITY",
-      "offset": -24,
+      "offset": -16,
       "direction": "up"
     }
   ],
@@ -29,10 +29,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL",
-      "x": 6,
-      "y": 12,
+      "x": 13,
+      "y": 29,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -43,10 +43,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL",
-      "x": 7,
-      "y": 12,
+      "x": 14,
+      "y": 29,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -57,22 +57,22 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M",
-      "x": 9,
-      "y": 5,
+      "x": 28,
+      "y": 27,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "3",
+      "trainer_sight_or_berry_tree_id": "6",
       "script": "Route37_EventScript_PsychicGreg",
       "flag": "0"
     },
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RED_NORMAL",
-      "x": 4,
-      "y": 15,
+      "x": 0,
+      "y": 0,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_INVISIBLE",
       "movement_range_x": 0,
@@ -85,8 +85,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RED_NORMAL",
-      "x": 9,
-      "y": 14,
+      "x": 0,
+      "y": 0,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_INVISIBLE",
       "movement_range_x": 0,
@@ -111,37 +111,52 @@
       "flag": "0x230"
     }
   ],
-  "warp_events": [],
+  "warp_events": [
+    {
+      "x": 17,
+      "y": 10,
+      "elevation": 3,
+      "dest_map": "MAP_ECRUTEAK_CITY",
+      "dest_warp_id": "12"
+    },
+    {
+      "x": 18,
+      "y": 10,
+      "elevation": 3,
+      "dest_map": "MAP_ECRUTEAK_CITY",
+      "dest_warp_id": "13"
+    }
+  ],
   "coord_events": [],
   "bg_events": [
     {
       "type": "sign",
-      "x": 5,
-      "y": 3,
+      "x": 20,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route37_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 13,
-      "y": 5,
+      "x": 33,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route37_EventScript_Sign2"
     },
     {
       "type": "sign",
-      "x": 16,
-      "y": 5,
+      "x": 32,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "GreenPlains_EventScript_Sign4"
     },
     {
       "type": "sign",
-      "x": 15,
-      "y": 7,
+      "x": 34,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "GreenPlains_EventScript_Sign3"

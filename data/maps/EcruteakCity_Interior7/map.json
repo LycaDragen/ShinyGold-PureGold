@@ -84,8 +84,8 @@
       "x": 14,
       "y": 8,
       "elevation": 3,
-      "dest_map": "MAP_ECRUTEAK_CITY",
-      "dest_warp_id": "8"
+      "dest_map": "MAP_ECRUTEAK_CITY_INTERIOR8",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
