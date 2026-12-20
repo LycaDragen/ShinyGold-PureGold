@@ -62,4 +62,7 @@
 #define FLAG_SUICUNE_HIDE_BELL_TOWER            0x1CA0
 #define FLAG_SG_STATIC_SUICUNE_DONE             0x1236
 
+// Mahogany Rocket base B3F: Petrel, shown only once his Giovanni disguise comes off.
+#define FLAG_PETREL_HIDE_B3F                    0x1CA1
+
 #endif // GUARD_CONSTANTS_GOLD_LEGENDARIES_H

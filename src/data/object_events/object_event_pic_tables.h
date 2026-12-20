@@ -2004,3 +2004,27 @@ static const struct SpriteFrameImage sPicTable_GiovanniHat[] = {
     overworld_frame(gObjectEventPic_GiovanniHat, 2, 4, 7),
     overworld_frame(gObjectEventPic_GiovanniHat, 2, 4, 8),
 };
+
+static const struct SpriteFrameImage sPicTable_Dragonite[] = {
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Dragonite, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Petrel[] = {
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Petrel, 2, 4, 8),
+};

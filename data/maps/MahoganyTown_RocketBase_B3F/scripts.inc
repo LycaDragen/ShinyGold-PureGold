@@ -1,5 +1,10 @@
 MahoganyTown_RocketBase_B3F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MahoganyTown_RocketBase_B3F_OnTransition
 	.byte 0
+
+MahoganyTown_RocketBase_B3F_OnTransition::
+	setflag FLAG_PETREL_HIDE_B3F
+	end
 
 MahoganyTown_RocketBase_B3F_EventScript_RocketM::
 	msgbox MahoganyTown_RocketBase_B3F_Text_RocketM, MSGBOX_NPC
@@ -195,12 +200,25 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger5_2::
 	delay 32
 	msgbox MahoganyTown_RocketBase_B3F_Text_Trigger5_1, MSGBOX_NPC
 	applymovement 13, MahoganyTown_RocketBase_B3F_Movement_Trigger5_3
-	delay 16
+	waitmovement 13
+	@ Pure Gold: as in HGSS, "Giovanni" is Petrel in disguise. He spins and shows who he really is.
+	msgbox MahoganyTown_RocketBase_B3F_Text_PetrelReveal1, MSGBOX_DEFAULT
+	closemessage
+	applymovement 13, MahoganyTown_RocketBase_B3F_Movement_PetrelSpin
+	waitmovement 13
+	playse SE_M_TELEPORT
+	removeobject 13
+	clearflag FLAG_PETREL_HIDE_B3F
+	addobject 15
+	applymovement 15, MahoganyTown_RocketBase_B3F_Movement_PetrelSpinEnd
+	waitmovement 15
+	msgbox MahoganyTown_RocketBase_B3F_Text_PetrelReveal2, MSGBOX_DEFAULT
+	closemessage
 	trainerbattle_earlyrival TRAINER_TEAM_ROCKET_EXECUTIVE_2, 0, MahoganyTown_RocketBase_B3F_Text_Trigger5Defeat, MahoganyTown_RocketBase_B3F_Text_Trigger5Victory
 	msgbox MahoganyTown_RocketBase_B3F_Text_Trigger5_2, MSGBOX_NPC
-	applymovement 13, MahoganyTown_RocketBase_B3F_Movement_Trigger5_4
+	applymovement 15, MahoganyTown_RocketBase_B3F_Movement_Trigger5_4
 	delay 64
-	applymovement 13, MahoganyTown_RocketBase_B3F_Movement_Trigger5_5
+	applymovement 15, MahoganyTown_RocketBase_B3F_Movement_Trigger5_5
 	delay 0x110
 	end
 
@@ -301,4 +319,29 @@ MahoganyTown_RocketBase_B3F_Movement_Trigger7::
 	walk_left
 	walk_left
 	walk_up
+	step_end
+
+MahoganyTown_RocketBase_B3F_Movement_PetrelSpin::
+	face_left
+	delay_8
+	face_up
+	delay_8
+	face_right
+	delay_8
+	face_down
+	delay_8
+	face_left
+	delay_8
+	face_up
+	delay_8
+	face_right
+	delay_8
+	step_end
+
+MahoganyTown_RocketBase_B3F_Movement_PetrelSpinEnd::
+	face_up
+	delay_8
+	face_left
+	delay_8
+	face_down
 	step_end

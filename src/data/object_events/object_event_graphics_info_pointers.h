@@ -91,6 +91,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ampharos;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Murkrow;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Will;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GiovanniHat;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dragonite;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Petrel;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pryce;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Chuck;
@@ -347,4 +349,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_MURKROW] = &gObjectEventGraphicsInfo_Murkrow,
     [OBJ_EVENT_GFX_WILL] = &gObjectEventGraphicsInfo_Will,
     [OBJ_EVENT_GFX_GIOVANNI_HAT] = &gObjectEventGraphicsInfo_GiovanniHat,
+    [OBJ_EVENT_GFX_DRAGONITE] = &gObjectEventGraphicsInfo_Dragonite,
+    [OBJ_EVENT_GFX_PETREL] = &gObjectEventGraphicsInfo_Petrel,
 };

@@ -124,3 +124,14 @@ MahoganyTown_RocketBase_B3F_Text_Trigger5Victory::
 MahoganyTown_RocketBase_B3F_Text_Trigger5_2::
 	.string "No, I can’t let this affect me.\p"
 	.string "I have to inform the others...$"
+
+MahoganyTown_RocketBase_B3F_Text_PetrelReveal1::
+	.string "...Hm? You're not falling for it?\p"
+	.string "Heh heh heh... Fine!\n"
+	.string "I'll show you who I really am!$"
+
+MahoganyTown_RocketBase_B3F_Text_PetrelReveal2::
+	.string "Ta-da! I'm PETREL, TEAM ROCKET's\n"
+	.string "master of disguise!\p"
+	.string "GIOVANNI isn't here, but I'll keep\n"
+	.string "his office safe until he returns!$"
