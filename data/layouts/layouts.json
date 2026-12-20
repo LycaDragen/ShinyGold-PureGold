@@ -2398,6 +2398,18 @@
       "blockdata_filepath": "data/layouts/Route35/map.bin"
     },
     {
+      "id": "LAYOUT_ROUTE35_HNS",
+      "name": "Route35HnS_Layout",
+      "width": 40,
+      "height": 49,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsGoldenrod",
+      "border_filepath": "data/layouts/Route35HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route35HnS/map.bin"
+    },
+    {
       "id": "LAYOUT_LAVENDER_TOWN_CAVE1",
       "name": "LavenderTown_Cave1_Layout",
       "width": 11,
@@ -2420,6 +2432,18 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/Route36/border.bin",
       "blockdata_filepath": "data/layouts/Route36/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE36_HNS",
+      "name": "Route36HnS_Layout",
+      "width": 66,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsVioletCity",
+      "border_filepath": "data/layouts/Route36HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route36HnS/map.bin"
     },
     {
       "id": "LAYOUT_ROUTE31",
