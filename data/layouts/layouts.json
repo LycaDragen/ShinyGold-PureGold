@@ -2266,6 +2266,18 @@
       "blockdata_filepath": "data/layouts/RuinsOfAlph/map.bin"
     },
     {
+      "id": "LAYOUT_RUINS_OF_ALPH_HNS",
+      "name": "RuinsOfAlphHnS_Layout",
+      "width": 46,
+      "height": 48,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsRuinsOfAlphOutside",
+      "border_filepath": "data/layouts/RuinsOfAlphHnS/border.bin",
+      "blockdata_filepath": "data/layouts/RuinsOfAlphHnS/map.bin"
+    },
+    {
       "id": "LAYOUT_UNION_CAVE_CAVE1",
       "name": "UnionCave_Cave1_Layout",
       "width": 24,

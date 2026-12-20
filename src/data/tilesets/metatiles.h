@@ -199,3 +199,9 @@ const u32 gMetatileAttributes_HnsJohtoSouth[] = INCBIN_U32("data/tilesets/primar
 
 const u16 gMetatiles_HnsAzaleaTown[] = INCBIN_U16("data/tilesets/secondary/hns_azalea_town/metatiles.bin");
 const u32 gMetatileAttributes_HnsAzaleaTown[] = INCBIN_U32("data/tilesets/secondary/hns_azalea_town/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsJohtoNorthEast[] = INCBIN_U16("data/tilesets/primary/hns_johto_north_east/metatiles.bin");
+const u32 gMetatileAttributes_HnsJohtoNorthEast[] = INCBIN_U32("data/tilesets/primary/hns_johto_north_east/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsRuinsOfAlphOutside[] = INCBIN_U16("data/tilesets/secondary/hns_ruins_of_alph_outside/metatiles.bin");
+const u32 gMetatileAttributes_HnsRuinsOfAlphOutside[] = INCBIN_U32("data/tilesets/secondary/hns_ruins_of_alph_outside/metatile_attributes.bin");
