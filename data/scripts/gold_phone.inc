@@ -1,11 +1,48 @@
 @ Pure Gold: POKéGEAR phone (src/gold_phone.c). The calls themselves are the hack's (Route35 "Sign4" scripts).
 
-@ Start menu and bag. Same as a phone booth (Route35_EventScript_Sign4) without having to face it.
+@ Start menu and bag: PHONE / RADIO once the player has the RADIO-VISIO, otherwise straight to the phone.
 EventScript_Pokegear::
 	lock
+	special Pokegear_HasRadio
+	goto_if_eq VAR_RESULT, FALSE, EventScript_PokegearPhone
+	message Text_PokegearMenu
+	waitmessage
+	special Pokegear_ShowMainMenu
+	waitstate
+	goto_if_eq VAR_RESULT, POKEGEAR_MENU_PHONE, EventScript_PokegearPhone
+	goto_if_eq VAR_RESULT, POKEGEAR_MENU_RADIO, EventScript_RadioMenu
+	closemessage
+	release
+	end
+
+@ Same as a phone booth (Route35_EventScript_Sign4) without having to face it.
+EventScript_PokegearPhone::
 	setvar 0x700B, 0
 	call_if_unset 0x1027, EventScript_PhoneMomNotMet
 	goto EventScript_PhoneMenu
+
+@ The RADIO-VISIO from the bag.
+EventScript_Radio::
+	lock
+EventScript_RadioMenu::
+	message Text_RadioMenu
+	waitmessage
+	special Radio_ShowChannels
+	waitstate
+	goto_if_eq VAR_RESULT, PHONE_MENU_CANCEL, EventScript_RadioClose
+	special Radio_PlayChannel
+	goto_if_eq VAR_RESULT, RADIO_CHANNEL_OFF, EventScript_RadioOff
+	msgbox Text_RadioPlaying
+EventScript_RadioClose::
+	closemessage
+	release
+	end
+
+EventScript_RadioOff::
+	msgbox Text_RadioOff
+	closemessage
+	release
+	end
 
 EventScript_PhoneMomNotMet::
 	setvar 0x700B, 7
@@ -259,3 +296,16 @@ Text_PhoneGiftAfter::
 Text_PhoneGiftBagFull::
 	.string "Your BAG is full...\n"
 	.string "I'll keep it for you, then!$"
+
+Text_PokegearMenu::
+	.string "POKéGEAR$"
+
+Text_RadioMenu::
+	.string "Which channel?$"
+
+Text_RadioPlaying::
+	.string "The radio is playing\n"
+	.string "{STR_VAR_1}.$"
+
+Text_RadioOff::
+	.string "The radio was turned off.$"

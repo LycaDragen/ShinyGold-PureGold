@@ -372,6 +372,10 @@
 #define MUS_HG_LIGHTHOUSE         363 // Pure Gold: HGSS Olivine Lighthouse / Mt. Silver
 #define MUS_HG_NATIONAL_PARK      364 // Pure Gold: GSC National Park
 #define MUS_HG_ILEX_FOREST        365 // Pure Gold: GSC Union Cave theme (Ilex Forest + Union Cave)
+#define MUS_RADIO_MARCH           366 // Pure Gold: POKéMON MARCH (GSC radio)
+#define MUS_RADIO_LULLABY         367 // Pure Gold: POKéMON LULLABY (GSC radio)
+#define MUS_RADIO_POKE_FLUTE      368 // Pure Gold: POKé FLUTE channel (GSC radio)
+#define MUS_RADIO_UNOWN           369 // Pure Gold: Ruins of Alph signal (GSC radio)
 
 #define MUS_NONE                    0xFFFF
 

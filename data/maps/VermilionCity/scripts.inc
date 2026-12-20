@@ -21,23 +21,17 @@ VermilionCity_EventScript_Man::
 	end
 
 VermilionCity_EventScript_Snorlax::
-	checkitem ITEM_POKE_FLUTE
-	call_if_eq VAR_RESULT, 1, VermilionCity_EventScript_Snorlax_1
+	@ Pure Gold: as in Gold/Silver, SNORLAX wakes up to the POKé FLUTE channel on the POKéGEAR's radio
+	@ (it used to be enough to carry the EXPN CARD).
+	special Radio_IsPokeFlutePlaying
+	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_Snorlax_2
 	msgbox VermilionCity_Text_Snorlax_1, MSGBOX_NPC
-	end
-
-VermilionCity_EventScript_Snorlax_1::
-	msgbox VermilionCity_Text_Snorlax_1, MSGBOX_NPC
-	msgbox VermilionCity_Text_Snorlax_2, MSGBOX_YESNO
-	call_if_eq VAR_RESULT, 1, VermilionCity_EventScript_Snorlax_2
-	release
 	end
 
 VermilionCity_EventScript_Snorlax_2::
+	lock
 	setflag 0x11EC
-	playfanfare MUS_POKE_FLUTE
 	msgbox VermilionCity_Text_Snorlax_3
-	waitfanfare
 	msgbox VermilionCity_Text_Snorlax_4, MSGBOX_NPC
 	waitse
 	playmoncry SPECIES_SNORLAX, 0x3028

@@ -28,6 +28,17 @@
 #define PHONE_MENU_CONTACT         2  // contact id in VAR_0x8004
 #define PHONE_MENU_CANCEL          127
 
+// VAR_RESULT of Pokegear_ShowMainMenu
+#define POKEGEAR_MENU_PHONE        0
+#define POKEGEAR_MENU_RADIO        1
+
+// VAR_RESULT of Radio_ShowChannels
+#define RADIO_CHANNEL_MARCH        0
+#define RADIO_CHANNEL_LULLABY      1
+#define RADIO_CHANNEL_POKE_FLUTE   2
+#define RADIO_CHANNEL_UNOWN        3
+#define RADIO_CHANNEL_OFF          4
+
 // VAR_0x8005 of an incoming call
 #define PHONE_CALL_CHAT            0
 #define PHONE_CALL_REMATCH         1
@@ -35,5 +46,8 @@
 
 // The hack's PHONE CARD key item, renamed POKéGEAR.
 #define ITEM_POKEGEAR              ITEM_CONTEST_PASS
+// The radio: the hack's RADIO-VISIO (Goldenrod RADIO TOWER quiz) and EXPN CARD (Lavender RADIO TOWER).
+#define ITEM_RADIO_CARD            ITEM_TEACHY_TV
+#define ITEM_EXPN_CARD             ITEM_POKE_FLUTE
 
 #endif // GUARD_CONSTANTS_GOLD_PHONE_H

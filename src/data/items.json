@@ -5925,7 +5925,7 @@
       "registrability": 1,
       "pocket": "POCKET_KEY_ITEMS",
       "type": "ITEM_TYPE_FIELD",
-      "fieldUseFunc": "FieldUseFunc_TeachyTv",
+      "fieldUseFunc": "FieldUseFunc_Radio",
       "battleUsage": 0,
       "battleUseFunc": "NULL",
       "secondaryId": 0

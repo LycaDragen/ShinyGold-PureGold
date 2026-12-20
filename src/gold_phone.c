@@ -22,6 +22,7 @@
 #include "constants/map_types.h"
 #include "constants/opponents.h"
 #include "constants/songs.h"
+#include "constants/region_map_sections.h"
 
 // Pure Gold: POKéGEAR phone, as in Gold/Silver/Crystal.
 //
@@ -34,6 +35,7 @@
 
 extern const u8 EventScript_PhoneIncomingCall[];
 extern const u8 EventScript_Pokegear[];
+extern const u8 EventScript_Radio[];
 
 enum
 {
@@ -198,17 +200,18 @@ void Phone_DeleteContact(void)
 }
 
 // ---------------------------------------------------------------------------------------------------------------
-// Contact list: MOM, ELM, the registered trainers, EXIT.
+// Lists on the field: the POKéGEAR menu, the contact list (MOM, ELM, the registered trainers) and the radio.
+// The chosen item's value goes to VAR_RESULT (PHONE_MENU_CANCEL for EXIT or B) and its contact id to VAR_0x8004.
 
 #define LIST_MAX_ITEMS (2 + PHONE_CONTACT_SLOTS + 1)
 #define LIST_MAX_SHOWN 6
 #define LIST_NAME_LENGTH 32
-#define LIST_EXIT_INDEX 0xFFFE
 
 struct PhoneListMenu
 {
     struct ListMenuItem items[LIST_MAX_ITEMS];
     u8 names[LIST_MAX_ITEMS][LIST_NAME_LENGTH];
+    u16 results[LIST_MAX_ITEMS];
     u16 ids[LIST_MAX_ITEMS];
     u8 count;
     u8 windowId;
@@ -222,6 +225,13 @@ static EWRAM_DATA struct PhoneListMenu *sPhoneList = NULL;
 static const u8 sText_Mom[] = _("MOM");
 static const u8 sText_Elm[] = _("PROF. ELM");
 static const u8 sText_Exit[] = _("EXIT");
+static const u8 sText_Call[] = _("PHONE");
+static const u8 sText_Radio[] = _("RADIO");
+static const u8 sText_RadioMarch[] = _("POKéMON MARCH");
+static const u8 sText_RadioLullaby[] = _("POKéMON LULLABY");
+static const u8 sText_RadioPokeFlute[] = _("POKé FLUTE");
+static const u8 sText_RadioUnown[] = _("??????");
+static const u8 sText_RadioOff[] = _("TURN OFF");
 
 static void Task_PhoneListMenu(u8 taskId);
 
@@ -231,37 +241,29 @@ static void PhoneList_MoveCursor(s32 index, bool8 onInit, struct ListMenu *list)
         PlaySE(SE_SELECT);
 }
 
-static void AddListItem(const u8 *name, u16 id)
+static void StartList(void)
+{
+    sPhoneList = AllocZeroed(sizeof(*sPhoneList));
+}
+
+static void AddListItem(const u8 *name, u16 result, u16 id)
 {
     u8 n = sPhoneList->count;
     StringCopy(sPhoneList->names[n], name);
     sPhoneList->items[n].label = sPhoneList->names[n];
     sPhoneList->items[n].index = n;
+    sPhoneList->results[n] = result;
     sPhoneList->ids[n] = id;
     sPhoneList->count++;
 }
 
-void Phone_ShowContactList(void)
+static void ShowList(void)
 {
     struct ListMenuTemplate template;
     struct WindowTemplate windowTemplate;
-    u8 i, buffer[LIST_NAME_LENGTH];
+    u8 i;
     s32 width, maxWidth = 0;
     u8 shown;
-
-    sPhoneList = AllocZeroed(sizeof(*sPhoneList));
-    AddListItem(sText_Mom, 0);
-    AddListItem(sText_Elm, 0);
-    for (i = 0; i < PHONE_CONTACT_SLOTS; i++)
-    {
-        u16 id = GetSlot(i);
-        if (IsValidContact(id))
-        {
-            BufferContactName(buffer, id, TRUE);
-            AddListItem(buffer, id);
-        }
-    }
-    AddListItem(sText_Exit, LIST_EXIT_INDEX);
 
     for (i = 0; i < sPhoneList->count; i++)
     {
@@ -319,6 +321,94 @@ void Phone_ShowContactList(void)
     CreateTask(Task_PhoneListMenu, 8);
 }
 
+void Phone_ShowContactList(void)
+{
+    u8 i, buffer[LIST_NAME_LENGTH];
+
+    StartList();
+    AddListItem(sText_Mom, PHONE_MENU_MOM, 0);
+    AddListItem(sText_Elm, PHONE_MENU_ELM, 0);
+    for (i = 0; i < PHONE_CONTACT_SLOTS; i++)
+    {
+        u16 id = GetSlot(i);
+        if (IsValidContact(id))
+        {
+            BufferContactName(buffer, id, TRUE);
+            AddListItem(buffer, PHONE_MENU_CONTACT, id);
+        }
+    }
+    AddListItem(sText_Exit, PHONE_MENU_CANCEL, 0);
+    ShowList();
+}
+
+// VAR_RESULT = TRUE if the POKéGEAR has its radio (the RADIO-VISIO from the Goldenrod RADIO TOWER quiz)
+void Pokegear_HasRadio(void)
+{
+    gSpecialVar_Result = CheckBagHasItem(ITEM_RADIO_CARD, 1);
+}
+
+void Pokegear_ShowMainMenu(void)
+{
+    StartList();
+    AddListItem(sText_Call, POKEGEAR_MENU_PHONE, 0);
+    AddListItem(sText_Radio, POKEGEAR_MENU_RADIO, 0);
+    AddListItem(sText_Exit, PHONE_MENU_CANCEL, 0);
+    ShowList();
+}
+
+static bool8 InRuinsOfAlph(void)
+{
+    return gMapHeader.regionMapSectionId == MAPSEC_RUINS_OF_ALPH;
+}
+
+void Radio_ShowChannels(void)
+{
+    StartList();
+    AddListItem(sText_RadioMarch, RADIO_CHANNEL_MARCH, 0);
+    AddListItem(sText_RadioLullaby, RADIO_CHANNEL_LULLABY, 0);
+    if (CheckBagHasItem(ITEM_EXPN_CARD, 1))
+        AddListItem(sText_RadioPokeFlute, RADIO_CHANNEL_POKE_FLUTE, 0);
+    if (InRuinsOfAlph())
+        AddListItem(sText_RadioUnown, RADIO_CHANNEL_UNOWN, 0);
+    AddListItem(sText_RadioOff, RADIO_CHANNEL_OFF, 0);
+    AddListItem(sText_Exit, PHONE_MENU_CANCEL, 0);
+    ShowList();
+}
+
+// VAR_RESULT = RADIO_CHANNEL_*. Plays it instead of the map's music until the next map or battle
+// (both play the map's music again). STR_VAR_1 = channel name.
+void Radio_PlayChannel(void)
+{
+    switch (gSpecialVar_Result)
+    {
+    case RADIO_CHANNEL_MARCH:
+        StringCopy(gStringVar1, sText_RadioMarch);
+        Overworld_ChangeMusicTo(MUS_RADIO_MARCH);
+        break;
+    case RADIO_CHANNEL_LULLABY:
+        StringCopy(gStringVar1, sText_RadioLullaby);
+        Overworld_ChangeMusicTo(MUS_RADIO_LULLABY);
+        break;
+    case RADIO_CHANNEL_POKE_FLUTE:
+        StringCopy(gStringVar1, sText_RadioPokeFlute);
+        Overworld_ChangeMusicTo(MUS_RADIO_POKE_FLUTE);
+        break;
+    case RADIO_CHANNEL_UNOWN:
+        StringCopy(gStringVar1, sText_RadioUnown);
+        Overworld_ChangeMusicTo(MUS_RADIO_UNOWN);
+        break;
+    default:
+        Overworld_ChangeMusicToDefault();
+        break;
+    }
+}
+
+// VAR_RESULT = TRUE while the radio plays the POKé FLUTE channel (Vermilion City's SNORLAX).
+void Radio_IsPokeFlutePlaying(void)
+{
+    gSpecialVar_Result = (GetCurrentMapMusic() == MUS_RADIO_POKE_FLUTE);
+}
+
 static void ClosePhoneList(u8 taskId)
 {
     if (sPhoneList->arrowTaskId != TASK_NONE)
@@ -340,21 +430,13 @@ static void Task_PhoneListMenu(u8 taskId)
         return;
 
     PlaySE(SE_SELECT);
-    if (input == LIST_CANCEL || sPhoneList->ids[input] == LIST_EXIT_INDEX)
+    if (input == LIST_CANCEL)
     {
         gSpecialVar_Result = PHONE_MENU_CANCEL;
     }
-    else if (input == 0)
-    {
-        gSpecialVar_Result = PHONE_MENU_MOM;
-    }
-    else if (input == 1)
-    {
-        gSpecialVar_Result = PHONE_MENU_ELM;
-    }
     else
     {
-        gSpecialVar_Result = PHONE_MENU_CONTACT;
+        gSpecialVar_Result = sPhoneList->results[input];
         gSpecialVar_0x8004 = sPhoneList->ids[input];
     }
     ClosePhoneList(taskId);
@@ -530,4 +612,10 @@ void StartPokegearScript(void)
 {
     SelectNoObjectEvent();
     ScriptContext_SetupScript(EventScript_Pokegear);
+}
+
+void StartRadioScript(void)
+{
+    SelectNoObjectEvent();
+    ScriptContext_SetupScript(EventScript_Radio);
 }
