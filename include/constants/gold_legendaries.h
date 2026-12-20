@@ -57,4 +57,9 @@
 // VAR_EUSINE_CIANWOOD: 0 = the Suicune scene and Eusine battle in Cianwood City have not happened yet, 1 = done.
 #define VAR_EUSINE_CIANWOOD                     0x45C2
 
+// Pure Gold: Suicune does not roam. As in Crystal it waits on the Bell Tower ground floor once the Cianwood scene with
+// Eusine is done; it is gone once caught or knocked out (FLAG_SG_STATIC_SUICUNE_DONE, 0x1236).
+#define FLAG_SUICUNE_HIDE_BELL_TOWER            0x1CA0
+#define FLAG_SG_STATIC_SUICUNE_DONE             0x1236
+
 #endif // GUARD_CONSTANTS_GOLD_LEGENDARIES_H
