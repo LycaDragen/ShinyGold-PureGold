@@ -420,7 +420,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(ROCKET_GRUNT_M, gTrainerPalette_RocketGruntM),
     TRAINER_PAL(COOLTRAINER_M, gTrainerPalette_CooltrainerM),
     TRAINER_PAL(COOLTRAINER_F, gTrainerPalette_Collector), // ShinyGold: shares another palette (was gTrainerPalette_CooltrainerF)
-    TRAINER_PAL(ELITE_FOUR_LORELEI, gTrainerPalette_RocketGruntM), // ShinyGold: shares another palette (was gTrainerPalette_EliteFourLorelei)
+    TRAINER_PAL(ELITE_FOUR_LORELEI, gTrainerPalette_EliteFourLorelei), // Pure Gold: WILL, Heart & Soul sprite
     TRAINER_PAL(ELITE_FOUR_BRUNO, gTrainerPalette_EliteFourBruno),
     TRAINER_PAL(ELITE_FOUR_AGATHA, gTrainerPalette_LeaderKoga), // ShinyGold: shares another palette (was gTrainerPalette_EliteFourAgatha)
     TRAINER_PAL(ELITE_FOUR_LANCE, gTrainerPalette_RSGentleman), // ShinyGold: shares another palette (was gTrainerPalette_EliteFourLance)

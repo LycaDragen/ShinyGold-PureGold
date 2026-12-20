@@ -113,7 +113,7 @@ static s32 GetRoamerIdBySpecies(u16 species)
 
     for (i = 0; i < NUM_ROAMERS; i++)
     {
-        if (sRoamerSpecies[i] == species)
+        if (i != ROAMER_SUICUNE && sRoamerSpecies[i] == species)
             return i;
     }
     return -1;
@@ -159,7 +159,10 @@ void InitRoamMons(void)
     u32 i;
 
     for (i = 0; i < NUM_ROAMERS; i++)
-        InitRoamMon(i);
+    {
+        if (i != ROAMER_SUICUNE)
+            InitRoamMon(i);
+    }
     FlagSet(FLAG_GOLD_ROAMERS_STARTED);
 }
 
@@ -167,6 +170,8 @@ void InitRoamMons(void)
 // beasts now, except those that the old static encounters already removed.
 static void TryInitRoamMonsForOldSave(void)
 {
+    // Pure Gold: Suicune does not roam (as in Crystal it waits in the Bell Tower). Saves where it roamed lose it here.
+    GetRoamer(ROAMER_SUICUNE)->active = FALSE;
     if (FlagGet(FLAG_GOLD_ROAMERS_STARTED) || !FlagGet(FLAG_SG_BURNED_TOWER_BEASTS_FLED))
         return;
     InitRoamMons();
