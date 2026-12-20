@@ -70,7 +70,7 @@ OlivineCity_EventScript_Trigger1_2::
 	setflag 0x10C5
 	msgbox OlivineCity_Text_Trigger1, MSGBOX_NPC
 	applymovement 1, OlivineCity_Movement_Trigger1_3
-	delay 240
+	delay 96
 	playbgm MUS_SEVII_67, 51
 	release
 	end
@@ -90,19 +90,7 @@ OlivineCity_Movement_Trigger1_3::
 	walk_right
 	walk_right
 	walk_right
-	walk_right
-	walk_right
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
 	set_invisible
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
 	step_end
 
 OlivineCity_EventScript_Trigger2::
@@ -118,7 +106,7 @@ OlivineCity_EventScript_Trigger2_1::
 	setflag 0x10C5
 	msgbox OlivineCity_Text_Trigger1, MSGBOX_NPC
 	applymovement 1, OlivineCity_Movement_Trigger2_2
-	delay 240
+	delay 96
 	playbgm MUS_SEVII_67, 51
 	release
 	end
@@ -130,24 +118,12 @@ OlivineCity_Movement_Trigger2_1::
 	step_end
 
 OlivineCity_Movement_Trigger2_2::
-	walk_up
+	walk_down
 	walk_right
 	walk_right
 	walk_right
 	walk_right
-	walk_right
-	walk_right
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
 	set_invisible
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
 	step_end
 
 OlivineCity_EventScript_Trigger3::

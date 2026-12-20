@@ -1,7 +1,7 @@
 {
   "id": "MAP_OLIVINE_CITY",
   "name": "OlivineCity",
-  "layout": "LAYOUT_OLIVINE_CITY",
+  "layout": "LAYOUT_OLIVINE_CITY_HNS",
   "music": "MUS_SEVII_67",
   "region_map_section": "MAPSEC_OLIVINE_CITY",
   "requires_flash": false,
@@ -16,12 +16,12 @@
   "connections": [
     {
       "map": "MAP_ROUTE39",
-      "offset": 10,
+      "offset": -6,
       "direction": "up"
     },
     {
       "map": "MAP_ROUTE40",
-      "offset": 17,
+      "offset": 40,
       "direction": "left"
     }
   ],
@@ -30,7 +30,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SILVER",
       "x": 11,
-      "y": 12,
+      "y": 28,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 1,
@@ -43,8 +43,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
-      "x": 20,
-      "y": 13,
+      "x": 21,
+      "y": 28,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
       "movement_range_x": 1,
@@ -57,8 +57,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR",
-      "x": 18,
-      "y": 21,
+      "x": 11,
+      "y": 44,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 0,
@@ -71,8 +71,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR",
-      "x": 25,
-      "y": 27,
+      "x": 33,
+      "y": 46,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
       "movement_range_x": 0,
@@ -85,71 +85,71 @@
   ],
   "warp_events": [
     {
-      "x": 13,
-      "y": 16,
+      "x": 2,
+      "y": 15,
       "elevation": 3,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR4",
       "dest_warp_id": "0"
     },
     {
-      "x": 14,
-      "y": 21,
+      "x": 15,
+      "y": 43,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR5",
       "dest_warp_id": "0"
     },
     {
-      "x": 25,
-      "y": 12,
+      "x": 6,
+      "y": 15,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR8",
       "dest_warp_id": "0"
     },
     {
-      "x": 19,
-      "y": 17,
+      "x": 26,
+      "y": 40,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR9",
       "dest_warp_id": "0"
     },
     {
-      "x": 29,
-      "y": 12,
+      "x": 27,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR7",
       "dest_warp_id": "0"
     },
     {
       "x": 19,
-      "y": 26,
+      "y": 36,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR1",
       "dest_warp_id": "0"
     },
     {
-      "x": 20,
-      "y": 26,
+      "x": 0,
+      "y": 0,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR1",
       "dest_warp_id": "1"
     },
     {
-      "x": 7,
-      "y": 21,
+      "x": 8,
+      "y": 43,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR2",
       "dest_warp_id": "0"
     },
     {
       "x": 11,
-      "y": 11,
+      "y": 27,
       "elevation": 0,
       "dest_map": "MAP_OLIVINE_CITY_INTERIOR3",
       "dest_warp_id": "0"
     },
     {
-      "x": 29,
-      "y": 27,
+      "x": 39,
+      "y": 49,
       "elevation": 0,
       "dest_map": "MAP_LIGHTHOUSE_INTERIOR2",
       "dest_warp_id": "0"
@@ -159,7 +159,7 @@
     {
       "type": "trigger",
       "x": 14,
-      "y": 12,
+      "y": 28,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -168,7 +168,7 @@
     {
       "type": "trigger",
       "x": 14,
-      "y": 13,
+      "y": 29,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -177,7 +177,7 @@
     {
       "type": "trigger",
       "x": 11,
-      "y": 12,
+      "y": 28,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -186,7 +186,7 @@
     {
       "type": "trigger",
       "x": 10,
-      "y": 12,
+      "y": 28,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -195,7 +195,7 @@
     {
       "type": "trigger",
       "x": 11,
-      "y": 13,
+      "y": 29,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -204,7 +204,7 @@
     {
       "type": "trigger",
       "x": 12,
-      "y": 12,
+      "y": 28,
       "elevation": 3,
       "var": "VAR_MAP_SCENE_PALLET_TOWN_OAK",
       "var_value": "0",
@@ -214,24 +214,24 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 7,
-      "y": 11,
+      "x": 13,
+      "y": 27,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "OlivineCity_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 17,
-      "y": 11,
+      "x": 22,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "OlivineCity_EventScript_Sign2"
     },
     {
       "type": "sign",
-      "x": 30,
-      "y": 28,
+      "x": 36,
+      "y": 48,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "OlivineCity_EventScript_Sign3"
@@ -239,15 +239,15 @@
     {
       "type": "sign",
       "x": 20,
-      "y": 24,
+      "y": 37,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "OlivineCity_EventScript_Sign4"
     },
     {
       "type": "sign",
-      "x": 23,
-      "y": 11,
+      "x": 7,
+      "y": 44,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route35_EventScript_Sign4"

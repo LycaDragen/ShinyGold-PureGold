@@ -1,7 +1,7 @@
 {
   "id": "MAP_ROUTE39",
   "name": "Route39",
-  "layout": "LAYOUT_ROUTE39",
+  "layout": "LAYOUT_ROUTE39_HNS",
   "music": "MUS_ROUTE11",
   "region_map_section": "MAPSEC_ROUTE_39",
   "requires_flash": false,
@@ -21,7 +21,7 @@
     },
     {
       "map": "MAP_OLIVINE_CITY",
-      "offset": -10,
+      "offset": 6,
       "direction": "down"
     }
   ],
@@ -29,24 +29,24 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M",
-      "x": 13,
-      "y": 9,
+      "x": 29,
+      "y": 17,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "3",
+      "trainer_sight_or_berry_tree_id": "4",
       "script": "Route39_EventScript_PsychicNorman",
       "flag": "0"
     },
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN",
-      "x": 11,
-      "y": 23,
+      "x": 29,
+      "y": 40,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -57,36 +57,36 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_3",
-      "x": 13,
-      "y": 26,
+      "x": 22,
+      "y": 38,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "5",
+      "trainer_sight_or_berry_tree_id": "4",
       "script": "Route39_EventScript_PokefanRuth",
       "flag": "0"
     },
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR",
-      "x": 13,
-      "y": 33,
+      "x": 22,
+      "y": 42,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "5",
+      "trainer_sight_or_berry_tree_id": "4",
       "script": "Route39_EventScript_SailorEugene",
       "flag": "0"
     },
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MILTANK",
-      "x": 4,
-      "y": 18,
+      "x": 16,
+      "y": 22,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -99,8 +99,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MILTANK",
-      "x": 6,
-      "y": 14,
+      "x": 18,
+      "y": 24,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -113,8 +113,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MILTANK",
-      "x": 3,
-      "y": 15,
+      "x": 22,
+      "y": 21,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -127,8 +127,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MILTANK",
-      "x": 8,
-      "y": 16,
+      "x": 24,
+      "y": 26,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -141,8 +141,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RED_NORMAL",
-      "x": 3,
-      "y": 32,
+      "x": 26,
+      "y": 31,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_INVISIBLE",
       "movement_range_x": 0,
@@ -169,8 +169,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RED_NORMAL",
-      "x": 2,
-      "y": 34,
+      "x": 0,
+      "y": 0,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_INVISIBLE",
       "movement_range_x": 0,
@@ -183,15 +183,22 @@
   ],
   "warp_events": [
     {
-      "x": 6,
-      "y": 6,
+      "x": 21,
+      "y": 15,
       "elevation": 3,
       "dest_map": "MAP_ROUTE39_INTERIOR1",
       "dest_warp_id": "0"
     },
     {
-      "x": 1,
-      "y": 6,
+      "x": 15,
+      "y": 15,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE39_INTERIOR2",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 16,
+      "y": 15,
       "elevation": 3,
       "dest_map": "MAP_ROUTE39_INTERIOR2",
       "dest_warp_id": "0"
@@ -201,40 +208,40 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 15,
-      "y": 10,
+      "x": 22,
+      "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route39_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 9,
-      "y": 8,
+      "x": 25,
+      "y": 17,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route39_EventScript_Sign2"
     },
     {
       "type": "sign",
-      "x": 5,
-      "y": 35,
+      "x": 25,
+      "y": 31,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route39_EventScript_Sign3"
     },
     {
       "type": "sign",
-      "x": 10,
-      "y": 4,
+      "x": 12,
+      "y": 27,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route39_EventScript_Sign4"
     },
     {
       "type": "sign",
-      "x": 15,
-      "y": 7,
+      "x": 23,
+      "y": 46,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route35_EventScript_Sign4"

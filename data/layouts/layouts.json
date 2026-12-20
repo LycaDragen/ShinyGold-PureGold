@@ -1673,6 +1673,18 @@
       "blockdata_filepath": "data/layouts/OlivineCity/map.bin"
     },
     {
+      "id": "LAYOUT_OLIVINE_CITY_HNS",
+      "name": "OlivineCityHnS_Layout",
+      "width": 52,
+      "height": 72,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsOlivineCity",
+      "border_filepath": "data/layouts/OlivineCityHnS/border.bin",
+      "blockdata_filepath": "data/layouts/OlivineCityHnS/map.bin"
+    },
+    {
       "id": "LAYOUT_NATIONAL_PARK",
       "name": "NationalPark_Layout",
       "width": 42,
@@ -2600,6 +2612,18 @@
       "blockdata_filepath": "data/layouts/Route38/map.bin"
     },
     {
+      "id": "LAYOUT_ROUTE38_HNS",
+      "name": "Route38HnS_Layout",
+      "width": 52,
+      "height": 50,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsRoute38Farmland",
+      "border_filepath": "data/layouts/Route38HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route38HnS/map.bin"
+    },
+    {
       "id": "LAYOUT_ROUTE39",
       "name": "Route39_Layout",
       "width": 20,
@@ -2610,6 +2634,18 @@
       "secondary_tileset": "gTileset_CeruleanCity",
       "border_filepath": "data/layouts/Route39/border.bin",
       "blockdata_filepath": "data/layouts/Route39/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE39_HNS",
+      "name": "Route39HnS_Layout",
+      "width": 40,
+      "height": 54,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsRoute38Farmland",
+      "border_filepath": "data/layouts/Route39HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route39HnS/map.bin"
     },
     {
       "id": "LAYOUT_ROUTE45",
