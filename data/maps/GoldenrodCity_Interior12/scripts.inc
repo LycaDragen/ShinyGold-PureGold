@@ -7,18 +7,247 @@ GoldenrodCity_Interior12_EventScript_Clerk::
 	faceplayer
 	message Text_MayIHelpYou
 	waitmessage
-	contestlinktransfer
-	pokemart GoldenrodCity_Interior12_Items_Clerk
+	@ Pure Gold: the TM counter adds TMs as you earn badges (asked by Lyca).
+	setvar VAR_0x8004, 0
+	call_if_set FLAG_BADGE01_GET, GoldenrodCity_Interior12_EventScript_AddBadge
+	call_if_set FLAG_BADGE02_GET, GoldenrodCity_Interior12_EventScript_AddBadge
+	call_if_set FLAG_BADGE03_GET, GoldenrodCity_Interior12_EventScript_AddBadge
+	call_if_set FLAG_BADGE04_GET, GoldenrodCity_Interior12_EventScript_AddBadge
+	call_if_set FLAG_BADGE05_GET, GoldenrodCity_Interior12_EventScript_AddBadge
+	call_if_set FLAG_BADGE06_GET, GoldenrodCity_Interior12_EventScript_AddBadge
+	call_if_set FLAG_BADGE07_GET, GoldenrodCity_Interior12_EventScript_AddBadge
+	call_if_set FLAG_BADGE08_GET, GoldenrodCity_Interior12_EventScript_AddBadge
+	goto_if_ge VAR_0x8004, 8, GoldenrodCity_Interior12_EventScript_Mart8
+	goto_if_ge VAR_0x8004, 7, GoldenrodCity_Interior12_EventScript_Mart7
+	goto_if_ge VAR_0x8004, 6, GoldenrodCity_Interior12_EventScript_Mart6
+	goto_if_ge VAR_0x8004, 5, GoldenrodCity_Interior12_EventScript_Mart5
+	goto_if_ge VAR_0x8004, 4, GoldenrodCity_Interior12_EventScript_Mart4
+	goto_if_ge VAR_0x8004, 3, GoldenrodCity_Interior12_EventScript_Mart3
+	goto_if_ge VAR_0x8004, 2, GoldenrodCity_Interior12_EventScript_Mart2
+	goto_if_ge VAR_0x8004, 1, GoldenrodCity_Interior12_EventScript_Mart1
+	goto GoldenrodCity_Interior12_EventScript_Mart0
+
+GoldenrodCity_Interior12_EventScript_AddBadge::
+	addvar VAR_0x8004, 1
+	return
+
+GoldenrodCity_Interior12_EventScript_Mart0::
+	pokemart GoldenrodCity_Interior12_Items_Mart0
 	release
 	end
 
-	.align 1
-GoldenrodCity_Interior12_Items_Clerk::
+GoldenrodCity_Interior12_EventScript_Mart1::
+	pokemart GoldenrodCity_Interior12_Items_Mart1
+	release
+	end
+
+GoldenrodCity_Interior12_EventScript_Mart2::
+	pokemart GoldenrodCity_Interior12_Items_Mart2
+	release
+	end
+
+GoldenrodCity_Interior12_EventScript_Mart3::
+	pokemart GoldenrodCity_Interior12_Items_Mart3
+	release
+	end
+
+GoldenrodCity_Interior12_EventScript_Mart4::
+	pokemart GoldenrodCity_Interior12_Items_Mart4
+	release
+	end
+
+GoldenrodCity_Interior12_EventScript_Mart5::
+	pokemart GoldenrodCity_Interior12_Items_Mart5
+	release
+	end
+
+GoldenrodCity_Interior12_EventScript_Mart6::
+	pokemart GoldenrodCity_Interior12_Items_Mart6
+	release
+	end
+
+GoldenrodCity_Interior12_EventScript_Mart7::
+	pokemart GoldenrodCity_Interior12_Items_Mart7
+	release
+	end
+
+GoldenrodCity_Interior12_EventScript_Mart8::
+	pokemart GoldenrodCity_Interior12_Items_Mart8
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart0::
 	.2byte ITEM_TM40
 	.2byte ITEM_TM41
 	.2byte ITEM_TM42
 	.2byte ITEM_TM02
 	.2byte ITEM_NONE
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart1::
+	.2byte ITEM_TM40
+	.2byte ITEM_TM41
+	.2byte ITEM_TM42
+	.2byte ITEM_TM02
+	.2byte ITEM_TM33
+	.2byte ITEM_TM09
+	.2byte ITEM_NONE
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart2::
+	.2byte ITEM_TM40
+	.2byte ITEM_TM41
+	.2byte ITEM_TM42
+	.2byte ITEM_TM02
+	.2byte ITEM_TM33
+	.2byte ITEM_TM09
+	.2byte ITEM_TM27
+	.2byte ITEM_TM21
+	.2byte ITEM_NONE
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart3::
+	.2byte ITEM_TM40
+	.2byte ITEM_TM41
+	.2byte ITEM_TM42
+	.2byte ITEM_TM02
+	.2byte ITEM_TM33
+	.2byte ITEM_TM09
+	.2byte ITEM_TM27
+	.2byte ITEM_TM21
+	.2byte ITEM_TM20
+	.2byte ITEM_TM17
+	.2byte ITEM_NONE
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart4::
+	.2byte ITEM_TM40
+	.2byte ITEM_TM41
+	.2byte ITEM_TM42
+	.2byte ITEM_TM02
+	.2byte ITEM_TM33
+	.2byte ITEM_TM09
+	.2byte ITEM_TM27
+	.2byte ITEM_TM21
+	.2byte ITEM_TM20
+	.2byte ITEM_TM17
+	.2byte ITEM_TM08
+	.2byte ITEM_TM11
+	.2byte ITEM_TM18
+	.2byte ITEM_NONE
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart5::
+	.2byte ITEM_TM40
+	.2byte ITEM_TM41
+	.2byte ITEM_TM42
+	.2byte ITEM_TM02
+	.2byte ITEM_TM33
+	.2byte ITEM_TM09
+	.2byte ITEM_TM27
+	.2byte ITEM_TM21
+	.2byte ITEM_TM20
+	.2byte ITEM_TM17
+	.2byte ITEM_TM08
+	.2byte ITEM_TM11
+	.2byte ITEM_TM18
+	.2byte ITEM_TM48
+	.2byte ITEM_TM35
+	.2byte ITEM_TM13
+	.2byte ITEM_NONE
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart6::
+	.2byte ITEM_TM40
+	.2byte ITEM_TM41
+	.2byte ITEM_TM42
+	.2byte ITEM_TM02
+	.2byte ITEM_TM33
+	.2byte ITEM_TM09
+	.2byte ITEM_TM27
+	.2byte ITEM_TM21
+	.2byte ITEM_TM20
+	.2byte ITEM_TM17
+	.2byte ITEM_TM08
+	.2byte ITEM_TM11
+	.2byte ITEM_TM18
+	.2byte ITEM_TM48
+	.2byte ITEM_TM35
+	.2byte ITEM_TM13
+	.2byte ITEM_TM29
+	.2byte ITEM_TM30
+	.2byte ITEM_NONE
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart7::
+	.2byte ITEM_TM40
+	.2byte ITEM_TM41
+	.2byte ITEM_TM42
+	.2byte ITEM_TM02
+	.2byte ITEM_TM33
+	.2byte ITEM_TM09
+	.2byte ITEM_TM27
+	.2byte ITEM_TM21
+	.2byte ITEM_TM20
+	.2byte ITEM_TM17
+	.2byte ITEM_TM08
+	.2byte ITEM_TM11
+	.2byte ITEM_TM18
+	.2byte ITEM_TM48
+	.2byte ITEM_TM35
+	.2byte ITEM_TM13
+	.2byte ITEM_TM29
+	.2byte ITEM_TM30
+	.2byte ITEM_TM38
+	.2byte ITEM_TM25
+	.2byte ITEM_TM14
+	.2byte ITEM_NONE
+	release
+	end
+
+	.align 2
+GoldenrodCity_Interior12_Items_Mart8::
+	.2byte ITEM_TM40
+	.2byte ITEM_TM41
+	.2byte ITEM_TM42
+	.2byte ITEM_TM02
+	.2byte ITEM_TM33
+	.2byte ITEM_TM09
+	.2byte ITEM_TM27
+	.2byte ITEM_TM21
+	.2byte ITEM_TM20
+	.2byte ITEM_TM17
+	.2byte ITEM_TM08
+	.2byte ITEM_TM11
+	.2byte ITEM_TM18
+	.2byte ITEM_TM48
+	.2byte ITEM_TM35
+	.2byte ITEM_TM13
+	.2byte ITEM_TM29
+	.2byte ITEM_TM30
+	.2byte ITEM_TM38
+	.2byte ITEM_TM25
+	.2byte ITEM_TM14
+	.2byte ITEM_TM15
+	.2byte ITEM_TM26
+	.2byte ITEM_NONE
+	release
+	end
 
 GoldenrodCity_Interior12_EventScript_BlackBelt::
 	lock
