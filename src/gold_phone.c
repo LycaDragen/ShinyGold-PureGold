@@ -377,8 +377,24 @@ void Radio_ShowChannels(void)
 
 // VAR_RESULT = RADIO_CHANNEL_*. Plays it instead of the map's music until the next map or battle
 // (both play the map's music again). STR_VAR_1 = channel name.
+// From ELM's call about the Radio Tower (Cianwood) until ARCHER is beaten, every channel plays Team Rocket's theme.
+#define FLAG_RADIO_TOWER_TAKEOVER_STARTED 0x110A
+#define FLAG_RADIO_TOWER_FREED            0x10BD
+static const u8 sText_RadioRocket[] = _("TEAM ROCKET's broadcast");
+
+static bool8 IsRadioTowerTakenOver(void)
+{
+    return FlagGet(FLAG_RADIO_TOWER_TAKEOVER_STARTED) && !FlagGet(FLAG_RADIO_TOWER_FREED);
+}
+
 void Radio_PlayChannel(void)
 {
+    if (gSpecialVar_Result != RADIO_CHANNEL_OFF && gSpecialVar_Result != PHONE_MENU_CANCEL && IsRadioTowerTakenOver())
+    {
+        StringCopy(gStringVar1, sText_RadioRocket);
+        Overworld_ChangeMusicTo(MUS_ENCOUNTER_ROCKET);
+        return;
+    }
     switch (gSpecialVar_Result)
     {
     case RADIO_CHANNEL_MARCH:
