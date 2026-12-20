@@ -1,6 +1,10 @@
 RadioTower_Interior5_MapScripts::
-	@ ShinyGold: map script header pointer was NULL
+	map_script MAP_SCRIPT_ON_TRANSITION, RadioTower_Interior5_OnTransition
 	.byte 0
+
+RadioTower_Interior5_OnTransition::
+	setflag FLAG_PETREL_HIDE_RADIO_TOWER
+	end
 
 RadioTower_Interior5_EventScript_TeamRocketExecutive::
 	trainerbattle_single TRAINER_TEAM_ROCKET_EXECUTIVE, RadioTower_Interior5_Text_TeamRocketExecutiveIntro, RadioTower_Interior5_Text_TeamRocketExecutiveDefeat
@@ -43,9 +47,21 @@ RadioTower_Interior5_EventScript_Trigger1::
 	delay 1
 	msgbox RadioTower_Interior5_Text_Trigger1_1, MSGBOX_NPC
 	applymovement 3, RadioTower_Interior5_Movement_Trigger1_3
-	delay 32
+	waitmovement 3
 	playbgm MUS_ENCOUNTER_GYM_LEADER, 51
-	msgbox RadioTower_Interior5_Text_Trigger1_2, MSGBOX_NPC
+	@ Pure Gold: as in HGSS, the fake DIRECTOR spins and turns into Petrel.
+	msgbox RadioTower_Interior5_Text_PetrelWrong, MSGBOX_DEFAULT
+	closemessage
+	applymovement 3, RadioTower_Interior5_Movement_PetrelSpin
+	waitmovement 3
+	playse SE_M_TELEPORT
+	removeobject 3
+	clearflag FLAG_PETREL_HIDE_RADIO_TOWER
+	addobject 7
+	applymovement 7, RadioTower_Interior5_Movement_PetrelSpinEnd
+	waitmovement 7
+	msgbox RadioTower_Interior5_Text_Trigger1_2, MSGBOX_DEFAULT
+	closemessage
 	trainerbattle_earlyrival TRAINER_TEAM_ROCKET_EXECUTIVE_4, 0, RadioTower_Interior5_Text_Trigger1Defeat, RadioTower_Interior5_Text_Trigger1Victory
 	setflag 0x110C
 	playbgm MUS_ENCOUNTER_GYM_LEADER, 51
@@ -119,3 +135,28 @@ RadioTower_Interior5_EventScript_Sign1::
 RadioTower_Interior5_EventScript_Sign2::
 	msgbox RadioTower_Interior5_Text_Sign2, MSGBOX_AUTOCLOSE
 	end
+
+RadioTower_Interior5_Movement_PetrelSpin::
+	face_left
+	delay_8
+	face_down
+	delay_8
+	face_right
+	delay_8
+	face_up
+	delay_8
+	face_left
+	delay_8
+	face_down
+	delay_8
+	face_right
+	delay_8
+	step_end
+
+RadioTower_Interior5_Movement_PetrelSpinEnd::
+	face_down
+	delay_8
+	face_left
+	delay_8
+	face_up
+	step_end

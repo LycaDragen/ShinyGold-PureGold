@@ -58,10 +58,13 @@ RadioTower_Interior5_Text_Gentleman3::
 RadioTower_Interior5_Text_Trigger1_1::
 	.string "Y-you! You came to rescue me?$"
 
-RadioTower_Interior5_Text_Trigger1_2::
+RadioTower_Interior5_Text_PetrelWrong::
 	.string "Is that what you were expecting?\p"
-	.string "Wrong!\n"
-	.string "I’m an imposter!\p"
+	.string "Wrong!$"
+
+RadioTower_Interior5_Text_Trigger1_2::
+	.string "I’m an imposter!\n"
+	.string "It's me, PETREL!\p"
 	.string "I pretended to be the real thing to\n"
 	.string "prepare for our takeover.\p"
 	.string "Do you want to know where we hid\n"
