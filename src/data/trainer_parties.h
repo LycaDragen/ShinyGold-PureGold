@@ -8710,7 +8710,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketExecutive6[] = 
     {
         .iv = 200,
         .lvl = 39,
-        .species = SPECIES_GOLBAT,
+        .species = SPECIES_CROBAT,
         .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_MEAN_LOOK},
     },
     {

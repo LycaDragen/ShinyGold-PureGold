@@ -2186,3 +2186,93 @@ DirectSoundWaveData_pgsf_271_55_8_0:: @ PB Contrabass
 DirectSoundWaveData_pgsf_300_36_0_125:: @ E. Finger Bass
 	.incbin "sound/direct_sound_samples/pgsf_300_36_0_125.bin"
 
+
+@ Pure Gold: Heart & Soul Union Cave samples
+	.align 2
+DirectSoundWaveData_hnsuc_dp_tenorchoir48::
+	.incbin "sound/direct_sound_samples/hnsuc_dp_tenorchoir48.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_023claric5::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_023claric5.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_024clarie4::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_024clarie4.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_025clarig3::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_025clarig3.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_043rhodc4::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_043rhodc4.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_044rhodc5::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_044rhodc5.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_049glocknc4::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_049glocknc4.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_050glocknc5::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_050glocknc5.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_051pnoc2::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_051pnoc2.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_052pnoc3::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_052pnoc3.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_053pnoc4::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_053pnoc4.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_054pnoc5::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_054pnoc5.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_055pnoc6::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_055pnoc6.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_071musboxc4::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_071musboxc4.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_072musboxc5::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_072musboxc5.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_073musboxc6::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_073musboxc6.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_119str1a4::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_119str1a4.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_120str1c4::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_120str1c4.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_121str1c6::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_121str1c6.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_122str1f5::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_122str1f5.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_148vibrc4::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_148vibrc4.bin"
+
+	.align 2
+DirectSoundWaveData_hnsuc_hg_149vibrc5::
+	.incbin "sound/direct_sound_samples/hnsuc_hg_149vibrc5.bin"
+

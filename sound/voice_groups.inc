@@ -8996,3 +8996,177 @@ voicegroup_pg_drums::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+
+@ Pure Gold: Heart & Soul Union Cave voices (Ilex Forest / Mt. Mortar)
+	.align 2
+voicegroup201::
+	voice_keysplit voicegroup_hnsuc_233, KeySplitTableHNSUC35
+	voice_keysplit voicegroup_pg_1, KeySplitTablePG1
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup_hnsuc_236, KeySplitTableHNSUC9
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup_hnsuc_238, KeySplitTableHNSUC36
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup_pg_7, KeySplitTablePG7
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 51, 242
+	voice_keysplit voicegroup_hnsuc_242, KeySplitTableHNSUC36
+	voice_keysplit voicegroup_hnsuc_243, KeySplitTableHNSUC38
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 51, 242
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_xylophone, 255, 235, 0, 204
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_xylophone, 255, 235, 0, 204
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_24_72_0_22, 255, 157, 77, 182
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_organ2, 255, 0, 255, 127
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_95_72_0_0, 255, 66, 120, 73
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 230, 0, 204
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_74_72_0_0, 255, 0, 255, 106
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup_hnsuc_255, KeySplitTableHNSUC45
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_68_72_0_0, 255, 248, 17, 22
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_68_72_0_0, 127, 199, 89, 199
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_68_72_0_0, 255, 248, 17, 22
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_66_60_0_0, 255, 0, 255, 63
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_76_60_0_0, 255, 0, 255, 63
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup_pg_32, KeySplitTablePG32
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fingered_bass, 255, 253, 0, 149
+	voice_keysplit voicegroup_hnsuc_266, KeySplitTableHNSUC52
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_73_36_0_0, 255, 252, 0, 87
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_slap_bass, 255, 235, 128, 115
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_synth_bass, 255, 252, 0, 115
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_81_51_965_0, 127, 251, 0, 51
+	voice_keysplit voicegroup004, KeySplitTable2
+	voice_keysplit voicegroup004, KeySplitTable2
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_harp, 255, 235, 0, 204
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_271_55_8_0, 255, 0, 255, 63
+	voice_keysplit voicegroup004, KeySplitTable2
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_94_72_0_0, 255, 223, 0, 5
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_25_84_0_22, 255, 244, 0, 215
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_242_48_0_22, 255, 244, 0, 199
+	voice_keysplit voicegroup_pg_48, KeySplitTablePG48
+	voice_keysplit voicegroup004, KeySplitTable2
+	voice_keysplit voicegroup004, KeySplitTable2
+	voice_keysplit voicegroup004, KeySplitTable2
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 255, 0, 255, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup005, KeySplitTable3
+	voice_keysplit voicegroup005, KeySplitTable3
+	voice_keysplit voicegroup006, KeySplitTable4
+	voice_keysplit voicegroup005, KeySplitTable3
+	voice_keysplit voicegroup007, KeySplitTable5
+	voice_keysplit voicegroup005, KeySplitTable3
+	voice_directsound_no_resample 60, 0, DirectSoundWaveData_ethnic_flavours_kotsuzumi, 255, 0, 255, 0
+	voice_keysplit voicegroup005, KeySplitTable3
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_224_62_978_0, 255, 0, 255, 63
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 127, 231, 127
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_dp_tenorchoir48, 255, 197, 255, 171
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 127, 231, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 127, 231, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 127, 231, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 127, 231, 127
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_whistle, 255, 0, 255, 127
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup_pg_80, KeySplitTablePG80
+	voice_keysplit voicegroup_pg_81, KeySplitTablePG81
+	voice_keysplit voicegroup_pg_82, KeySplitTablePG82
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_distortion_guitar_high, 255, 0, 255, 127
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup_pg_87, KeySplitTablePG87
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_70_60_0_0, 255, 240, 0, 190
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_11_60_0_0, 255, 0, 255, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_56_60_600_0, 255, 0, 255, 0
+	voice_directsound 60, 0, DirectSoundWaveData_pgsf_13_60_0_0, 255, 0, 255, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_special_scream_drive, 255, 0, 255, 165
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_noise_alt 60, 0, 0, 0, 0, 15, 0
+	voice_noise_alt 60, 0, 0, 0, 2, 6, 0
+	voice_keysplit voicegroup_pg_127, KeySplitTablePG127
+
+	.align 2
+voicegroup_hnsuc_233::
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_051pnoc2, 255, 249, 0, 224
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_052pnoc3, 255, 249, 0, 224
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_053pnoc4, 255, 249, 0, 205
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_054pnoc5, 255, 248, 0, 205
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_055pnoc6, 255, 247, 0, 205
+
+	.align 2
+voicegroup_hnsuc_236::
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_043rhodc4, 255, 250, 0, 210
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_044rhodc5, 255, 250, 0, 210
+
+	.align 2
+voicegroup_hnsuc_238::
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_148vibrc4, 255, 246, 0, 192
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_149vibrc5, 255, 246, 0, 205
+
+	.align 2
+voicegroup_hnsuc_242::
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_049glocknc4, 255, 248, 2, 205
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_050glocknc5, 255, 248, 2, 205
+
+	.align 2
+voicegroup_hnsuc_243::
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_071musboxc4, 255, 246, 0, 205
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_072musboxc5, 255, 246, 0, 205
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_073musboxc6, 255, 246, 0, 205
+
+	.align 2
+voicegroup_hnsuc_255::
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_120str1c4, 255, 242, 191, 192
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_119str1a4, 255, 242, 191, 192
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_122str1f5, 254, 242, 191, 192
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_121str1c6, 254, 242, 191, 192
+
+	.align 2
+voicegroup_hnsuc_266::
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_025clarig3, 255, 242, 127, 214
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_024clarie4, 255, 242, 127, 214
+	voice_directsound 60, 0, DirectSoundWaveData_hnsuc_hg_023claric5, 255, 242, 127, 214
