@@ -46,113 +46,88 @@ CherrygroveCity_EventScript_OldMan1::
 	msgbox CherrygroveCity_Text_OldMan1_3, MSGBOX_NPC
 	end
 
+@ Recorrido adaptado al mapa de Heart & Soul (prueba)
 CherrygroveCity_EventScript_OldMan1_1::
-	msgbox CherrygroveCity_Text_OldMan1_4, MSGBOX_NPC
-	playbgm MUS_FOLLOW_ME, 51
-	call_if_eq VAR_FACING, 3, CherrygroveCity_EventScript_OldMan1_2
-	call_if_eq VAR_FACING, 2, CherrygroveCity_EventScript_OldMan1_3
-	call CherrygroveCity_EventScript_OldMan1_4
-	end
-
-CherrygroveCity_EventScript_OldMan1_2::
-	applymovement 1, CherrygroveCity_Movement_OldMan1_1
-	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_OldMan1_2
-	delay 64
-	call CherrygroveCity_EventScript_OldMan1_5
-	end
-
-CherrygroveCity_EventScript_OldMan1_3::
-	applymovement 1, CherrygroveCity_Movement_OldMan1_3
-	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_OldMan1_4
-	delay 64
-	call CherrygroveCity_EventScript_OldMan1_5
-	end
-
-CherrygroveCity_EventScript_OldMan1_4::
-	applymovement 1, CherrygroveCity_Movement_OldMan1_5
-	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_OldMan1_6
-	delay 64
-	call CherrygroveCity_EventScript_OldMan1_5
-	end
-
-CherrygroveCity_EventScript_OldMan1_5::
-	msgbox CherrygroveCity_Text_OldMan1_5, MSGBOX_AUTOCLOSE
-	applymovement 1, CherrygroveCity_Movement_OldMan1_7
-	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_OldMan1_7
-	delay 128
-	msgbox CherrygroveCity_Text_OldMan1_6, MSGBOX_AUTOCLOSE
-	applymovement 1, CherrygroveCity_Movement_OldMan1_7
-	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_OldMan1_7
-	delay 112
-	msgbox CherrygroveCity_Text_OldMan1_7, MSGBOX_AUTOCLOSE
-	applymovement 1, CherrygroveCity_Movement_OldMan1_8
-	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_OldMan1_9
-	delay 144
-	msgbox CherrygroveCity_Text_OldMan1_8, MSGBOX_AUTOCLOSE
-	applymovement 1, CherrygroveCity_Movement_OldMan1_10
-	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_OldMan1_11
-	delay 0x130
-	msgbox CherrygroveCity_Text_OldMan1_9, MSGBOX_AUTOCLOSE
+	lock
+	msgbox CherrygroveCity_Text_OldMan1_4, MSGBOX_DEFAULT
+	closemessage
+	playbgm MUS_FOLLOW_ME, 0
+	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_Tour_PlayerStart
+	waitmovement 0
+	applymovement 1, CherrygroveCity_Movement_Tour_GentStart
+	waitmovement 0
+	turnobject LOCALID_PLAYER, DIR_WEST
+	applymovement 1, CherrygroveCity_Movement_Tour_Pokecenter
+	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_Tour_Pokecenter
+	waitmovement 0
+	waitmovement 1
+	msgbox CherrygroveCity_Text_OldMan1_5, MSGBOX_DEFAULT
+	closemessage
+	applymovement 1, CherrygroveCity_Movement_Tour_Mart
+	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_Tour_Mart
+	waitmovement 0
+	waitmovement 1
+	msgbox CherrygroveCity_Text_OldMan1_6, MSGBOX_DEFAULT
+	closemessage
+	applymovement 1, CherrygroveCity_Movement_Tour_Route30
+	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_Tour_Route30
+	waitmovement 0
+	waitmovement 1
+	msgbox CherrygroveCity_Text_OldMan1_7, MSGBOX_DEFAULT
+	closemessage
+	applymovement 1, CherrygroveCity_Movement_Tour_Sea
+	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_Tour_Sea
+	waitmovement 0
+	waitmovement 1
+	msgbox CherrygroveCity_Text_OldMan1_8, MSGBOX_DEFAULT
+	closemessage
+	applymovement 1, CherrygroveCity_Movement_Tour_HouseGent
+	applymovement LOCALID_PLAYER, CherrygroveCity_Movement_Tour_HousePlayer
+	waitmovement 0
+	waitmovement 1
+	msgbox CherrygroveCity_Text_OldMan1_9, MSGBOX_DEFAULT
 	giveitem ITEM_TOWN_MAP
-	msgbox CherrygroveCity_Text_OldMan1_10, MSGBOX_AUTOCLOSE
-	opendoor 30, 10
-	applymovement 1, CherrygroveCity_Movement_OldMan1_12
-	delay 64
-	closedoor 30, 10
-	playbgm MUS_SEVII_123, 51
+	msgbox CherrygroveCity_Text_OldMan1_10, MSGBOX_DEFAULT
+	closemessage
+	opendoor 42, 14
+	waitdooranim
+	applymovement 1, CherrygroveCity_Movement_Tour_GentLeave
+	waitmovement 1
+	removeobject 1
+	closedoor 42, 14
+	waitdooranim
+	fadedefaultbgm
 	clearflag 0x1009
 	setflag 0x1010
+	release
 	end
 
-CherrygroveCity_Movement_OldMan1_1::
-	walk_left
-	walk_left
-	walk_up
-	walk_left
-	face_up
-	step_end
-
-CherrygroveCity_Movement_OldMan1_2::
-	walk_left
-	walk_left
-	walk_left
-	walk_up
-	face_up
-	step_end
-
-CherrygroveCity_Movement_OldMan1_3::
-	walk_left
-	walk_left
-	walk_up
-	walk_left
-	face_up
-	step_end
-
-CherrygroveCity_Movement_OldMan1_4::
-	walk_up
-	walk_left
-	walk_left
-	walk_up
-	face_up
-	step_end
-
-CherrygroveCity_Movement_OldMan1_5::
-	walk_left
-	walk_left
-	walk_up
-	walk_left
-	face_up
-	step_end
-
-CherrygroveCity_Movement_OldMan1_6::
+CherrygroveCity_Movement_Tour_PlayerStart::
 	walk_down
-	walk_up
-	walk_left
-	walk_up
 	face_up
 	step_end
 
-CherrygroveCity_Movement_OldMan1_7::
+CherrygroveCity_Movement_Tour_GentStart::
+	walk_down
+	walk_left
+	walk_down
+	face_right
+	step_end
+
+CherrygroveCity_Movement_Tour_Pokecenter::
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	step_end
+
+CherrygroveCity_Movement_Tour_Mart::
 	walk_left
 	walk_left
 	walk_left
@@ -163,33 +138,39 @@ CherrygroveCity_Movement_OldMan1_7::
 	face_up
 	step_end
 
-CherrygroveCity_Movement_OldMan1_8::
+CherrygroveCity_Movement_Tour_Route30::
 	walk_left
 	walk_left
 	walk_left
 	walk_left
-	walk_down
-	walk_down
 	walk_left
 	walk_left
-	face_left
+	walk_left
+	walk_up
+	walk_up
 	step_end
 
-CherrygroveCity_Movement_OldMan1_9::
+CherrygroveCity_Movement_Tour_Sea::
+	walk_down
+	walk_left
 	walk_left
 	walk_left
 	walk_left
 	walk_left
 	walk_left
 	walk_down
+	walk_down
+	walk_down
+	walk_down
 	walk_left
-	walk_left
-	face_left
 	step_end
 
-CherrygroveCity_Movement_OldMan1_10::
+CherrygroveCity_Movement_Tour_HouseGent::
+	walk_down
+	walk_right
 	walk_down
 	walk_down
+	walk_down
 	walk_right
 	walk_right
 	walk_right
@@ -205,13 +186,16 @@ CherrygroveCity_Movement_OldMan1_10::
 	walk_right
 	walk_right
 	walk_right
-	face_left
+	face_up
 	step_end
 
-CherrygroveCity_Movement_OldMan1_11::
+CherrygroveCity_Movement_Tour_HousePlayer::
+	delay_16
+	delay_16
 	walk_down
 	walk_down
 	walk_down
+	walk_down
 	walk_right
 	walk_right
 	walk_right
@@ -226,16 +210,13 @@ CherrygroveCity_Movement_OldMan1_11::
 	walk_right
 	walk_right
 	walk_right
+	face_up
 	step_end
 
-CherrygroveCity_Movement_OldMan1_12::
+CherrygroveCity_Movement_Tour_GentLeave::
+	walk_up
 	walk_up
 	set_invisible
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
 	step_end
 
 CherrygroveCity_EventScript_Boy::

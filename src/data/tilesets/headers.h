@@ -636,3 +636,27 @@ const struct Tileset gTileset_HallOfFame =
     .callback = NULL,
 };
 
+
+// Pure Gold: tileset from Pokemon Heart & Soul (credits: Crystal Advance/Kertra, Ekat99, TheDeadHeroAlistair, Johto Redrawn Team)
+const struct Tileset gTileset_HnsJohtoGeneral =
+{
+    .isCompressed = FALSE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_HnsJohtoGeneral,
+    .palettes = gTilesetPalettes_HnsJohtoGeneral,
+    .metatiles = gMetatiles_HnsJohtoGeneral,
+    .metatileAttributes = gMetatileAttributes_HnsJohtoGeneral,
+    .callback = NULL,
+};
+
+// Pure Gold: tileset from Pokemon Heart & Soul (credits: Crystal Advance/Kertra, Ekat99, TheDeadHeroAlistair, Johto Redrawn Team)
+const struct Tileset gTileset_HnsCherrygroveCity =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCherrygroveCity,
+    .palettes = gTilesetPalettes_HnsCherrygroveCity,
+    .metatiles = gMetatiles_HnsCherrygroveCity,
+    .metatileAttributes = gMetatileAttributes_HnsCherrygroveCity,
+    .callback = NULL,
+};

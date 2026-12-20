@@ -1390,3 +1390,47 @@ const u16 gTilesetPalettes_HallOfFame[][16] =
 
 // ShinyGold: gTileset_SilphCo got its own (uncompressed) tiles; vanilla shared gTilesetTiles_Condominiums
 const u32 gTilesetTiles_SilphCo[] = INCBIN_U32("data/tilesets/secondary/silph_co/tiles.4bpp");
+
+const u32 gTilesetTiles_HnsJohtoGeneral[] = INCBIN_U32("data/tilesets/primary/hns_johto_general/tiles.4bpp");
+
+const u16 gTilesetPalettes_HnsJohtoGeneral[][16] =
+{
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/00.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/01.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/02.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/03.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/04.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/05.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/06.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/07.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/08.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/09.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/10.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/11.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/12.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/13.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/14.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_general/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_HnsCherrygroveCity[] = INCBIN_U32("data/tilesets/secondary/hns_cherrygrove_city/tiles.4bpp");
+
+const u16 gTilesetPalettes_HnsCherrygroveCity[][16] =
+{
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/00.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/01.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/02.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/03.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/04.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/05.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/06.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/07.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/08.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/09.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/10.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/11.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/12.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/13.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/14.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/palettes/15.gbapal"),
+};
