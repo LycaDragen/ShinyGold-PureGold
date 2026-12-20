@@ -448,41 +448,46 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BlackBeltKazuo[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacRon[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 19,
+        .lvl = 32,
         .species = SPECIES_NIDOKING,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacBen[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 19,
+        .lvl = 31,
         .species = SPECIES_SLOWBRO,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanAndre[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 33,
         .species = SPECIES_GYARADOS,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SkierRoxanne[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 28,
+        .lvl = 33,
         .species = SPECIES_JYNX,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SkierClarissa[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 28,
+        .lvl = 33,
         .species = SPECIES_DEWGONG,
     },
 };
@@ -496,18 +501,20 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt2[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacZach[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 38,
         .species = SPECIES_RHYHORN,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerAllen[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 27,
-        .species = SPECIES_CHARMELEON,
+        .lvl = 38,
+        .species = SPECIES_CHARIZARD,
     },
 };
 
@@ -832,15 +839,16 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterAlbert[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperVance[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 36,
         .species = SPECIES_PIDGEOTTO,
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_PIDGEOTTO,
+        .lvl = 37,
+        .species = SPECIES_PIDGEOT,
     },
 };
 
@@ -982,19 +990,15 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterIan[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_HikerBenjamin[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 14,
-        .species = SPECIES_DIGLETT,
+        .lvl = 30,
+        .species = SPECIES_GRAVELER,
     },
     {
         .iv = 0,
-        .lvl = 14,
-        .species = SPECIES_GEODUDE,
-    },
-    {
-        .iv = 0,
-        .lvl = 16,
+        .lvl = 32,
         .species = SPECIES_DUGTRIO,
     },
 };
@@ -1284,14 +1288,15 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacAndrew[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerLois[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_SKIPLOOM,
+        .lvl = 32,
+        .species = SPECIES_JUMPLUFF,
     },
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 33,
         .species = SPECIES_NINETALES,
     },
 };
@@ -1343,14 +1348,15 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassMegan[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerCybil[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 37,
         .species = SPECIES_BUTTERFREE,
     },
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 37,
         .species = SPECIES_BELLOSSOM,
     },
 };
@@ -1828,33 +1834,35 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacWinston[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_CamperSpencer[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 30,
-        .lvl = 17,
+        .lvl = 29,
         .species = SPECIES_SANDSHREW,
     },
     {
         .iv = 30,
-        .lvl = 19,
-        .species = SPECIES_ZUBAT,
+        .lvl = 30,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 30,
-        .lvl = 17,
+        .lvl = 31,
         .species = SPECIES_SANDSLASH,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacShane[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 30,
-        .lvl = 16,
+        .lvl = 30,
         .species = SPECIES_NIDORINA,
     },
     {
         .iv = 30,
-        .lvl = 16,
-        .species = SPECIES_NIDORINO,
+        .lvl = 32,
+        .species = SPECIES_NIDOKING,
     },
 };
 
@@ -1872,19 +1880,20 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdEric[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BoarderRonald[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 31,
         .species = SPECIES_SEEL,
     },
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 33,
         .species = SPECIES_DEWGONG,
     },
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 31,
         .species = SPECIES_SEEL,
     },
 };
@@ -1934,19 +1943,20 @@ static const struct TrainerMonNoItemCustomMoves sParty_SuperNerdLeslie[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BoarderDouglas[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 31,
         .species = SPECIES_SHELLDER,
     },
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 31,
         .species = SPECIES_SHELLDER,
     },
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 33,
         .species = SPECIES_CLOYSTER,
     },
 };
@@ -1975,55 +1985,58 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SailorKenneth[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BoarderBrad[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 31,
         .species = SPECIES_SWINUB,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_SWINUB,
+        .lvl = 33,
+        .species = SPECIES_PILOSWINE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerAaron[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 31,
         .species = SPECIES_IVYSAUR,
     },
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 31,
         .species = SPECIES_CHARMELEON,
     },
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 31,
         .species = SPECIES_WARTORTLE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanMarvin[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 10,
+        .lvl = 28,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 10,
+        .lvl = 30,
         .species = SPECIES_GYARADOS,
     },
     {
         .iv = 0,
-        .lvl = 15,
+        .lvl = 28,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 15,
+        .lvl = 31,
         .species = SPECIES_GYARADOS,
     },
 };
@@ -2160,9 +2173,10 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnTrainerClark[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacBrent[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 19,
+        .lvl = 31,
         .species = SPECIES_LICKITUNG,
     },
 };
@@ -2588,15 +2602,16 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BurglarRamon[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BurglarEddie[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 35,
         .species = SPECIES_GROWLITHE,
     },
     {
         .iv = 0,
-        .lvl = 24,
-        .species = SPECIES_KOFFING,
+        .lvl = 35,
+        .species = SPECIES_WEEZING,
     },
 };
 
@@ -2687,19 +2702,20 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerReena4[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BurglarDuncan[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 34,
         .species = SPECIES_KOFFING,
     },
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 36,
         .species = SPECIES_MAGMAR,
     },
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 34,
         .species = SPECIES_KOFFING,
     },
 };
@@ -2808,15 +2824,16 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanJustin[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanEdgar[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 35,
         .species = SPECIES_REMORAID,
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_REMORAID,
+        .lvl = 37,
+        .species = SPECIES_OCTILLERY,
     },
 };
 
@@ -2937,25 +2954,26 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMKirk[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanRaymond[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 22,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 22,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 22,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_MAGIKARP,
+        .lvl = 32,
+        .species = SPECIES_GYARADOS,
     },
 };
 
@@ -3040,19 +3058,20 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMDean[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanWilton[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 35,
         .species = SPECIES_GOLDEEN,
     },
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 35,
         .species = SPECIES_GOLDEEN,
     },
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 37,
         .species = SPECIES_SEAKING,
     },
 };
@@ -3747,14 +3766,15 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GuitaristVincent[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PsychicPhil[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
-        .species = SPECIES_NATU,
+        .lvl = 36,
+        .species = SPECIES_XATU,
     },
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 37,
         .species = SPECIES_KADABRA,
     },
 };
@@ -4555,20 +4575,21 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderConnor[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_ScientistJed[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 20,
+        .lvl = 31,
         .species = SPECIES_MAGNEMITE,
     },
     {
         .iv = 0,
-        .lvl = 20,
+        .lvl = 31,
         .species = SPECIES_MAGNEMITE,
     },
     {
         .iv = 0,
-        .lvl = 20,
-        .species = SPECIES_MAGNEMITE,
+        .lvl = 33,
+        .species = SPECIES_MAGNETON,
     },
 };
 
@@ -4594,9 +4615,10 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnThiefAshlee2[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_ScientistMitch[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 34,
         .species = SPECIES_DITTO,
     },
 };
@@ -4662,15 +4684,16 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnTrainerCarlos6[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_ScientistRoss[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 22,
+        .lvl = 32,
         .species = SPECIES_KOFFING,
     },
     {
         .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_KOFFING,
+        .lvl = 34,
+        .species = SPECIES_WEEZING,
     },
 };
 
@@ -4722,46 +4745,58 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ScientistTravis[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_ScientistMarc[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 34,
         .species = SPECIES_MAGNEMITE,
     },
     {
         .iv = 0,
-        .lvl = 27,
-        .species = SPECIES_MAGNEMITE,
+        .lvl = 35,
+        .species = SPECIES_MAGNETON,
     },
     {
         .iv = 0,
-        .lvl = 27,
-        .species = SPECIES_MAGNEMITE,
+        .lvl = 35,
+        .species = SPECIES_MAGNETON,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_ScientistRich[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 30,
+        .lvl = 37,
         .species = SPECIES_PORYGON,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketExecutive[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketExecutive[] = {
+    // Pure Gold v30: Ariana (Torre Radio), ejecutiva dificil
     {
-        .iv = 250,
-        .lvl = 32,
+        .iv = 200,
+        .lvl = 39,
         .species = SPECIES_ARBOK,
+        .moves = {MOVE_POISON_FANG, MOVE_EARTHQUAKE, MOVE_GLARE, MOVE_BITE},
     },
     {
-        .iv = 250,
-        .lvl = 32,
+        .iv = 200,
+        .lvl = 39,
         .species = SPECIES_VILEPLUME,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_SLUDGE_BOMB, MOVE_MOONLIGHT},
     },
     {
-        .iv = 250,
-        .lvl = 32,
+        .iv = 200,
+        .lvl = 39,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_POISON_FANG},
+    },
+    {
+        .iv = 200,
+        .lvl = 41,
         .species = SPECIES_MURKROW,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_WING_ATTACK, MOVE_SHADOW_BALL, MOVE_PURSUIT},
     },
 };
 
@@ -4861,80 +4896,86 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt6[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt7[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_DROWZEE,
+        .lvl = 31,
+        .species = SPECIES_HYPNO,
     },
     {
         .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_ZUBAT,
+        .lvl = 32,
+        .species = SPECIES_GOLBAT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt8[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_DROWZEE,
+        .lvl = 31,
+        .species = SPECIES_HYPNO,
     },
     {
         .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_ZUBAT,
+        .lvl = 32,
+        .species = SPECIES_GOLBAT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt9[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_DROWZEE,
+        .lvl = 31,
+        .species = SPECIES_HYPNO,
     },
     {
         .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_ZUBAT,
+        .lvl = 32,
+        .species = SPECIES_GOLBAT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt10[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_DROWZEE,
+        .lvl = 31,
+        .species = SPECIES_HYPNO,
     },
     {
         .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_ZUBAT,
+        .lvl = 32,
+        .species = SPECIES_GOLBAT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt11[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_DROWZEE,
+        .lvl = 31,
+        .species = SPECIES_HYPNO,
     },
     {
         .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_ZUBAT,
+        .lvl = 32,
+        .species = SPECIES_GOLBAT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt12[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 18,
+        .lvl = 31,
         .species = SPECIES_VENONAT,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_VENONAT,
+        .lvl = 32,
+        .species = SPECIES_VENOMOTH,
     },
 };
 
@@ -4960,25 +5001,26 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnTrainerGrunt[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt13[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_KOFFING,
+        .lvl = 34,
+        .species = SPECIES_WEEZING,
     },
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 34,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_ZUBAT,
+        .lvl = 34,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_RATTATA,
+        .lvl = 34,
+        .species = SPECIES_RATICATE,
     },
 };
 
@@ -5025,69 +5067,73 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderMorty[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt14[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_ZUBAT,
+        .lvl = 31,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 31,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_RATTATA,
+        .lvl = 32,
+        .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt15[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_EKANS,
+        .lvl = 32,
+        .species = SPECIES_ARBOK,
     },
     {
         .iv = 0,
-        .lvl = 18,
+        .lvl = 32,
         .species = SPECIES_GLOOM,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt16[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_ZUBAT,
+        .lvl = 31,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 31,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_RATTATA,
+        .lvl = 32,
+        .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt17[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_ZUBAT,
+        .lvl = 31,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 31,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_RATTATA,
+        .lvl = 32,
+        .species = SPECIES_RATICATE,
     },
 };
 
@@ -5105,201 +5151,223 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RocketDuoGrunt[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt18[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_ZUBAT,
+        .lvl = 31,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 31,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_RATTATA,
+        .lvl = 32,
+        .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt19[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 34,
         .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 34,
         .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt20[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 16,
+        .lvl = 29,
         .species = SPECIES_RATTATA,
     },
     {
         .iv = 0,
-        .lvl = 16,
+        .lvl = 29,
         .species = SPECIES_RATTATA,
     },
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_RATTATA,
+        .lvl = 31,
+        .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_RATTATA,
+        .lvl = 31,
+        .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt21[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_ZUBAT,
+        .lvl = 35,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_ZUBAT,
+        .lvl = 35,
+        .species = SPECIES_GOLBAT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt22[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
-        .species = SPECIES_KOFFING,
+        .lvl = 35,
+        .species = SPECIES_WEEZING,
     },
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 35,
         .species = SPECIES_MUK,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt23[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 21,
+        .lvl = 32,
         .species = SPECIES_RATTATA,
     },
     {
         .iv = 0,
-        .lvl = 21,
+        .lvl = 32,
         .species = SPECIES_RATTATA,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_RATTATA,
+        .lvl = 34,
+        .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_RATTATA,
+        .lvl = 34,
+        .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_RATTATA,
+        .lvl = 34,
+        .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt24[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_ZUBAT,
+        .lvl = 31,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 31,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_RATTATA,
+        .lvl = 32,
+        .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt25[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 37,
         .species = SPECIES_WEEZING,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt26[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_RATTATA,
+        .lvl = 31,
+        .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_ZUBAT,
+        .lvl = 31,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_RATTATA,
+        .lvl = 31,
+        .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt27[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 18,
+        .lvl = 33,
         .species = SPECIES_GOLBAT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt28[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 19,
+        .lvl = 33,
         .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt29[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 35,
         .species = SPECIES_GLOOM,
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_GLOOM,
+        .lvl = 36,
+        .species = SPECIES_VILEPLUME,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketExecutive2[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketExecutive2[] = {
+    // Pure Gold v30: Petrel (Guarida), ejecutivo dificil
     {
-        .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_ZUBAT,
+        .iv = 200,
+        .lvl = 35,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_POISON_FANG},
     },
     {
-        .iv = 0,
-        .lvl = 22,
+        .iv = 200,
+        .lvl = 35,
         .species = SPECIES_RATICATE,
+        .moves = {MOVE_HYPER_FANG, MOVE_SUPER_FANG, MOVE_PURSUIT, MOVE_QUICK_ATTACK},
     },
     {
-        .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_KOFFING,
+        .iv = 200,
+        .lvl = 35,
+        .species = SPECIES_MUK,
+        .moves = {MOVE_SLUDGE, MOVE_MINIMIZE, MOVE_ACID_ARMOR, MOVE_DISABLE},
+    },
+    {
+        .iv = 200,
+        .lvl = 36,
+        .species = SPECIES_WEEZING,
+        .moves = {MOVE_SLUDGE, MOVE_SMOKESCREEN, MOVE_WILL_O_WISP, MOVE_SELF_DESTRUCT},
     },
 };
 
@@ -5331,154 +5399,177 @@ static const struct TrainerMonNoItemCustomMoves sParty_CoolCoupleDanteAndRina2[]
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt30[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 27,
-        .species = SPECIES_RATTATA,
+        .lvl = 37,
+        .species = SPECIES_RATICATE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt31[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 35,
         .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 35,
         .species = SPECIES_GOLBAT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt32[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_EKANS,
-    },
-    {
-        .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_ODDISH,
-    },
-    {
-        .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_EKANS,
-    },
-    {
-        .iv = 0,
-        .lvl = 24,
-        .species = SPECIES_GLOOM,
-    },
-};
-
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketExecutive3[] = {
-    {
-        .iv = 0,
-        .lvl = 23,
+        .lvl = 34,
         .species = SPECIES_ARBOK,
     },
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 34,
         .species = SPECIES_GLOOM,
     },
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 34,
+        .species = SPECIES_ARBOK,
+    },
+    {
+        .iv = 0,
+        .lvl = 36,
+        .species = SPECIES_VILEPLUME,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketExecutive3[] = {
+    // Pure Gold v30: Ariana (Guarida), ejecutiva dificil
+    {
+        .iv = 200,
+        .lvl = 36,
+        .species = SPECIES_ARBOK,
+        .moves = {MOVE_POISON_FANG, MOVE_BITE, MOVE_GLARE, MOVE_ACID},
+    },
+    {
+        .iv = 200,
+        .lvl = 36,
+        .species = SPECIES_VILEPLUME,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_ACID, MOVE_STUN_SPORE},
+    },
+    {
+        .iv = 200,
+        .lvl = 36,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_LEECH_LIFE},
+    },
+    {
+        .iv = 200,
+        .lvl = 37,
         .species = SPECIES_MURKROW,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_WING_ATTACK, MOVE_PURSUIT, MOVE_SWAGGER},
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt33[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 34,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 34,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 36,
         .species = SPECIES_MUK,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt34[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_ZUBAT,
-    },
-    {
-        .iv = 0,
-        .lvl = 24,
+        .lvl = 35,
         .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 22,
+        .lvl = 35,
+        .species = SPECIES_GOLBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 35,
         .species = SPECIES_GRIMER,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt35[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 36,
         .species = SPECIES_ARBOK,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketExecutive4[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketExecutive4[] = {
+    // Pure Gold v30: Petrel (Torre Radio), ejecutivo dificil
     {
-        .iv = 0,
-        .lvl = 31,
+        .iv = 200,
+        .lvl = 37,
         .species = SPECIES_KOFFING,
+        .moves = {MOVE_SLUDGE, MOVE_SMOKESCREEN, MOVE_WILL_O_WISP, MOVE_SELF_DESTRUCT},
     },
     {
-        .iv = 0,
-        .lvl = 31,
+        .iv = 200,
+        .lvl = 37,
         .species = SPECIES_KOFFING,
+        .moves = {MOVE_SLUDGE, MOVE_HAZE, MOVE_THUNDERBOLT, MOVE_SELF_DESTRUCT},
     },
     {
-        .iv = 0,
-        .lvl = 31,
+        .iv = 200,
+        .lvl = 37,
         .species = SPECIES_KOFFING,
+        .moves = {MOVE_SLUDGE, MOVE_SMOKESCREEN, MOVE_SHADOW_BALL, MOVE_SELF_DESTRUCT},
     },
     {
-        .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_KOFFING,
-    },
-    {
-        .iv = 0,
-        .lvl = 32,
+        .iv = 200,
+        .lvl = 38,
         .species = SPECIES_WEEZING,
+        .moves = {MOVE_SLUDGE, MOVE_SHADOW_BALL, MOVE_SMOKESCREEN, MOVE_SELF_DESTRUCT},
+    },
+    {
+        .iv = 200,
+        .lvl = 40,
+        .species = SPECIES_WEEZING,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_FLAMETHROWER, MOVE_WILL_O_WISP, MOVE_EXPLOSION},
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt36[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 34,
         .species = SPECIES_MUK,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_KOFFING,
+        .lvl = 34,
+        .species = SPECIES_WEEZING,
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_RATTATA,
+        .lvl = 35,
+        .species = SPECIES_RATICATE,
     },
 };
 
@@ -5564,99 +5655,102 @@ static const struct TrainerMonNoItemCustomMoves sParty_RivalTerry6[] = {
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_RivalTerry7[] = {
+    // Pure Gold v30: rival del Subterraneo, +4 niveles
     {
         .iv = 100,
-        .lvl = 30,
+        .lvl = 34,
         .species = SPECIES_GOLBAT,
         .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_ASTONISH},
     },
     {
         .iv = 100,
-        .lvl = 28,
-        .species = SPECIES_MAGNEMITE,
+        .lvl = 34,
+        .species = SPECIES_MAGNETON,
         .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_THUNDER_WAVE, MOVE_SUPERSONIC},
     },
     {
         .iv = 100,
-        .lvl = 30,
+        .lvl = 35,
         .species = SPECIES_HAUNTER,
         .moves = {MOVE_HYPNOSIS, MOVE_SHADOW_PUNCH, MOVE_LICK, MOVE_CURSE},
     },
     {
         .iv = 100,
-        .lvl = 32,
+        .lvl = 35,
         .species = SPECIES_SNEASEL,
         .moves = {MOVE_FAINT_ATTACK, MOVE_FURY_SWIPES, MOVE_SCREECH, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 100,
-        .lvl = 32,
+        .lvl = 37,
         .species = SPECIES_TYPHLOSION,
         .moves = {MOVE_FLAME_WHEEL, MOVE_QUICK_ATTACK, MOVE_LEER, MOVE_SMOKESCREEN},
     },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_RivalTerry8[] = {
+    // Pure Gold v30: rival del Subterraneo, +4 niveles
     {
         .iv = 100,
-        .lvl = 30,
+        .lvl = 34,
         .species = SPECIES_GOLBAT,
         .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_ASTONISH},
     },
     {
         .iv = 100,
-        .lvl = 28,
-        .species = SPECIES_MAGNEMITE,
+        .lvl = 34,
+        .species = SPECIES_MAGNETON,
         .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_THUNDER_WAVE, MOVE_SUPERSONIC},
     },
     {
         .iv = 100,
-        .lvl = 30,
+        .lvl = 35,
         .species = SPECIES_HAUNTER,
         .moves = {MOVE_HYPNOSIS, MOVE_SHADOW_PUNCH, MOVE_LICK, MOVE_CURSE},
     },
     {
         .iv = 100,
-        .lvl = 32,
+        .lvl = 35,
         .species = SPECIES_SNEASEL,
         .moves = {MOVE_FAINT_ATTACK, MOVE_FURY_SWIPES, MOVE_SCREECH, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 100,
-        .lvl = 32,
+        .lvl = 37,
         .species = SPECIES_MEGANIUM,
         .moves = {MOVE_RAZOR_LEAF, MOVE_BODY_SLAM, MOVE_SYNTHESIS, MOVE_REFLECT},
     },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_RivalTerry9[] = {
+    // Pure Gold v30: rival del Subterraneo, +4 niveles
     {
         .iv = 100,
-        .lvl = 30,
+        .lvl = 34,
         .species = SPECIES_GOLBAT,
         .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_ASTONISH},
     },
     {
         .iv = 100,
-        .lvl = 28,
-        .species = SPECIES_MAGNEMITE,
+        .lvl = 34,
+        .species = SPECIES_MAGNETON,
         .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_THUNDER_WAVE, MOVE_SUPERSONIC},
     },
     {
         .iv = 100,
-        .lvl = 30,
+        .lvl = 35,
         .species = SPECIES_HAUNTER,
         .moves = {MOVE_HYPNOSIS, MOVE_SHADOW_PUNCH, MOVE_LICK, MOVE_CURSE},
     },
     {
         .iv = 100,
-        .lvl = 32,
+        .lvl = 35,
         .species = SPECIES_SNEASEL,
         .moves = {MOVE_FAINT_ATTACK, MOVE_FURY_SWIPES, MOVE_SCREECH, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 100,
-        .lvl = 32,
+        .lvl = 37,
         .species = SPECIES_FERALIGATR,
         .moves = {MOVE_BITE, MOVE_SCRATCH, MOVE_LEER, MOVE_WATER_GUN},
     },
@@ -6378,28 +6472,28 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderMorty2[] = {
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderPryce[] = {
-    // Pure Gold: HGSS-style team
+    // Pure Gold v30: HGSS-style team, +2 niveles
     {
         .iv = 165,
-        .lvl = 32,
+        .lvl = 34,
         .species = SPECIES_SNEASEL,
         .moves = {MOVE_QUICK_ATTACK, MOVE_FAINT_ATTACK, MOVE_ICY_WIND, MOVE_SCREECH},
     },
     {
         .iv = 165,
-        .lvl = 33,
+        .lvl = 35,
         .species = SPECIES_DEWGONG,
         .moves = {MOVE_AURORA_BEAM, MOVE_REST, MOVE_HEADBUTT, MOVE_ICY_WIND},
     },
     {
         .iv = 165,
-        .lvl = 34,
+        .lvl = 36,
         .species = SPECIES_JYNX,
         .moves = {MOVE_ICE_PUNCH, MOVE_LOVELY_KISS, MOVE_CONFUSION, MOVE_DOUBLE_SLAP},
     },
     {
         .iv = 165,
-        .lvl = 36,
+        .lvl = 38,
         .species = SPECIES_PILOSWINE,
         .moves = {MOVE_BLIZZARD, MOVE_TAKE_DOWN, MOVE_MUD_SLAP, MOVE_MIST},
     },
@@ -6777,117 +6871,120 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderPryce2[] = {
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_RivalTerry10[] = {
+    // Pure Gold v30: rival de la Calle Victoria, +3 niveles
     {
         .iv = 150,
-        .lvl = 34,
+        .lvl = 37,
         .species = SPECIES_SNEASEL,
         .moves = {MOVE_SCREECH, MOVE_FURY_SWIPES, MOVE_FAINT_ATTACK, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_KADABRA,
         .moves = {MOVE_PSYBEAM, MOVE_REFLECT, MOVE_RECOVER, MOVE_FUTURE_SIGHT},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_MAGNETON,
         .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_SUPERSONIC, MOVE_THUNDER_WAVE},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_HAUNTER,
         .moves = {MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_SHADOW_PUNCH, MOVE_CONFUSE_RAY},
     },
     {
         .iv = 150,
-        .lvl = 36,
+        .lvl = 39,
         .species = SPECIES_GOLBAT,
         .moves = {MOVE_AIR_CUTTER, MOVE_SCREECH, MOVE_CONFUSE_RAY, MOVE_BITE},
     },
     {
         .iv = 250,
-        .lvl = 38,
+        .lvl = 41,
         .species = SPECIES_TYPHLOSION,
         .moves = {MOVE_FLAME_WHEEL, MOVE_QUICK_ATTACK, MOVE_SMOKESCREEN, MOVE_SWIFT},
     },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_RivalTerry11[] = {
+    // Pure Gold v30: rival de la Calle Victoria, +3 niveles
     {
         .iv = 150,
-        .lvl = 34,
+        .lvl = 37,
         .species = SPECIES_SNEASEL,
         .moves = {MOVE_SCREECH, MOVE_FURY_SWIPES, MOVE_FAINT_ATTACK, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_KADABRA,
         .moves = {MOVE_PSYBEAM, MOVE_REFLECT, MOVE_RECOVER, MOVE_FUTURE_SIGHT},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_MAGNETON,
         .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_SUPERSONIC, MOVE_THUNDER_WAVE},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_HAUNTER,
         .moves = {MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_SHADOW_PUNCH, MOVE_CONFUSE_RAY},
     },
     {
         .iv = 150,
-        .lvl = 36,
+        .lvl = 39,
         .species = SPECIES_GOLBAT,
         .moves = {MOVE_AIR_CUTTER, MOVE_SCREECH, MOVE_CONFUSE_RAY, MOVE_BITE},
     },
     {
         .iv = 250,
-        .lvl = 38,
+        .lvl = 41,
         .species = SPECIES_MEGANIUM,
         .moves = {MOVE_RAZOR_LEAF, MOVE_SYNTHESIS, MOVE_POISON_POWDER, MOVE_REFLECT},
     },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_RivalTerry12[] = {
+    // Pure Gold v30: rival de la Calle Victoria, +3 niveles
     {
         .iv = 150,
-        .lvl = 34,
+        .lvl = 37,
         .species = SPECIES_SNEASEL,
         .moves = {MOVE_SCREECH, MOVE_FURY_SWIPES, MOVE_FAINT_ATTACK, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_KADABRA,
         .moves = {MOVE_PSYBEAM, MOVE_REFLECT, MOVE_RECOVER, MOVE_FUTURE_SIGHT},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_MAGNETON,
         .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_SUPERSONIC, MOVE_THUNDER_WAVE},
     },
     {
         .iv = 150,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_HAUNTER,
         .moves = {MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_SHADOW_PUNCH, MOVE_CONFUSE_RAY},
     },
     {
         .iv = 150,
-        .lvl = 36,
+        .lvl = 39,
         .species = SPECIES_GOLBAT,
         .moves = {MOVE_AIR_CUTTER, MOVE_SCREECH, MOVE_CONFUSE_RAY, MOVE_BITE},
     },
     {
         .iv = 250,
-        .lvl = 38,
+        .lvl = 41,
         .species = SPECIES_FERALIGATR,
         .moves = {MOVE_WATER_GUN, MOVE_SLASH, MOVE_BITE, MOVE_LEER},
     },
@@ -7301,9 +7398,10 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SageNico[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanChris[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 18,
+        .lvl = 31,
         .species = SPECIES_QWILFISH,
     },
 };
@@ -7425,9 +7523,10 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperFlint[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerTiffany[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 20,
+        .lvl = 31,
         .species = SPECIES_CLEFAIRY,
     },
 };
@@ -8509,23 +8608,38 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSilver[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketExecutive5[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketExecutive5[] = {
+    // Pure Gold v30: Proton (Torre Radio), ejecutivo dificil
     {
-        .iv = 0,
-        .lvl = 36,
+        .iv = 200,
+        .lvl = 38,
         .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_POISON_FANG},
+    },
+    {
+        .iv = 200,
+        .lvl = 37,
+        .species = SPECIES_MUK,
+        .moves = {MOVE_SLUDGE, MOVE_MINIMIZE, MOVE_ACID_ARMOR, MOVE_SCREECH},
+    },
+    {
+        .iv = 200,
+        .lvl = 39,
+        .species = SPECIES_WEEZING,
+        .moves = {MOVE_SLUDGE, MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_EXPLOSION},
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt38[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 35,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 35,
         .species = SPECIES_WEEZING,
     },
 };
@@ -8572,46 +8686,58 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PokefanAlex[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt39[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 35,
         .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_KOFFING,
+        .lvl = 36,
+        .species = SPECIES_WEEZING,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketExecutive6[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketExecutive6[] = {
+    // Pure Gold v30: Archer (Torre Radio), ejecutivo dificil
     {
-        .iv = 0,
-        .lvl = 33,
+        .iv = 200,
+        .lvl = 39,
         .species = SPECIES_HOUNDOUR,
+        .moves = {MOVE_FLAMETHROWER, MOVE_BITE, MOVE_ROAR, MOVE_SMOG},
     },
     {
-        .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_KOFFING,
+        .iv = 200,
+        .lvl = 39,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_MEAN_LOOK},
     },
     {
-        .iv = 0,
-        .lvl = 35,
+        .iv = 200,
+        .lvl = 40,
+        .species = SPECIES_WEEZING,
+        .moves = {MOVE_SLUDGE, MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_EXPLOSION},
+    },
+    {
+        .iv = 200,
+        .lvl = 41,
         .species = SPECIES_HOUNDOOM,
+        .moves = {MOVE_FLAMETHROWER, MOVE_CRUNCH, MOVE_FAINT_ATTACK, MOVE_ROAR},
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt40[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 34,
         .species = SPECIES_KOFFING,
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_KOFFING,
+        .lvl = 36,
+        .species = SPECIES_WEEZING,
     },
 };
 
@@ -9912,19 +10038,20 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanWilton3[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanWilton4[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 31,
+        .lvl = 37,
         .species = SPECIES_GOLDEEN,
     },
     {
         .iv = 0,
-        .lvl = 35,
+        .lvl = 39,
         .species = SPECIES_SEAKING,
     },
     {
         .iv = 0,
-        .lvl = 35,
+        .lvl = 39,
         .species = SPECIES_SEAKING,
     },
 };
@@ -9976,24 +10103,25 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacBrent3[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacBrent4[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 0,
-        .lvl = 32,
+        .lvl = 35,
         .species = SPECIES_LICKITUNG,
     },
     {
         .iv = 65535,
-        .lvl = 30,
+        .lvl = 34,
         .species = SPECIES_NIDOKING,
     },
     {
         .iv = 65535,
-        .lvl = 28,
+        .lvl = 33,
         .species = SPECIES_NIDORINA,
     },
     {
         .iv = 65535,
-        .lvl = 28,
+        .lvl = 33,
         .species = SPECIES_NIDORINO,
     },
 };
@@ -10204,27 +10332,29 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerGina4[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperVance4[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 40,
-        .lvl = 31,
+        .lvl = 37,
         .species = SPECIES_PIDGEOTTO,
     },
     {
         .iv = 40,
-        .lvl = 33,
-        .species = SPECIES_PIDGEOTTO,
+        .lvl = 38,
+        .species = SPECIES_PIDGEOT,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperVance5[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 80,
-        .lvl = 35,
+        .lvl = 38,
         .species = SPECIES_PIDGEOTTO,
     },
     {
         .iv = 80,
-        .lvl = 37,
+        .lvl = 39,
         .species = SPECIES_PIDGEOT,
     },
 };
@@ -10339,9 +10469,10 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PokefanDerek4[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanChris5[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 60,
-        .lvl = 23,
+        .lvl = 33,
         .species = SPECIES_QWILFISH,
     },
 };
@@ -10391,14 +10522,15 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerErin5[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacBrent5[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 60,
-        .lvl = 23,
+        .lvl = 33,
         .species = SPECIES_LICKITUNG,
     },
     {
         .iv = 60,
-        .lvl = 19,
+        .lvl = 32,
         .species = SPECIES_NIDOKING,
     },
 };
@@ -11058,19 +11190,20 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerLiz4[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanWilton5[] = {
+    // Pure Gold v30: curva Chuck-Debora
     {
         .iv = 120,
-        .lvl = 29,
+        .lvl = 36,
         .species = SPECIES_GOLDEEN,
     },
     {
         .iv = 120,
-        .lvl = 29,
+        .lvl = 36,
         .species = SPECIES_GOLDEEN,
     },
     {
         .iv = 120,
-        .lvl = 32,
+        .lvl = 38,
         .species = SPECIES_SEAKING,
     },
 };
