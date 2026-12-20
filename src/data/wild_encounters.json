@@ -11322,63 +11322,63 @@
             "encounter_rate": 2,
             "mons": [
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_DELIBIRD"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 20,
-                "max_level": 20,
+                "min_level": 30,
+                "max_level": 30,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 20,
-                "max_level": 20,
+                "min_level": 30,
+                "max_level": 30,
                 "species": "SPECIES_JYNX"
               }
             ]
@@ -11391,63 +11391,63 @@
             "encounter_rate": 2,
             "mons": [
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_DELIBIRD"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 20,
-                "max_level": 20,
+                "min_level": 30,
+                "max_level": 30,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 20,
-                "max_level": 20,
+                "min_level": 30,
+                "max_level": 30,
                 "species": "SPECIES_JYNX"
               }
             ]
@@ -11460,63 +11460,63 @@
             "encounter_rate": 2,
             "mons": [
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_DELIBIRD"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_JYNX"
               }
             ]
@@ -11529,63 +11529,63 @@
             "encounter_rate": 2,
             "mons": [
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 25,
-                "max_level": 25,
+                "min_level": 35,
+                "max_level": 35,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_DELIBIRD"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_JYNX"
               }
             ]
@@ -11598,63 +11598,63 @@
             "encounter_rate": 2,
             "mons": [
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_DELIBIRD"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_JYNX"
               }
             ]
@@ -11667,63 +11667,63 @@
             "encounter_rate": 2,
             "mons": [
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_SWINUB"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_DELIBIRD"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
+                "min_level": 33,
+                "max_level": 33,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 32,
+                "max_level": 32,
                 "species": "SPECIES_SNEASEL"
               },
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 21,
-                "max_level": 21,
+                "min_level": 31,
+                "max_level": 31,
                 "species": "SPECIES_JYNX"
               }
             ]

@@ -3832,8 +3832,8 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("EXECUTIVE"),  // ShinyGold fix: was "EXECUTIVE!" (removed stray trailing characters)
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketExecutive),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_CHECK_VIABILITY | AI_SCRIPT_TRY_TO_FAINT,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_TeamRocketExecutive),
     },
 
     [TRAINER_SCHOOLBOY_BILLY] = {
@@ -4195,8 +4195,8 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("EXECUTIVE"),  // ShinyGold fix: was "EXECUTIVE!" (removed stray trailing characters)
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketExecutive2),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_CHECK_VIABILITY | AI_SCRIPT_TRY_TO_FAINT,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_TeamRocketExecutive2),
     },
 
     [TRAINER_COOL_COUPLE_DANTE_AND_RINA_2] = {
@@ -4250,8 +4250,8 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("EXECUTIVE"),  // ShinyGold fix: was "EXECUTIVE!" (removed stray trailing characters)
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketExecutive3),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_CHECK_VIABILITY | AI_SCRIPT_TRY_TO_FAINT,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_TeamRocketExecutive3),
     },
 
     [TRAINER_TEAM_ROCKET_GRUNT_33] = {
@@ -4294,8 +4294,8 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("EXECUTIVE"),  // ShinyGold fix: was "EXECUTIVE!" (removed stray trailing characters)
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketExecutive4),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_CHECK_VIABILITY | AI_SCRIPT_TRY_TO_FAINT,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_TeamRocketExecutive4),
     },
 
     [TRAINER_TEAM_ROCKET_GRUNT_36] = {
@@ -5900,8 +5900,8 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("EXECUTIVE"),  // ShinyGold fix: was "EXECUTIVE!" (removed stray trailing characters)
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketExecutive5),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_CHECK_VIABILITY | AI_SCRIPT_TRY_TO_FAINT,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_TeamRocketExecutive5),
     },
 
     [TRAINER_TEAM_ROCKET_GRUNT_38] = {
@@ -5955,8 +5955,8 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("EXECUTIVE"),  // ShinyGold fix: was "EXECUTIVE!" (removed stray trailing characters)
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketExecutive6),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_CHECK_VIABILITY | AI_SCRIPT_TRY_TO_FAINT,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_TeamRocketExecutive6),
     },
 
     [TRAINER_TEAM_ROCKET_GRUNT_40] = {
