@@ -997,7 +997,17 @@ void Overworld_SetWarpDestinationFromWarp(struct WarpData * warp)
 
 static u16 GetLocationMusic(struct WarpData * warp)
 {
-    return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
+    u16 music = Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
+
+    // Pure Gold: the Radio Tower only plays the SILPH theme while TEAM ROCKET holds it
+    // (takeover started 0x110A, Archer not beaten 0x1123). Otherwise it plays Goldenrod's theme.
+    if (music == MUS_SILPH && warp->mapGroup == MAP_GROUP(MAP_RADIO_TOWER_INTERIOR1)
+     && (warp->mapNum == MAP_NUM(MAP_RADIO_TOWER_INTERIOR1) || warp->mapNum == MAP_NUM(MAP_RADIO_TOWER_INTERIOR2)
+      || warp->mapNum == MAP_NUM(MAP_RADIO_TOWER_INTERIOR3) || warp->mapNum == MAP_NUM(MAP_RADIO_TOWER_INTERIOR4)
+      || warp->mapNum == MAP_NUM(MAP_RADIO_TOWER_INTERIOR5))
+     && !(FlagGet(0x110A) && !FlagGet(0x1123)))
+        music = MUS_HG_GOLDENROD;
+    return music;
 }
 
 static u16 GetCurrLocationDefaultMusic(void)
