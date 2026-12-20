@@ -4,6 +4,9 @@ RadioTower_Interior5_MapScripts::
 
 RadioTower_Interior5_OnTransition::
 	setflag FLAG_PETREL_HIDE_RADIO_TOWER
+	goto_if_set 0x10BD, RadioTower_Interior5_OnTransition_End
+	setflag 0x110B
+RadioTower_Interior5_OnTransition_End:
 	end
 
 RadioTower_Interior5_EventScript_TeamRocketExecutive::
