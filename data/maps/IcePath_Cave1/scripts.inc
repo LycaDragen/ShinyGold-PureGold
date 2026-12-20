@@ -43,7 +43,7 @@ IcePath_Cave1_EventScript_Trigger1_1::
 IcePath_Cave1_EventScript_KimonoTransition::
 	setflag FLAG_KIMONO_HIDE_SAYO
 	goto_if_set FLAG_KIMONO_MET_SAYO, IcePath_Cave1_EventScript_KimonoTransitionDone
-	goto_if_unset FLAG_BADGE07_GET, IcePath_Cave1_EventScript_KimonoTransitionDone
+	goto_if_unset FLAG_BADGE08_GET, IcePath_Cave1_EventScript_KimonoTransitionDone
 	clearflag FLAG_KIMONO_HIDE_SAYO
 IcePath_Cave1_EventScript_KimonoTransitionDone::
 	return

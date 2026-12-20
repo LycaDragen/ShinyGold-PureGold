@@ -43,7 +43,7 @@
 #define FLAG_KIMONO_SAVED_MIKI                  0x1C95  // grunt beaten; the gentleman gives HM03 (flag 0x10A9)
 #define FLAG_KIMONO_HIDE_KUNI                   0x1C96  // Goldenrod Underground: Kuni, during the Radio Tower takeover
 #define FLAG_KIMONO_MET_KUNI                    0x1C97
-#define FLAG_KIMONO_HIDE_SAYO                   0x1C98  // Ice Path: Sayo on the ice, after the Dragon's Den trial
+#define FLAG_KIMONO_HIDE_SAYO                   0x1C98  // Ice Path: Sayo, after the Glacier Badge (Pryce)
 #define FLAG_KIMONO_MET_SAYO                    0x1C99
 #define FLAG_KIMONO_HIDE_THEATER_GIRLS          0x1C9A  // Dance Theater: Naoko, Sayo, Zuki and Kuni, until the player has met all five
 
