@@ -201,3 +201,105 @@ Route29_EventScript_TutorialTrigger7_2::
 	msgbox Unused_G2_M68_Text_Trigger5_4, MSGBOX_NPC
 	setflag 0x1028
 	.byte 0xFF @ invalid opcode (script stops)
+
+@ Heart & Soul layout: catching tutorial. The player is brought to (66,17) first.
+Route29_EventScript_TutRow16::
+	goto_if_unset 0x1025, Route29_EventScript_TutEnd
+	goto_if_set 0x1028, Route29_EventScript_TutEnd
+	lockall
+	applymovement LOCALID_PLAYER, Route29_Movement_TutDown
+	waitmovement 0
+	goto Route29_EventScript_Tut
+
+Route29_EventScript_TutRow17::
+	goto_if_unset 0x1025, Route29_EventScript_TutEnd
+	goto_if_set 0x1028, Route29_EventScript_TutEnd
+	lockall
+	goto Route29_EventScript_Tut
+
+Route29_EventScript_TutRow18::
+	goto_if_unset 0x1025, Route29_EventScript_TutEnd
+	goto_if_set 0x1028, Route29_EventScript_TutEnd
+	lockall
+	applymovement LOCALID_PLAYER, Route29_Movement_TutUp
+	waitmovement 0
+	goto Route29_EventScript_Tut
+
+Route29_EventScript_TutRow19::
+	goto_if_unset 0x1025, Route29_EventScript_TutEnd
+	goto_if_set 0x1028, Route29_EventScript_TutEnd
+	lockall
+	applymovement LOCALID_PLAYER, Route29_Movement_TutUp2
+	waitmovement 0
+	goto Route29_EventScript_Tut
+
+Route29_EventScript_TutEnd::
+	end
+
+Route29_EventScript_Tut::
+	applymovement 5, Route29_Movement_TutWorkerIn
+	waitmovement 5
+	turnobject LOCALID_PLAYER, DIR_WEST
+	msgbox Unused_G2_M68_Text_Trigger5_1, MSGBOX_DEFAULT
+	msgbox Unused_G2_M68_Text_Trigger5_2, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Route29_EventScript_TutYes
+	msgbox Unused_G2_M68_Text_Trigger5_3, MSGBOX_DEFAULT
+	closemessage
+	applymovement 5, Route29_Movement_TutWorkerOut
+	waitmovement 5
+	setflag 0x1028
+	releaseall
+	end
+
+Route29_EventScript_TutYes::
+	closemessage
+	applymovement 5, Route29_Movement_TutWorkerOut
+	applymovement LOCALID_PLAYER, Route29_Movement_TutPlayerOut
+	waitmovement 0
+	waitmovement 5
+	special StartOldManTutorialBattle
+	waitstate
+	lockall
+	msgbox Unused_G2_M68_Text_Trigger5_4, MSGBOX_DEFAULT
+	setflag 0x1028
+	releaseall
+	end
+
+Route29_Movement_TutDown::
+	walk_down
+	step_end
+
+Route29_Movement_TutUp::
+	walk_up
+	step_end
+
+Route29_Movement_TutUp2::
+	walk_up
+	walk_up
+	step_end
+
+Route29_Movement_TutWorkerIn::
+	walk_up
+	walk_up
+	walk_right
+	walk_right
+	face_right
+	step_end
+
+Route29_Movement_TutWorkerOut::
+	walk_left
+	walk_left
+	walk_down
+	walk_down
+	face_up
+	step_end
+
+Route29_Movement_TutPlayerOut::
+	delay_16
+	walk_left
+	walk_left
+	walk_left
+	walk_down
+	face_down
+	step_end
+

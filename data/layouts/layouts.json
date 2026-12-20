@@ -399,6 +399,18 @@
       "blockdata_filepath": "data/layouts/NewBarkTown/map.bin"
     },
     {
+      "id": "LAYOUT_NEW_BARK_TOWN_HNS",
+      "name": "NewBarkTownHnS_Layout",
+      "width": 30,
+      "height": 39,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsNewBarkTown",
+      "border_filepath": "data/layouts/NewBarkTownHnS/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTownHnS/map.bin"
+    },
+    {
       "id": "LAYOUT_VIRIDIAN_CITY",
       "name": "ViridianCity_Layout",
       "width": 48,
@@ -1649,6 +1661,18 @@
       "blockdata_filepath": "data/layouts/Route29/map.bin"
     },
     {
+      "id": "LAYOUT_ROUTE29_HNS",
+      "name": "Route29HnS_Layout",
+      "width": 70,
+      "height": 32,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsNewBarkTown",
+      "border_filepath": "data/layouts/Route29HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route29HnS/map.bin"
+    },
+    {
       "id": "LAYOUT_CHERRYGROVE_CITY",
       "name": "CherrygroveCity_Layout",
       "width": 45,
@@ -2349,6 +2373,18 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/Route30/border.bin",
       "blockdata_filepath": "data/layouts/Route30/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE30_HNS",
+      "name": "Route30HnS_Layout",
+      "width": 58,
+      "height": 58,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsCherrygroveCity",
+      "border_filepath": "data/layouts/Route30HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route30HnS/map.bin"
     },
     {},
     {},

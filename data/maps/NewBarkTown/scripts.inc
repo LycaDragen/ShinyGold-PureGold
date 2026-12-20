@@ -18,7 +18,7 @@ NewBarkTown_EventScript_OnTransition_1::
 
 NewBarkTown_EventScript_OnTransition_2::
 	goto_if_set 0x291, NewBarkTown_EventScript_OnTransition_4
-	setobjectxyperm 1, 5, 15
+	setobjectxyperm 1, 4, 23
 	setobjectmovementtype 1, MOVEMENT_TYPE_FACE_UP
 	return
 
@@ -39,7 +39,7 @@ NewBarkTown_EventScript_FrameScene::
 	end
 
 NewBarkTown_EventScript_OnTransition_4::
-	setobjectxyperm 1, 12, 2
+	setobjectxyperm 1, 12, 8
 	setobjectmovementtype 1, MOVEMENT_TYPE_FACE_DOWN
 	setvar VAR_TEMP_2, 1
 	return
@@ -384,6 +384,9 @@ NewBarkTown_EventScript_Trigger2_1::
 	end
 
 NewBarkTown_Movement_Trigger2_1::
+	walk_up
+	walk_up
+	walk_up
 	walk_left
 	walk_left
 	walk_left
@@ -406,11 +409,13 @@ NewBarkTown_Movement_Trigger2_3::
 	walk_right
 	walk_right
 	walk_right
-	face_left
+	walk_down
+	walk_down
+	walk_down
+	face_up
 	step_end
 
 NewBarkTown_Movement_Trigger2_4::
-	walk_right
 	walk_right
 	walk_right
 	walk_right
@@ -477,3 +482,36 @@ NewBarkTown_EventScript_Sign3::
 NewBarkTown_EventScript_Sign4::
 	msgbox NewBarkTown_Text_Sign4, MSGBOX_NPC
 	end
+
+@ Heart & Soul layout: bring the player to row 13, then run the row-13 scene
+NewBarkTown_EventScript_TriggerW11::
+	goto_if_eq 0x4055, 3, NewBarkTown_EventScript_Trigger2_1
+	applymovement LOCALID_PLAYER, NewBarkTown_Movement_W11
+	waitmovement 0
+	goto NewBarkTown_EventScript_Trigger2
+
+NewBarkTown_EventScript_TriggerW12::
+	goto_if_eq 0x4055, 3, NewBarkTown_EventScript_Trigger2_1
+	applymovement LOCALID_PLAYER, NewBarkTown_Movement_W12
+	waitmovement 0
+	goto NewBarkTown_EventScript_Trigger2
+
+NewBarkTown_EventScript_TriggerW14::
+	goto_if_eq 0x4055, 3, NewBarkTown_EventScript_Trigger2_1
+	applymovement LOCALID_PLAYER, NewBarkTown_Movement_W14
+	waitmovement 0
+	goto NewBarkTown_EventScript_Trigger2
+
+NewBarkTown_Movement_W11::
+	walk_down
+	walk_down
+	step_end
+
+NewBarkTown_Movement_W12::
+	walk_down
+	step_end
+
+NewBarkTown_Movement_W14::
+	walk_up
+	step_end
+

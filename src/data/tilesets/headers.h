@@ -684,3 +684,15 @@ const struct Tileset gTileset_HnsEcruteakCity =
     .metatileAttributes = gMetatileAttributes_HnsEcruteakCity,
     .callback = NULL,
 };
+
+// Pure Gold: tileset from Pokemon Heart & Soul (credits: Crystal Advance/Kertra, Ekat99, TheDeadHeroAlistair, Johto Redrawn Team)
+const struct Tileset gTileset_HnsNewBarkTown =
+{
+    .isCompressed = FALSE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsNewBarkTown,
+    .palettes = gTilesetPalettes_HnsNewBarkTown,
+    .metatiles = gMetatiles_HnsNewBarkTown,
+    .metatileAttributes = gMetatileAttributes_HnsNewBarkTown,
+    .callback = NULL,
+};
