@@ -45,7 +45,6 @@ AzaleaTown_EventScript_KurtReturnsGSBall::
 AzaleaTown_Movement_PlayerWalksToKurt::
 	walk_left
 	walk_left
-	walk_up
 	face_left
 	step_end
 
@@ -297,14 +296,15 @@ AzaleaTown_EventScript_Trigger6::
 	delay 16
 	playbgm MUS_ENCOUNTER_RIVAL, 51
 	applymovement 6, AzaleaTown_Movement_Trigger6_1
-	delay 112
+	delay 128
 	call AzaleaTown_EventScript_Trigger4_2
-	applymovement LOCALID_PLAYER, AzaleaTown_Movement_Trigger6_2
+	applymovement LOCALID_PLAYER, AzaleaTown_Movement_Trigger4_3
 	applymovement 6, AzaleaTown_Movement_Trigger6_3
 	delay 48
 	end
 
 AzaleaTown_Movement_Trigger6_1::
+	walk_left
 	walk_left
 	walk_left
 	walk_left
@@ -338,14 +338,15 @@ AzaleaTown_EventScript_Trigger7::
 	delay 16
 	playbgm MUS_ENCOUNTER_RIVAL, 51
 	applymovement 6, AzaleaTown_Movement_Trigger7_1
-	delay 128
+	delay 144
 	call AzaleaTown_EventScript_Trigger4_2
 	applymovement LOCALID_PLAYER, AzaleaTown_Movement_Trigger6_2
-	applymovement 6, AzaleaTown_Movement_Trigger7_2
+	applymovement 6, AzaleaTown_Movement_Trigger6_3
 	delay 80
 	end
 
 AzaleaTown_Movement_Trigger7_1::
+	walk_left
 	walk_left
 	walk_left
 	walk_left

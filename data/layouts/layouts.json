@@ -1589,6 +1589,18 @@
       "blockdata_filepath": "data/layouts/AzaleaTown/map.bin"
     },
     {
+      "id": "LAYOUT_AZALEA_TOWN_HNS",
+      "name": "AzaleaTownHnS_Layout",
+      "width": 62,
+      "height": 36,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoSouth",
+      "secondary_tileset": "gTileset_HnsAzaleaTown",
+      "border_filepath": "data/layouts/AzaleaTownHnS/border.bin",
+      "blockdata_filepath": "data/layouts/AzaleaTownHnS/map.bin"
+    },
+    {
       "id": "LAYOUT_GOLDENROD_CITY",
       "name": "GoldenrodCity_Layout",
       "width": 54,
@@ -3040,6 +3052,18 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/Route33/border.bin",
       "blockdata_filepath": "data/layouts/Route33/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE33_HNS",
+      "name": "Route33HnS_Layout",
+      "width": 44,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoSouth",
+      "secondary_tileset": "gTileset_HnsAzaleaTown",
+      "border_filepath": "data/layouts/Route33HnS/border.bin",
+      "blockdata_filepath": "data/layouts/Route33HnS/map.bin"
     },
     {},
     {},

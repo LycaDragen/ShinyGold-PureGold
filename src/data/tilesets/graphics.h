@@ -1545,3 +1545,47 @@ const u16 gTilesetPalettes_HnsRoute32[][16] =
 	INCBIN_U16("data/tilesets/secondary/hns_route_32/palettes/14.gbapal"),
 	INCBIN_U16("data/tilesets/secondary/hns_route_32/palettes/15.gbapal"),
 };
+
+const u32 gTilesetTiles_HnsJohtoSouth[] = INCBIN_U32("data/tilesets/primary/hns_johto_south/tiles.4bpp");
+
+const u16 gTilesetPalettes_HnsJohtoSouth[][16] =
+{
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/00.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/01.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/02.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/03.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/04.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/05.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/06.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/07.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/08.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/09.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/10.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/11.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/12.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/13.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/14.gbapal"),
+	INCBIN_U16("data/tilesets/primary/hns_johto_south/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_HnsAzaleaTown[] = INCBIN_U32("data/tilesets/secondary/hns_azalea_town/tiles.4bpp");
+
+const u16 gTilesetPalettes_HnsAzaleaTown[][16] =
+{
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/00.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/01.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/02.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/03.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/04.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/05.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/06.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/07.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/08.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/09.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/10.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/11.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/12.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/13.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/14.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/hns_azalea_town/palettes/15.gbapal"),
+};
