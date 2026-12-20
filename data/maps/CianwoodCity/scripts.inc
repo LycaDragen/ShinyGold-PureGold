@@ -103,6 +103,7 @@ CianwoodCity_EventScript_SuicuneHidden::
 	return
 
 CianwoodCity_EventScript_EusineNothing::
+	releaseall
 	end
 
 CianwoodCity_EventScript_SuicuneScene::

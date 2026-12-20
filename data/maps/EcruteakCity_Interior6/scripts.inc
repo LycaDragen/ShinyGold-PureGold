@@ -23,6 +23,7 @@ EcruteakCity_Interior6_EventScript_Trigger::
 	call_if_set FLAG_BADGE05_GET, EcruteakCity_Interior6_EventScript_Trigger_1
 	msgbox EcruteakCity_Interior6_Text_OldMan1_1, MSGBOX_NPC
 	applymovement LOCALID_PLAYER, EcruteakCity_Interior6_Movement_Trigger
+	releaseall
 	end
 
 EcruteakCity_Interior6_EventScript_Trigger_1::

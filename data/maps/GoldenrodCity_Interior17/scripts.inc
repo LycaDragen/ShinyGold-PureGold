@@ -61,6 +61,7 @@ GoldenrodCity_Interior17_EventScript_Trigger1::
 	applymovement 17, GoldenrodCity_Interior17_Movement_Trigger1_2
 	delay 128
 	call GoldenrodCity_Interior17_EventScript_Trigger1_2
+	releaseall
 	end
 
 GoldenrodCity_Interior17_EventScript_Trigger1_1::
@@ -139,6 +140,7 @@ GoldenrodCity_Interior17_EventScript_Trigger2::
 	applymovement 17, GoldenrodCity_Interior17_Movement_Trigger2
 	delay 144
 	call GoldenrodCity_Interior17_EventScript_Trigger1_2
+	releaseall
 	end
 
 GoldenrodCity_Interior17_Movement_Trigger2::

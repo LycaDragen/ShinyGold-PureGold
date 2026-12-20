@@ -95,6 +95,7 @@ OlivineCity_Area1_EventScript_Trigger2_1::
 	clearflag 0x11A9
 	applymovement LOCALID_PLAYER, OlivineCity_Area1_Movement_Trigger2
 	delay 32
+	releaseall
 	end
 
 OlivineCity_Area1_Movement_Trigger2::
@@ -112,6 +113,7 @@ OlivineCity_Area1_EventScript_Trigger3_1::
 	clearflag 0x11A9
 	applymovement LOCALID_PLAYER, OlivineCity_Area1_Movement_Trigger3
 	delay 32
+	releaseall
 	end
 
 OlivineCity_Area1_Movement_Trigger3::

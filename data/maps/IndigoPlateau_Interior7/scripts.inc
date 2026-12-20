@@ -177,6 +177,7 @@ IndigoPlateau_Interior7_Movement_Trigger1_23::
 
 IndigoPlateau_Interior7_EventScript_Trigger2::
 	@ ShinyGold fix: was two raw memory writes to unmapped addresses and an invalid opcode
+	releaseall
 	end
 
 IndigoPlateau_Interior7_EventScript_Trigger3::

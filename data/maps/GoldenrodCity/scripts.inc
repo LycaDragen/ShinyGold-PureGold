@@ -184,6 +184,7 @@ GoldenrodCity_EventScript_Trigger6::
 	call_if_set 0x109A, GoldenrodCity_EventScript_Trigger6_1
 	setflag 0x109A
 	setflag 0x1099
+	releaseall
 	end
 
 GoldenrodCity_EventScript_Trigger6_1::

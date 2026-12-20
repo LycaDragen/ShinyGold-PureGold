@@ -963,6 +963,7 @@ NewBarkTown_Interior3_EventScript_Trigger4::
 	delay 144
 	setflag 0x1021
 	setflag 0x1023
+	releaseall
 	end
 
 NewBarkTown_Interior3_EventScript_Trigger4_1::
@@ -1017,6 +1018,7 @@ NewBarkTown_Interior3_EventScript_Trigger5::
 	delay 144
 	setflag 0x1021
 	setflag 0x1023
+	releaseall
 	end
 
 NewBarkTown_Interior3_Movement_Trigger5::
@@ -1046,6 +1048,7 @@ NewBarkTown_Interior3_EventScript_Trigger6::
 	delay 144
 	setflag 0x1021
 	setflag 0x1023
+	releaseall
 	end
 
 NewBarkTown_Interior3_Movement_Trigger6::
@@ -1068,6 +1071,7 @@ NewBarkTown_Interior3_EventScript_Trigger7::
 	msgbox NewBarkTown_Interior3_Text_Trigger7, MSGBOX_AUTOCLOSE
 	setflag 0x1003
 	setvar 0x4055, 2
+	releaseall
 	end
 
 NewBarkTown_Interior3_EventScript_Trigger7_1::
@@ -1095,6 +1099,7 @@ NewBarkTown_Interior3_EventScript_Trigger8::
 	msgbox NewBarkTown_Interior3_Text_Trigger7, MSGBOX_AUTOCLOSE
 	setflag 0x1003
 	setvar 0x4055, 2
+	releaseall
 	end
 
 NewBarkTown_Interior3_Movement_Trigger8::
@@ -1116,6 +1121,7 @@ NewBarkTown_Interior3_EventScript_Trigger9::
 	msgbox NewBarkTown_Interior3_Text_Trigger7, MSGBOX_AUTOCLOSE
 	setflag 0x1003
 	setvar 0x4055, 2
+	releaseall
 	end
 
 NewBarkTown_Interior3_Movement_Trigger9::
@@ -1160,6 +1166,7 @@ NewBarkTown_Interior3_EventScript_Trigger10_2::
 	lock
 	giveitem ITEM_POTION
 	msgbox NewBarkTown_Interior3_Text_Trigger10_4, MSGBOX_NPC
+	releaseall
 	end
 
 NewBarkTown_Interior3_EventScript_Trigger10_3::
@@ -1209,6 +1216,7 @@ NewBarkTown_Interior3_EventScript_Trigger11_2::
 	lock
 	giveitem ITEM_POTION
 	msgbox NewBarkTown_Interior3_Text_Trigger10_4, MSGBOX_NPC
+	releaseall
 	end
 
 NewBarkTown_Interior3_Movement_Trigger11_1::
@@ -1252,6 +1260,7 @@ NewBarkTown_Interior3_EventScript_Trigger12_2::
 	lock
 	giveitem ITEM_POTION
 	msgbox NewBarkTown_Interior3_Text_Trigger10_4, MSGBOX_NPC
+	releaseall
 	end
 
 NewBarkTown_Interior3_Movement_Trigger12_1::

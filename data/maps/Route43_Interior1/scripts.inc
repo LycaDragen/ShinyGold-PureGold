@@ -32,6 +32,7 @@ Route43_Interior1_EventScript_Trigger1::
 	applymovement 2, Route43_Interior1_Movement_Trigger1_6
 	delay 32
 	playbgm MUS_SEVII_ROUTE, 51
+	releaseall
 	end
 
 Route43_Interior1_EventScript_Trigger1_1::
@@ -94,6 +95,7 @@ Route43_Interior1_EventScript_Trigger2::
 	applymovement 2, Route43_Interior1_Movement_Trigger1_6
 	delay 32
 	playbgm MUS_SEVII_ROUTE, 51
+	releaseall
 	end
 
 Route43_Interior1_EventScript_Trigger3::
@@ -110,6 +112,7 @@ Route43_Interior1_EventScript_Trigger3::
 	applymovement 2, Route43_Interior1_Movement_Trigger1_6
 	delay 32
 	playbgm MUS_SEVII_ROUTE, 51
+	releaseall
 	end
 
 Route43_Interior1_Movement_Trigger3::
@@ -131,6 +134,7 @@ Route43_Interior1_EventScript_Trigger4::
 	applymovement 1, Route43_Interior1_Movement_Trigger1_4
 	delay 32
 	playbgm MUS_SEVII_ROUTE, 51
+	releaseall
 	end
 
 Route43_Interior1_Movement_Trigger4_1::
@@ -162,6 +166,7 @@ Route43_Interior1_EventScript_Trigger5::
 	applymovement 1, Route43_Interior1_Movement_Trigger1_4
 	delay 32
 	playbgm MUS_SEVII_ROUTE, 51
+	releaseall
 	end
 
 Route43_Interior1_EventScript_Trigger6::
@@ -178,6 +183,7 @@ Route43_Interior1_EventScript_Trigger6::
 	applymovement 1, Route43_Interior1_Movement_Trigger1_4
 	delay 32
 	playbgm MUS_SEVII_ROUTE, 51
+	releaseall
 	end
 
 Route43_Interior1_Movement_Trigger6::

@@ -227,6 +227,7 @@ Route32_EventScript_Trigger1::
 	msgbox Route32_Text_CooltrainerM_1, MSGBOX_NPC
 	applymovement 1, Route32_Movement_Trigger1_5
 	delay 16
+	releaseall
 	end
 
 Route32_EventScript_Trigger1_1::
@@ -280,6 +281,7 @@ Route32_EventScript_Trigger2::
 	call_if_eq VAR_RESULT, 1, Route32_EventScript_Trigger2_2
 	msgbox Route32_Text_Rocker_2, MSGBOX_NPC
 	setflag 0x1051
+	releaseall
 	end
 
 Route32_EventScript_Trigger2_1::

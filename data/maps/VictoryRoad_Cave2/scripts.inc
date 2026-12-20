@@ -14,6 +14,7 @@ VictoryRoad_Cave2_EventScript_Trigger1::
 	call_if_set FLAG_BADGE08_GET, VictoryRoad_Cave2_EventScript_Trigger1_1
 	applymovement LOCALID_PLAYER, VictoryRoad_Cave2_Movement_Trigger1
 	delay 48
+	releaseall
 	end
 
 VictoryRoad_Cave2_EventScript_Trigger1_1::
@@ -54,6 +55,7 @@ VictoryRoad_Cave2_EventScript_Trigger3::
 	call_if_set FLAG_BADGE08_GET, VictoryRoad_Cave2_EventScript_Trigger3_1
 	applymovement LOCALID_PLAYER, VictoryRoad_Cave2_Movement_Trigger3
 	delay 48
+	releaseall
 	end
 
 VictoryRoad_Cave2_EventScript_Trigger3_1::

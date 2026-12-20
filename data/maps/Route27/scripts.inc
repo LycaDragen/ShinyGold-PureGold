@@ -131,6 +131,7 @@ Route27_EventScript_Trigger1::
 	applymovement 1, Route27_Movement_Trigger1
 	delay 64
 	msgbox Route27_Text_FatMan_1, MSGBOX_NPC
+	releaseall
 	end
 
 Route27_EventScript_Trigger1_1::

@@ -344,6 +344,7 @@ MahoganyTown_RocketBase_B2F_EventScript_Trigger3::
 	warp MAP_MAHOGANY_TOWN_ROCKET_BASE_B2F, 6, 0x5702, 0x878
 	@ ShinyGold fix: the engine keeps running a script during the warp fade, so the hack's leftover bytes
 	@ that followed this warp executed (garbage calls, stray text, RAM writes). The script now ends here.
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B2F_EventScript_Trigger3_1::
@@ -439,6 +440,7 @@ MahoganyTown_RocketBase_B2F_EventScript_Trigger4::
 	call_if_unset 0x1103, MahoganyTown_RocketBase_B2F_EventScript_Trigger3_1
 	applymovement LOCALID_PLAYER, MahoganyTown_RocketBase_B2F_Movement_Trigger4
 	delay 16
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B2F_Movement_Trigger4::
@@ -451,6 +453,7 @@ MahoganyTown_RocketBase_B2F_EventScript_Trigger5::
 	call_if_unset 0x1103, MahoganyTown_RocketBase_B2F_EventScript_Trigger3_1
 	applymovement LOCALID_PLAYER, MahoganyTown_RocketBase_B2F_Movement_Trigger5
 	delay 16
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B2F_Movement_Trigger5::

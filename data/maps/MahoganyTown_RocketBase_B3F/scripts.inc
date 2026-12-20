@@ -75,6 +75,7 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger1::
 	msgbox MahoganyTown_RocketBase_B3F_Text_Trigger1, MSGBOX_NPC
 	applymovement 1, MahoganyTown_RocketBase_B3F_Movement_Trigger1_3
 	delay 0x26C
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B3F_EventScript_Trigger1_1::
@@ -116,6 +117,7 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger2::
 	msgbox MahoganyTown_RocketBase_B3F_Text_Trigger1, MSGBOX_NPC
 	applymovement 1, MahoganyTown_RocketBase_B3F_Movement_Trigger1_3
 	delay 176
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B3F_Movement_Trigger2::
@@ -138,6 +140,7 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger3::
 	applymovement 10, MahoganyTown_RocketBase_B3F_Movement_Trigger3_4
 	delay 144
 	playbgm MUS_ROCKET_HIDEOUT, 51
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B3F_EventScript_Trigger3_1::
@@ -188,6 +191,7 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger5::
 	applymovement LOCALID_PLAYER, MahoganyTown_RocketBase_B3F_Movement_Trigger5_1
 	delay 160
 	call MahoganyTown_RocketBase_B3F_EventScript_Trigger5_2
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B3F_EventScript_Trigger5_1::
@@ -292,6 +296,7 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger6::
 	applymovement LOCALID_PLAYER, MahoganyTown_RocketBase_B3F_Movement_Trigger6
 	delay 128
 	call MahoganyTown_RocketBase_B3F_EventScript_Trigger5_2
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B3F_Movement_Trigger6::
@@ -308,6 +313,7 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger7::
 	applymovement LOCALID_PLAYER, MahoganyTown_RocketBase_B3F_Movement_Trigger7
 	delay 160
 	call MahoganyTown_RocketBase_B3F_EventScript_Trigger5_2
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B3F_Movement_Trigger7::

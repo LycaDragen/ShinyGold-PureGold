@@ -29,6 +29,7 @@ SproutTower_Interior1_EventScript_SageChow::
 
 SproutTower_Interior1_EventScript_Trigger1::
 	warp MAP_SPROUT_TOWER_INTERIOR2, 0, 0xFF02, 0x39FF
+	releaseall
 	end
 
 SproutTower_Interior1_EventScript_Trigger2::
@@ -37,4 +38,5 @@ SproutTower_Interior1_EventScript_Trigger2::
 
 SproutTower_Interior1_EventScript_Trigger3::
 	warp MAP_SPROUT_TOWER_INTERIOR2, 2, 0xFF02, 0x39FF
+	releaseall
 	end

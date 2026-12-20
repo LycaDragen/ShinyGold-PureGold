@@ -33,6 +33,7 @@ VictoryRoad_Cave1_EventScript_Trigger3::
 	call_if_eq VAR_STARTER_MON, 0, VictoryRoad_Cave1_EventScript_Trigger3_2
 	call_if_eq VAR_STARTER_MON, 1, VictoryRoad_Cave1_EventScript_Trigger3_3
 	call_if_eq VAR_STARTER_MON, 2, VictoryRoad_Cave1_EventScript_Trigger3_4
+	releaseall
 	end
 
 VictoryRoad_Cave1_EventScript_Trigger3_1::

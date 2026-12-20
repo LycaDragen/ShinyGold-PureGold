@@ -36,6 +36,7 @@ UnionCave_Cave2_EventScript_Trigger1::
 	call_if_lt VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0x1F4, UnionCave_Cave2_EventScript_Trigger1_1
 	clearflag 0x10BA
 	special DaisyMassageServices
+	releaseall
 	end
 
 UnionCave_Cave2_EventScript_Trigger1_1::

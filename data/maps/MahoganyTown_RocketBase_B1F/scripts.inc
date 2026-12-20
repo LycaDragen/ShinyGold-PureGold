@@ -284,16 +284,19 @@ MahoganyTown_RocketBase_B1F_Movement_Trigger16_2::
 MahoganyTown_RocketBase_B1F_EventScript_Trigger19::
 	setwildbattle SPECIES_GEODUDE, 21
 	special StartSouthernIslandBattle
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B1F_EventScript_Trigger20::
 	setwildbattle SPECIES_VOLTORB, 23
 	special StartSouthernIslandBattle
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B1F_EventScript_Trigger21::
 	setwildbattle SPECIES_KOFFING, 21
 	special StartSouthernIslandBattle
+	releaseall
 	end
 
 MahoganyTown_RocketBase_B1F_EventScript_Trigger22::

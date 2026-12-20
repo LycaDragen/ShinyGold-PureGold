@@ -102,6 +102,7 @@ SSAqua_Interior2_EventScript_Trigger1::
 	call_if_set 0x1165, SSAqua_Interior2_EventScript_Trigger1_2
 	msgbox SSAqua_Interior2_Text_Trigger1_1, MSGBOX_AUTOCLOSE
 	call SSAqua_Interior2_EventScript_Trigger1_3
+	releaseall
 	end
 
 SSAqua_Interior2_EventScript_Trigger1_1::

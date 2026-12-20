@@ -5,6 +5,7 @@ EcruteakCity_Interior1_MapScripts::
 EcruteakCity_Interior1_EventScript_RsBrendan::
 	call_if_set 0x10AB, EcruteakCity_Interior1_EventScript_RsBrendan_1
 	call EcruteakCity_Interior1_EventScript_RsBrendan_2
+	releaseall
 	end
 
 EcruteakCity_Interior1_EventScript_RsBrendan_1::
@@ -106,6 +107,7 @@ EcruteakCity_Interior1_EventScript_Trigger1::
 	applymovement LOCALID_PLAYER, EcruteakCity_Interior1_Movement_Trigger1
 	delay 48
 	call EcruteakCity_Interior1_EventScript_RsBrendan_2
+	releaseall
 	end
 
 EcruteakCity_Interior1_Movement_Trigger1::
@@ -119,6 +121,7 @@ EcruteakCity_Interior1_EventScript_Trigger3::
 	applymovement LOCALID_PLAYER, EcruteakCity_Interior1_Movement_Trigger3
 	delay 48
 	call EcruteakCity_Interior1_EventScript_RsBrendan_2
+	releaseall
 	end
 
 EcruteakCity_Interior1_Movement_Trigger3::

@@ -112,6 +112,7 @@ RadioTower_Interior5_EventScript_Trigger2::
 	warp MAP_RADIO_TOWER_INTERIOR5, 2, 0x202, 0xFFFF
 	@ ShinyGold fix: the engine keeps running a script during the warp fade, so the hack's leftover bytes
 	@ that followed this warp executed (garbage calls, stray text, RAM writes). The script now ends here.
+	releaseall
 	end
 
 RadioTower_Interior5_EventScript_Trigger2_1::

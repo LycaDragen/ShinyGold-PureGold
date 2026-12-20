@@ -82,6 +82,7 @@ SlowpokeWell_Cave1_EventScript_Trigger1::
 	warp MAP_AZALEA_TOWN_INTERIOR5, 0, 0x6C02, 0x1002
 	@ ShinyGold fix: the engine keeps running a script during the warp fade, so the hack's leftover bytes
 	@ that followed this warp executed (garbage calls, stray text, RAM writes). The script now ends here.
+	releaseall
 	end
 
 SlowpokeWell_Cave1_EventScript_Trigger1_1::

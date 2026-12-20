@@ -72,6 +72,7 @@ KalmCityNousar_Interior3_EventScript_Trigger1::
 KalmCityNousar_Interior3_EventScript_Trigger2::
 	@ ShinyGold: overlapping data duplicated from 0x087435C0
 	warp MAP_SPROUT_TOWER_INTERIOR1, 2, 0xFF02, 0x39FF
+	releaseall
 	end
 
 @ ShinyGold: moved from data/maps/KalmCityNousar_Interior3/scripts.inc (map removed)
@@ -82,6 +83,7 @@ KalmCityNousar_Interior3_EventScript_Trigger3::
 
 KalmCityNousar_Interior3_EventScript_Trigger4::
 	warp MAP_SPROUT_TOWER_INTERIOR2, 4, 0xFF02, 0x39FF
+	releaseall
 	end
 
 @ ShinyGold: moved from data/maps/KalmCityNousar_Interior3/scripts.inc (map removed)

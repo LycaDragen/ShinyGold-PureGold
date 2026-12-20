@@ -132,6 +132,7 @@ GoldenrodCity_Interior7_EventScript_Trigger::
 	applymovement 4, GoldenrodCity_Interior7_Movement_Trigger_4
 	delay 48
 	msgbox GoldenrodCity_Interior7_Text_Trigger, MSGBOX_NPC
+	releaseall
 	end
 
 GoldenrodCity_Interior7_Movement_Trigger_1::

@@ -18,6 +18,7 @@ WhirlIslands_Cave5_EventScript_Trigger::
 	checkitem ITEM_MYSTIC_TICKET
 	call_if_eq VAR_RESULT, 1, WhirlIslands_Cave5_EventScript_Trigger_2
 	setflag 0x112C
+	releaseall
 	end
 
 WhirlIslands_Cave5_EventScript_Trigger_1::

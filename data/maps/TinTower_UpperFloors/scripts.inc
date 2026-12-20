@@ -78,6 +78,7 @@ TinTower_UpperFloors_EventScript_Trigger5::
 TinTower_UpperFloors_EventScript_Trigger6::
 	applymovement LOCALID_PLAYER, TinTower_UpperFloors_Movement_Trigger6
 	delay 32
+	releaseall
 	end
 
 TinTower_UpperFloors_Movement_Trigger6::
@@ -87,6 +88,7 @@ TinTower_UpperFloors_Movement_Trigger6::
 TinTower_UpperFloors_EventScript_Trigger8::
 	applymovement LOCALID_PLAYER, TinTower_UpperFloors_Movement_Trigger8
 	delay 32
+	releaseall
 	end
 
 TinTower_UpperFloors_Movement_Trigger8::
@@ -111,6 +113,7 @@ TinTower_UpperFloors_EventScript_Trigger15::
 TinTower_UpperFloors_EventScript_Trigger16::
 	applymovement LOCALID_PLAYER, TinTower_UpperFloors_Movement_Trigger16
 	delay 32
+	releaseall
 	end
 
 TinTower_UpperFloors_Movement_Trigger16::
