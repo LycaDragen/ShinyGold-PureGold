@@ -55,7 +55,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "RadioTower_Interior5_EventScript_Gentleman",
-      "flag": "0x10BD"
+      "flag": "FLAG_FAKE_DIRECTOR_HIDE"
     },
     {
       "type": "object",

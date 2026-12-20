@@ -1,6 +1,10 @@
 GoldenrodCity_Interior17_MapScripts::
-	@ ShinyGold: map script header pointer was NULL
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_Interior17_OnTransition
 	.byte 0
+
+GoldenrodCity_Interior17_OnTransition::
+	call RadioTower_EventScript_RepairTakeoverFlags
+	end
 
 GoldenrodCity_Interior17_EventScript_Meteorite::
 	release

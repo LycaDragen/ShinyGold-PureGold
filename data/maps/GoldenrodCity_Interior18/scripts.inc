@@ -1,6 +1,10 @@
 GoldenrodCity_Interior18_MapScripts::
-	@ ShinyGold: map script header pointer was NULL
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_Interior18_OnTransition
 	.byte 0
+
+GoldenrodCity_Interior18_OnTransition::
+	call RadioTower_EventScript_RepairTakeoverFlags
+	end
 
 GoldenrodCity_Interior18_EventScript_ItemMaxEther::
 	finditem ITEM_MAX_ETHER

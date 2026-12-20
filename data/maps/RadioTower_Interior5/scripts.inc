@@ -4,6 +4,8 @@ RadioTower_Interior5_MapScripts::
 
 RadioTower_Interior5_OnTransition::
 	setflag FLAG_PETREL_HIDE_RADIO_TOWER
+	call RadioTower_EventScript_RepairTakeoverFlags
+	call_if_set 0x10BD, RadioTower_Interior5_EventScript_HideFakeDirector
 	goto_if_set 0x10BD, RadioTower_Interior5_OnTransition_End
 	setflag 0x110B
 RadioTower_Interior5_OnTransition_End:
@@ -164,3 +166,18 @@ RadioTower_Interior5_Movement_PetrelSpinEnd::
 	delay_8
 	face_up
 	step_end
+
+RadioTower_Interior5_EventScript_HideFakeDirector::
+	setflag FLAG_FAKE_DIRECTOR_HIDE
+	return
+
+@ Pure Gold fix: v32-v36 removed the fake DIRECTOR with removeobject while he used flag 0x10BD
+@ ("tower freed"), which hid the real DIRECTOR and the grunts in the warehouse. Saves that beat
+@ Petrel but not Archer get 0x10BD cleared again here.
+RadioTower_EventScript_RepairTakeoverFlags::
+	goto_if_unset 0x110C, RadioTower_EventScript_RepairTakeoverFlags_End
+	goto_if_set 0x1123, RadioTower_EventScript_RepairTakeoverFlags_End
+	clearflag 0x10BD
+	setflag FLAG_FAKE_DIRECTOR_HIDE
+RadioTower_EventScript_RepairTakeoverFlags_End:
+	return

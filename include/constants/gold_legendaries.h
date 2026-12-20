@@ -66,5 +66,6 @@
 #define FLAG_PETREL_HIDE_B3F                    0x1CA1
 #define FLAG_LANCE_DRAGONITE_SHOP_HIDE            0x1CA3  // Mahogany shop: Lance's Dragonite, only for the HYPER BEAM
 #define FLAG_PETREL_HIDE_RADIO_TOWER            0x1CA2  // Radio Tower: Petrel once the fake DIRECTOR shows who he is
+#define FLAG_FAKE_DIRECTOR_HIDE                 0x1CA4  // Radio Tower: the fake DIRECTOR once he turns into Petrel
 
 #endif // GUARD_CONSTANTS_GOLD_LEGENDARIES_H
