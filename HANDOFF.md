@@ -50,7 +50,7 @@ Notas detalladas para Lyca de cada versión: `novedades_v*.md` en la carpeta del
 2. **Mapas de Heart & Soul** (si se retoma): rehacer la conversión con las paletas bien mapeadas y probar zona por zona en el emulador. Problemas vistos en la v31: sombras y árboles negros en Trigal, bloques de roca y agua cambiados en las Rutas 29 y 30, tejados mezclados con agua en Cerezo, bordes rotos en Iris, bordes con zonas sin convertir. Solo Johto; Kanto más adelante.
 3. **Eventos de Heart & Soul** (confirmar con Lyca, algunos necesitan sus mapas): combate doble Ariana + soldado contra ti + Lance; Blanca en la Torre Radio; caída en la Torre Quemada con los tres perros.
 4. **Pokémon que te sigue** como en HGSS: idea para el futuro, es un trabajo grande (251 sprites de mapa y código).
-5. **Rutas 47 y 48** (Safari Zone de Cristal): por hacer.
+5. **Rutas 47 y 48:** por hacer (preguntar a Lyca cómo las quiere).
 6. Sprites de los entrenadores genéricos que quedan y tema de encuentro por clase de entrenador.
 7. Exterior de la Torre Quemada para que parezca quemada; estilo japonés en algunas casas (esperar a que Lyca diga cómo).
 8. Colita de Ampharos cortada en algún frame del Faro.
