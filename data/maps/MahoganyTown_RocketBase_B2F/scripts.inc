@@ -124,6 +124,7 @@ MahoganyTown_RocketBase_B2F_EventScript_Lance::
 	msgbox MahoganyTown_RocketBase_B2F_Text_Lance_3, MSGBOX_NPC
 	applymovement 17, MahoganyTown_RocketBase_B2F_Movement_Lance_1
 	msgbox MahoganyTown_RocketBase_B2F_Text_Lance_4, MSGBOX_AUTOCLOSE
+	call MahoganyTown_RocketBase_B2F_EventScript_ReturnDragonite17
 	applymovement 17, MahoganyTown_RocketBase_B2F_Movement_Lance_2
 	delay 160
 	setflag 0x1102
@@ -234,6 +235,7 @@ MahoganyTown_RocketBase_B2F_EventScript_Trigger1::
 	closemessage
 	call EventScript_OutOfCenterPartyHeal
 	msgbox MahoganyTown_RocketBase_B2F_Text_Trigger1_2, MSGBOX_NPC
+	call MahoganyTown_RocketBase_B2F_EventScript_ReturnDragonite1
 	applymovement 1, MahoganyTown_RocketBase_B2F_Movement_Trigger1_3
 	delay 160
 	end
@@ -279,6 +281,7 @@ MahoganyTown_RocketBase_B2F_EventScript_Trigger2::
 	msgbox MahoganyTown_RocketBase_B2F_Text_Trigger1_2, MSGBOX_NPC
 	applymovement LOCALID_PLAYER, MahoganyTown_RocketBase_B2F_Movement_Trigger2_3
 	delay 16
+	call MahoganyTown_RocketBase_B2F_EventScript_ReturnDragonite1
 	applymovement 1, MahoganyTown_RocketBase_B2F_Movement_Trigger1_3
 	delay 176
 	end
@@ -322,6 +325,7 @@ MahoganyTown_RocketBase_B2F_EventScript_Trigger3::
 	delay 16
 	applymovement 4, MahoganyTown_RocketBase_B2F_Movement_Trigger3_8
 	delay 16
+	applymovement 19, MahoganyTown_RocketBase_B2F_Movement_DragoniteFollow16
 	applymovement 16, MahoganyTown_RocketBase_B2F_Movement_Trigger3_9
 	delay 128
 	msgbox MahoganyTown_RocketBase_B2F_Text_Trigger3_3, MSGBOX_NPC
@@ -475,4 +479,37 @@ MahoganyTown_RocketBase_B2F_EventScript_Trigger6_1::
 
 MahoganyTown_RocketBase_B2F_Movement_Trigger6::
 	walk_left
+	step_end
+
+@ Pure Gold: Lance's DRAGONITE stays out with him (asked by Lyca).
+MahoganyTown_RocketBase_B2F_EventScript_LanceDragonite::
+	lock
+	faceplayer
+	playmoncry SPECIES_DRAGONITE, CRY_MODE_NORMAL
+	msgbox MahoganyTown_RocketBase_B2F_Text_LanceDragonite, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MahoganyTown_RocketBase_B2F_EventScript_ReturnDragonite1::
+	playse SE_BALL_OPEN
+	removeobject 18
+	delay 16
+	return
+
+MahoganyTown_RocketBase_B2F_EventScript_ReturnDragonite17::
+	playse SE_BALL_OPEN
+	removeobject 20
+	delay 16
+	return
+
+MahoganyTown_RocketBase_B2F_Movement_DragoniteFollow16::
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	face_right
 	step_end

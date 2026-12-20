@@ -162,3 +162,6 @@ MahoganyTown_RocketBase_B2F_Text_Trigger3_5::
 
 MahoganyTown_RocketBase_B2F_Text_Trigger6::
 	.string "LANCE: Leave this side to me.$"
+
+MahoganyTown_RocketBase_B2F_Text_LanceDragonite::
+	.string "DRAGONITE: Gyaoo!$"

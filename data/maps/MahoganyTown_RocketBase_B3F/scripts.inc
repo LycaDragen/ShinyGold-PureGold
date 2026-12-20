@@ -73,6 +73,7 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger1::
 	delay 1
 	applymovement 1, MahoganyTown_RocketBase_B3F_Movement_Trigger1_2
 	msgbox MahoganyTown_RocketBase_B3F_Text_Trigger1, MSGBOX_NPC
+	call MahoganyTown_RocketBase_B3F_EventScript_ReturnDragonite
 	applymovement 1, MahoganyTown_RocketBase_B3F_Movement_Trigger1_3
 	delay 0x26C
 	releaseall
@@ -115,6 +116,7 @@ MahoganyTown_RocketBase_B3F_EventScript_Trigger2::
 	applymovement LOCALID_PLAYER, MahoganyTown_RocketBase_B3F_Movement_Trigger2
 	delay 1
 	msgbox MahoganyTown_RocketBase_B3F_Text_Trigger1, MSGBOX_NPC
+	call MahoganyTown_RocketBase_B3F_EventScript_ReturnDragonite
 	applymovement 1, MahoganyTown_RocketBase_B3F_Movement_Trigger1_3
 	delay 176
 	releaseall
@@ -351,3 +353,19 @@ MahoganyTown_RocketBase_B3F_Movement_PetrelSpinEnd::
 	delay_8
 	face_down
 	step_end
+
+@ Pure Gold: Lance's DRAGONITE stays out with him (asked by Lyca).
+MahoganyTown_RocketBase_B3F_EventScript_LanceDragonite::
+	lock
+	faceplayer
+	playmoncry SPECIES_DRAGONITE, CRY_MODE_NORMAL
+	msgbox MahoganyTown_RocketBase_B2F_Text_LanceDragonite, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MahoganyTown_RocketBase_B3F_EventScript_ReturnDragonite::
+	playse SE_BALL_OPEN
+	removeobject 16
+	delay 16
+	return
