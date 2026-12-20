@@ -2,7 +2,7 @@
   "id": "MAP_MT_MORTAR_CAVE4",
   "name": "MtMortar_Cave4",
   "layout": "LAYOUT_MT_MORTAR_CAVE4",
-  "music": "MUS_VS_DEOXYS",
+  "music": "MUS_HG_ILEX_FOREST",
   "region_map_section": "MAPSEC_MT_MORTAR",
   "requires_flash": true,
   "weather": "WEATHER_SHADE",
