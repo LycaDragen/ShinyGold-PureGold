@@ -647,6 +647,12 @@ extern u16 gLastUsedItem;
 extern u32 gBattleTypeFlags;
 extern struct MonSpritesGfx *gMonSpritesGfxPtr;
 extern u16 gTrainerBattleOpponent_A;
+extern u16 gTrainerBattleOpponent_B;
+extern u16 gPartnerTrainerId;
+// Pure Gold: in-game partner battles reuse the multi battle logic; the AI-controlled
+// battlers (partner and both opponents) must not touch the player's party order.
+#define IS_INGAME_PARTNER_AI_BATTLER(battler) ((gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER) \
+    && (GetBattlerSide(battler) == B_SIDE_OPPONENT || GetBattlerPosition(battler) == B_POSITION_PLAYER_RIGHT))
 extern u16 gMoveToLearn;
 extern u16 gBattleMovePower;
 extern struct BattleEnigmaBerry gEnigmaBerries[MAX_BATTLERS_COUNT];

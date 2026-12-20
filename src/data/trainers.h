@@ -8170,4 +8170,26 @@ const struct Trainer gTrainers[] = {
         .party = NO_ITEM_DEFAULT_MOVES(sParty_CueBallPaxton),
     },
 
+    [TRAINER_TEAM_ROCKET_GRUNT_ARIANA_PAIR] = {
+        .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
+        .encounterMusic_gender = 109,
+        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
+        .trainerName = _("GRUNT"),
+        .items = {},
+        .doubleBattle = TRUE,
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_CHECK_VIABILITY,
+        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketGruntArianaPair),
+    },
+
+    [TRAINER_LANCE_PARTNER] = {
+        .trainerClass = TRAINER_CLASS_DRAGON_TAMER,
+        .encounterMusic_gender = 96,
+        .trainerPic = TRAINER_PIC_CUE_BALL,
+        .trainerName = _("LANCE"),
+        .items = {},
+        .doubleBattle = TRUE,
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_CHECK_VIABILITY | AI_SCRIPT_TRY_TO_FAINT,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_LancePartner),
+    },
+
 };

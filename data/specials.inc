@@ -469,4 +469,5 @@ gSpecials::
 	def_special Radio_ShowChannels @ Pure Gold
 	def_special Radio_PlayChannel @ Pure Gold
 	def_special Radio_IsPokeFlutePlaying @ Pure Gold
+	def_special SetupLancePartnerBattle @ Pure Gold
 gSpecialsEnd::

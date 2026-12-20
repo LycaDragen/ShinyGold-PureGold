@@ -14,6 +14,30 @@ static bool8 HasSuperEffectiveMoveAgainstOpponents(bool8 noRng);
 static bool8 FindMonWithFlagsAndSuperEffective(u8 flags, u8 moduloPercent);
 static bool8 ShouldUseItem(void);
 
+// Pure Gold: in two-opponent battles each trainer only uses its own half of the party.
+static EWRAM_DATA s32 sAIPartyFirst = 0;
+static EWRAM_DATA s32 sAIPartyCount = PARTY_SIZE;
+
+u8 GetAIPartyFirstId(u8 battler)
+{
+    if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS)
+        return (GetBattlerPosition(battler) == B_POSITION_OPPONENT_LEFT) ? PARTY_SIZE / 2 : 0;
+    return 0;
+}
+
+u8 GetAIPartyCount(void)
+{
+    if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS)
+        return PARTY_SIZE / 2;
+    return PARTY_SIZE;
+}
+
+static void SetAIPartyRange(void)
+{
+    sAIPartyFirst = GetAIPartyFirstId(gActiveBattler);
+    sAIPartyCount = GetAIPartyCount();
+}
+
 static bool8 ShouldSwitchIfPerishSong(void)
 {
     if (gStatuses3[gActiveBattler] & STATUS3_PERISH_SONG
@@ -51,7 +75,7 @@ static bool8 ShouldSwitchIfWonderGuard(void)
                 return FALSE;
         }
         // Find a Pokemon in the party that has a super effective move.
-        for (i = 0; i < PARTY_SIZE; ++i)
+        for (i = sAIPartyFirst; i < sAIPartyFirst + sAIPartyCount; ++i)
         {
             if (GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0
              || GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE
@@ -114,7 +138,7 @@ static bool8 FindMonThatAbsorbsOpponentsMove(void)
         return FALSE;
     if (gBattleMons[gActiveBattler].ability == absorbingTypeAbility)
         return FALSE;
-    for (i = 0; i < PARTY_SIZE; ++i)
+    for (i = sAIPartyFirst; i < sAIPartyFirst + sAIPartyCount; ++i)
     {
         u16 species;
         u8 monAbility;
@@ -259,7 +283,7 @@ static bool8 FindMonWithFlagsAndSuperEffective(u8 flags, u8 moduloPercent)
         battlerIn1 = gActiveBattler;
         battlerIn2 = gActiveBattler;
     }
-    for (i = 0; i < PARTY_SIZE; ++i)
+    for (i = sAIPartyFirst; i < sAIPartyFirst + sAIPartyCount; ++i)
     {
         u16 species;
         u8 monAbility;
@@ -327,7 +351,7 @@ static bool8 ShouldSwitch(void)
         battlerIn2 = gActiveBattler;
         battlerIn1 = gActiveBattler;
     }
-    for (i = 0; i < PARTY_SIZE; ++i)
+    for (i = sAIPartyFirst; i < sAIPartyFirst + sAIPartyCount; ++i)
     {
         if ((GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0)
          || (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE)
@@ -359,6 +383,8 @@ void AI_TrySwitchOrUseItem(void)
 {
     u8 battlerIn1, battlerIn2;
 
+    SetAIPartyRange();
+
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
     {
         if (ShouldSwitch())
@@ -378,7 +404,7 @@ void AI_TrySwitchOrUseItem(void)
                         battlerIn1 = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
                         battlerIn2 = GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT);
                     }
-                    for (monToSwitchId = 0; monToSwitchId < PARTY_SIZE; ++monToSwitchId)
+                    for (monToSwitchId = sAIPartyFirst; monToSwitchId < sAIPartyFirst + sAIPartyCount; ++monToSwitchId)
                     {
                         if ((!GetMonData(&gEnemyParty[monToSwitchId], MON_DATA_HP) == 0)
                          && (monToSwitchId != gBattlerPartyIndexes[battlerIn1])
@@ -435,6 +461,7 @@ u8 GetMostSuitableMonToSwitchInto(void)
     u8 invalidMons;
     u16 move;
 
+    SetAIPartyRange();
     if (*(gBattleStruct->monToSwitchIntoId + gActiveBattler) != PARTY_SIZE)
         return *(gBattleStruct->monToSwitchIntoId + gActiveBattler);
     if (gBattleTypeFlags & BATTLE_TYPE_DOUBLE)
@@ -461,7 +488,7 @@ u8 GetMostSuitableMonToSwitchInto(void)
         bestDmg = 0;
         bestMonId = 6;
         // Find the mon whose type is the most suitable offensively.
-        for (i = 0; i < PARTY_SIZE; ++i)
+        for (i = sAIPartyFirst; i < sAIPartyFirst + sAIPartyCount; ++i)
         {
             u16 species = GetMonData(&gEnemyParty[i], MON_DATA_SPECIES);
             if (species != SPECIES_NONE
@@ -515,7 +542,7 @@ u8 GetMostSuitableMonToSwitchInto(void)
     bestDmg = 0;
     bestMonId = 6;
     // If we couldn't find the best mon in terms of typing, find the one that deals most damage.
-    for (i = 0; i < PARTY_SIZE; ++i)
+    for (i = sAIPartyFirst; i < sAIPartyFirst + sAIPartyCount; ++i)
     {
         if (((u16)(GetMonData(&gEnemyParty[i], MON_DATA_SPECIES)) == SPECIES_NONE)
          || (GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0)
@@ -565,7 +592,7 @@ static bool8 ShouldUseItem(void)
     u8 validMons = 0;
     bool8 shouldUse = FALSE;
 
-    for (i = 0; i < PARTY_SIZE; ++i)
+    for (i = sAIPartyFirst; i < sAIPartyFirst + sAIPartyCount; ++i)
         if (GetMonData(&gEnemyParty[i], MON_DATA_HP) != 0
          && GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) != SPECIES_NONE
          && GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) != SPECIES_EGG)

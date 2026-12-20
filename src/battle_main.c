@@ -616,7 +616,7 @@ void CB2_InitBattle(void)
     AllocateBattleResources();
     AllocateBattleSpritesData();
     AllocateMonSpritesGfx();
-    if (gBattleTypeFlags & BATTLE_TYPE_MULTI)
+    if (gBattleTypeFlags & BATTLE_TYPE_MULTI && !(gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER))
     {
         HandleLinkBattleSetup();
         SetMainCallback2(CB2_PreInitMultiBattle);
@@ -699,13 +699,28 @@ static void CB2_InitBattleInternal(void)
     SetVBlankCallback(VBlankCB_Battle);
     SetUpBattleVars();
 
-    if (gBattleTypeFlags & BATTLE_TYPE_MULTI)
+    if (gBattleTypeFlags & BATTLE_TYPE_MULTI && !(gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER))
         SetMainCallback2(CB2_HandleStartMultiBattle);
     else
         SetMainCallback2(CB2_HandleStartBattle);
     if (!(gBattleTypeFlags & BATTLE_TYPE_LINK))
     {
-        CreateNPCTrainerParty(&gEnemyParty[0], gTrainerBattleOpponent_A);
+        if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS)
+        {
+            // Pure Gold: trainer B (right) in slots 0-2, trainer A (left) in slots 3-5.
+            struct Pokemon *partyB = AllocZeroed(sizeof(struct Pokemon) * (PARTY_SIZE / 2));
+
+            CreateNPCTrainerParty(&gEnemyParty[0], gTrainerBattleOpponent_B);
+            memcpy(partyB, &gEnemyParty[0], sizeof(struct Pokemon) * (PARTY_SIZE / 2));
+            CreateNPCTrainerParty(&gEnemyParty[0], gTrainerBattleOpponent_A);
+            memcpy(&gEnemyParty[PARTY_SIZE / 2], &gEnemyParty[0], sizeof(struct Pokemon) * (PARTY_SIZE / 2));
+            memcpy(&gEnemyParty[0], partyB, sizeof(struct Pokemon) * (PARTY_SIZE / 2));
+            Free(partyB);
+        }
+        else
+        {
+            CreateNPCTrainerParty(&gEnemyParty[0], gTrainerBattleOpponent_A);
+        }
         SetWildMonHeldItem();
     }
 
@@ -1550,8 +1565,12 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER
      && !(gBattleTypeFlags & (BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_TRAINER_TOWER)))
     {
+        u8 monsCount = gTrainers[trainerNum].partySize;
+
+        if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS && monsCount > PARTY_SIZE / 2)
+            monsCount = PARTY_SIZE / 2;
         ZeroEnemyPartyMons();
-        for (i = 0; i < gTrainers[trainerNum].partySize; i++)
+        for (i = 0; i < monsCount; i++)
         {
 
             if (gTrainers[trainerNum].doubleBattle == TRUE)
@@ -1639,6 +1658,21 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
     }
 
     return gTrainers[trainerNum].partySize;
+}
+
+// Pure Gold: builds an NPC trainer party (up to 3 mons) into dest, e.g. the in-game partner's party.
+void CreatePartnerTrainerParty(struct Pokemon *dest, u16 trainerNum)
+{
+    struct Pokemon *backup = AllocZeroed(sizeof(struct Pokemon) * PARTY_SIZE);
+    u32 savedFlags = gBattleTypeFlags;
+
+    memcpy(backup, gEnemyParty, sizeof(struct Pokemon) * PARTY_SIZE);
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER | BATTLE_TYPE_TWO_OPPONENTS;
+    CreateNPCTrainerParty(gEnemyParty, trainerNum);
+    gBattleTypeFlags = savedFlags;
+    memcpy(dest, gEnemyParty, sizeof(struct Pokemon) * (PARTY_SIZE / 2));
+    memcpy(gEnemyParty, backup, sizeof(struct Pokemon) * PARTY_SIZE);
+    Free(backup);
 }
 
 // Unused
@@ -3315,7 +3349,7 @@ static void HandleTurnActionSelectionState(void)
                     else
                     {
                         *(gBattleStruct->monToSwitchIntoId + gActiveBattler) = gBattleBufferB[gActiveBattler][1];
-                        if (gBattleTypeFlags & BATTLE_TYPE_MULTI)
+                        if (gBattleTypeFlags & BATTLE_TYPE_MULTI && !IS_INGAME_PARTNER_AI_BATTLER(gActiveBattler))
                         {
                             *(gActiveBattler * 3 + (u8 *)(gBattleStruct->battlerPartyOrders) + 0) &= 0xF;
                             *(gActiveBattler * 3 + (u8 *)(gBattleStruct->battlerPartyOrders) + 0) |= (gBattleBufferB[gActiveBattler][2] & 0xF0);

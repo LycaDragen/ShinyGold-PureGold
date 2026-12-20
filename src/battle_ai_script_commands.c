@@ -318,7 +318,7 @@ void BattleAI_SetupAIData(void)
     // Decide a random target battlerId in doubles.
     if (gBattleTypeFlags & BATTLE_TYPE_DOUBLE)
     {
-        gBattlerTarget = (Random() & BIT_FLANK);
+        gBattlerTarget = (Random() & BIT_FLANK) | (GetBattlerSide(gBattlerAttacker) ^ BIT_SIDE);
 
         if (gAbsentBattlerFlags & gBitTable[gBattlerTarget])
             gBattlerTarget ^= BIT_FLANK;

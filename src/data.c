@@ -76,6 +76,14 @@ const struct SpriteFrameImage gTrainerBackPicTable_OldMan[] =
     gTrainerBackPic_OldMan + 0x1800, 0x0800,
 };
 
+const struct SpriteFrameImage gTrainerBackPicTable_Lance[] =
+{
+    gTrainerBackPic_Lance, 0x0800,
+    gTrainerBackPic_Lance + 0x0800, 0x0800,
+    gTrainerBackPic_Lance + 0x1000, 0x0800,
+    gTrainerBackPic_Lance + 0x1800, 0x0800,
+};
+
 const struct SpriteFrameImage gTrainerBackPicTable_RSBrendan[] =
 {
     gTrainerBackPic_RSBrendan, 0x0800,

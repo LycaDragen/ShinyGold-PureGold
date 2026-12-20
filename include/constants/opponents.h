@@ -753,7 +753,10 @@
 //       only space for 25 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define NUM_TRAINERS                             743
+#define TRAINER_TEAM_ROCKET_GRUNT_ARIANA_PAIR      743 // Pure Gold: soldado que acompana a Ariana (combate doble)
+#define TRAINER_LANCE_PARTNER                     744 // Pure Gold: Lance como companero
+
+#define NUM_TRAINERS                             745
 #define MAX_TRAINERS_COUNT                       768
 
 // Vanilla FireRed trainer names (same IDs) so unported vanilla code/scripts keep compiling.

@@ -5461,15 +5461,15 @@ static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketExecutive3[] = 
     },
     {
         .iv = 200,
-        .lvl = 36,
-        .species = SPECIES_GOLBAT,
-        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_LEECH_LIFE},
-    },
-    {
-        .iv = 200,
         .lvl = 37,
         .species = SPECIES_MURKROW,
         .moves = {MOVE_FAINT_ATTACK, MOVE_WING_ATTACK, MOVE_PURSUIT, MOVE_SWAGGER},
+    },
+    {
+        .iv = 200,
+        .lvl = 36,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_LEECH_LIFE},
     },
 };
 
@@ -12335,5 +12335,45 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
         .iv = 50,
         .lvl = 39,
         .species = SPECIES_MUK,
+    },
+};
+
+// Pure Gold: combate doble en la Guarida (Lance y tu contra Ariana y un soldado)
+static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGruntArianaPair[] = {
+    {
+        .iv = 100,
+        .lvl = 34,
+        .species = SPECIES_RATICATE,
+    },
+    {
+        .iv = 100,
+        .lvl = 34,
+        .species = SPECIES_KOFFING,
+    },
+    {
+        .iv = 100,
+        .lvl = 35,
+        .species = SPECIES_GOLBAT,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_LancePartner[] = {
+    {
+        .iv = 255,
+        .lvl = 38,
+        .species = SPECIES_GYARADOS,
+        .moves = {MOVE_SURF, MOVE_BITE, MOVE_DRAGON_RAGE, MOVE_LEER},
+    },
+    {
+        .iv = 255,
+        .lvl = 38,
+        .species = SPECIES_AERODACTYL,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_BITE, MOVE_WING_ATTACK, MOVE_SUPERSONIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 40,
+        .species = SPECIES_DRAGONITE,
+        .moves = {MOVE_HYPER_BEAM, MOVE_DRAGON_CLAW, MOVE_THUNDER_WAVE, MOVE_WING_ATTACK},
     },
 };

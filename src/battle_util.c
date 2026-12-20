@@ -3150,6 +3150,8 @@ u8 IsMonDisobedient(void)
         return 0;
     if (GetBattlerSide(gBattlerAttacker) == B_SIDE_OPPONENT)
         return 0;
+    if (gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER && GetBattlerPosition(gBattlerAttacker) == B_POSITION_PLAYER_RIGHT)
+        return 0; // Pure Gold: los Pokemon de Lance siempre obedecen
 #ifdef PUREGOLD_TEST
     return 0;
 #endif

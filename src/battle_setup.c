@@ -1,4 +1,5 @@
 #include "global.h"
+#include "partner_battle.h"
 #include "task.h"
 #include "help_system.h"
 #include "overworld.h"
@@ -911,6 +912,8 @@ void StartTrainerBattle(void)
     gBattleTypeFlags = BATTLE_TYPE_TRAINER;
     if (GetTrainerBattleMode() == TRAINER_BATTLE_EARLY_RIVAL && GetRivalBattleFlags() & RIVAL_BATTLE_TUTORIAL)
         gBattleTypeFlags |= BATTLE_TYPE_FIRST_BATTLE;
+    if (PartnerBattle_IsPending())
+        PartnerBattle_PrepareBattle();
     gMain.savedCallback = CB2_EndTrainerBattle;
     DoTrainerBattle();
     ScriptContext_Stop();
@@ -918,6 +921,7 @@ void StartTrainerBattle(void)
 
 static void CB2_EndTrainerBattle(void)
 {
+    PartnerBattle_RestoreParty();
     if (sTrainerBattleMode == TRAINER_BATTLE_EARLY_RIVAL)
     {
         if (IsPlayerDefeated(gBattleOutcome) == TRUE)

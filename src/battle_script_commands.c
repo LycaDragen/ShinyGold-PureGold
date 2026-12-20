@@ -3121,6 +3121,8 @@ static void Cmd_getexp(void)
 
     gBattlerFainted = GetBattlerForBattleScript(gBattlescriptCurrInstr[1]);
     sentIn = gSentPokesToOpponent[(gBattlerFainted & 2) >> 1];
+    if (gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER)
+        sentIn &= 0x7; // Pure Gold: los Pokemon de Lance (huecos 3-5) no ganan experiencia
 
     switch (gBattleScripting.getexpState)
     {
@@ -3148,6 +3150,8 @@ static void Cmd_getexp(void)
             for (viaSentIn = 0, i = 0; i < PARTY_SIZE; i++)
             {
                 if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES) == SPECIES_NONE || GetMonData(&gPlayerParty[i], MON_DATA_HP) == 0)
+                    continue;
+                if (gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER && i >= PARTY_SIZE / 2)
                     continue;
                 if (gBitTable[i] & sentIn)
                     viaSentIn++;
@@ -3198,7 +3202,8 @@ static void Cmd_getexp(void)
             else
                 holdEffect = ItemId_GetHoldEffect(item);
 
-            if (holdEffect != HOLD_EFFECT_EXP_SHARE && !(gBattleStruct->sentInPokes & 1))
+            if ((holdEffect != HOLD_EFFECT_EXP_SHARE && !(gBattleStruct->sentInPokes & 1))
+             || (gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER && gBattleStruct->expGetterMonId >= PARTY_SIZE / 2))
             {
                 *(&gBattleStruct->sentInPokes) >>= 1;
                 gBattleScripting.getexpState = 5;
@@ -3390,7 +3395,8 @@ static void Cmd_checkteamslost(void)
     if (gBattleControllerExecFlags)
         return;
 
-    for (i = 0; i < PARTY_SIZE; i++)
+    // Pure Gold: con companero, solo cuentan los Pokemon del jugador (huecos 0-2)
+    for (i = 0; i < ((gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER) ? PARTY_SIZE / 2 : PARTY_SIZE); i++)
     {
         if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES) && !GetMonData(&gPlayerParty[i], MON_DATA_IS_EGG))
         {
@@ -4935,7 +4941,7 @@ static void Cmd_switchhandleorder(void)
         gBattleCommunication[0] = gBattleBufferB[gActiveBattler][1];
         *(gBattleStruct->monToSwitchIntoId + gActiveBattler) = gBattleBufferB[gActiveBattler][1];
 
-        if (gBattleTypeFlags & BATTLE_TYPE_MULTI)
+        if (gBattleTypeFlags & BATTLE_TYPE_MULTI && !IS_INGAME_PARTNER_AI_BATTLER(gActiveBattler))
         {
             *(gActiveBattler * 3 + (u8 *)(gBattleStruct->battlerPartyOrders) + 0) &= 0xF;
             *(gActiveBattler * 3 + (u8 *)(gBattleStruct->battlerPartyOrders) + 0) |= (gBattleBufferB[gActiveBattler][2] & 0xF0);

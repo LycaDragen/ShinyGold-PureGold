@@ -81,9 +81,49 @@ void InitBattleControllers(void)
     }
 }
 
+static u8 GetFirstUsablePartyMon(struct Pokemon *party, u8 first)
+{
+    u8 i;
+
+    for (i = first; i < first + PARTY_SIZE / 2; i++)
+    {
+        if (GetMonData(&party[i], MON_DATA_HP) != 0
+         && GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG) != SPECIES_NONE
+         && GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG) != SPECIES_EGG)
+            return i;
+    }
+    return first;
+}
+
 static void InitSinglePlayerBtlControllers(void)
 {
-    if (!(gBattleTypeFlags & BATTLE_TYPE_DOUBLE))
+    if (gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER)
+    {
+        // Pure Gold: combate con companero (Lance). El jugador usa los huecos 0-2
+        // del equipo y el companero los 3-5; en el lado rival, el entrenador A
+        // (izquierda) usa los huecos 3-5 y el B (derecha) los 0-2.
+        gBattleMainFunc = BeginBattleIntro;
+        gBattlerControllerFuncs[0] = SetControllerToPlayer;
+        gBattlerPositions[0] = B_POSITION_PLAYER_LEFT;
+        gBattlerControllerFuncs[1] = SetControllerToOpponent;
+        gBattlerPositions[1] = B_POSITION_OPPONENT_LEFT;
+        gBattlerControllerFuncs[2] = SetControllerToPlayerPartner;
+        gBattlerPositions[2] = B_POSITION_PLAYER_RIGHT;
+        gBattlerControllerFuncs[3] = SetControllerToOpponent;
+        gBattlerPositions[3] = B_POSITION_OPPONENT_RIGHT;
+        gBattlersCount = MAX_BATTLERS_COUNT;
+
+        BufferBattlePartyCurrentOrderBySide(0, 0);
+        BufferBattlePartyCurrentOrderBySide(1, 1);
+        BufferBattlePartyCurrentOrderBySide(2, 1);
+        BufferBattlePartyCurrentOrderBySide(3, 0);
+
+        gBattlerPartyIndexes[0] = GetFirstUsablePartyMon(gPlayerParty, 0);
+        gBattlerPartyIndexes[1] = GetFirstUsablePartyMon(gEnemyParty, PARTY_SIZE / 2);
+        gBattlerPartyIndexes[2] = GetFirstUsablePartyMon(gPlayerParty, PARTY_SIZE / 2);
+        gBattlerPartyIndexes[3] = GetFirstUsablePartyMon(gEnemyParty, 0);
+    }
+    else if (!(gBattleTypeFlags & BATTLE_TYPE_DOUBLE))
     {
         gBattleMainFunc = BeginBattleIntro;
         if (gBattleTypeFlags & BATTLE_TYPE_POKEDUDE)

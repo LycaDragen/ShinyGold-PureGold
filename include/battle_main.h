@@ -95,4 +95,6 @@ void RunBattleScriptCommands_PopCallbacksStack(void);
 void RunBattleScriptCommands(void);
 bool8 TryRunFromBattle(u8 battler);
 
+void CreatePartnerTrainerParty(struct Pokemon *dest, u16 trainerNum);
+
 #endif // GUARD_BATTLE_MAIN_H

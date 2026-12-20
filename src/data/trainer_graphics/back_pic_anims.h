@@ -80,11 +80,17 @@ const union AnimCmd *const sBackAnims_RSMay[] = {
     sAnimCmd_RSMay_1
 };
 
+const union AnimCmd *const sBackAnims_Lance[] = {
+    sAnim_GeneralFrame0,
+    sAnimCmd_OldMan_1
+};
+
 const union AnimCmd *const *const gTrainerBackAnimsPtrTable[] = {
     sBackAnims_Red,
     sBackAnims_Leaf,
     sBackAnims_RSBrendan,
     sBackAnims_RSMay,
     sBackAnims_Pokedude,
-    sBackAnims_OldMan
+    sBackAnims_OldMan,
+    sBackAnims_Lance
 };

@@ -336,6 +336,7 @@ MahoganyTown_RocketBase_B2F_EventScript_Trigger3::
 	applymovement 3, MahoganyTown_RocketBase_B2F_Movement_Trigger3_12
 	applymovement 4, MahoganyTown_RocketBase_B2F_Movement_Trigger3_12
 	delay 16
+	special SetupLancePartnerBattle
 	trainerbattle_earlyrival TRAINER_TEAM_ROCKET_EXECUTIVE_3, 0, MahoganyTown_RocketBase_B2F_Text_Trigger3Defeat, MahoganyTown_RocketBase_B2F_Text_Trigger3Victory
 	setflag 0x1100
 	setflag 0x10F2
