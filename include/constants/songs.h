@@ -376,6 +376,8 @@
 #define MUS_RADIO_LULLABY         367 // Pure Gold: POKéMON LULLABY (GSC radio)
 #define MUS_RADIO_POKE_FLUTE      368 // Pure Gold: POKé FLUTE channel (GSC radio)
 #define MUS_RADIO_UNOWN           369 // Pure Gold: Ruins of Alph signal (GSC radio)
+#define MUS_HG_EUSINE             370 // Pure Gold: Eusine theme (MIDI from Lyca)
+#define MUS_HG_VS_CHAMPION        371 // Pure Gold: Champion Lance battle (MIDI from Lyca)
 
 #define MUS_NONE                    0xFFFF
 

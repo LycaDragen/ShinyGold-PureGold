@@ -106,6 +106,7 @@ EcruteakCity_Cave1_EventScript_KimonoTransition::
 EcruteakCity_Cave1_EventScript_EusineArrives::
 	delay 30
 	clearflag FLAG_EUSINE_HIDE_TOWER_B1F
+	playbgm MUS_HG_EUSINE, 0
 	addobject 10
 	applymovement 10, EcruteakCity_Cave1_Movement_EusineWalkUp
 	waitmovement 0
@@ -116,6 +117,7 @@ EcruteakCity_Cave1_EventScript_EusineArrives::
 	applymovement 10, EcruteakCity_Cave1_Movement_EusineLeave
 	waitmovement 0
 	removeobject 10
+	fadedefaultbgm
 	setflag FLAG_EUSINE_HIDE_TOWER_B1F
 	release
 	end

@@ -5905,9 +5905,10 @@ static u16 GetBattleBGM(void)
         {
         case TRAINER_CLASS_CHAMPION: // Silver (displayed as "RIVAL")
             return MUS_HG_VS_RIVAL;
+        case TRAINER_CLASS_MAGMA_LEADER: // Pure Gold: THE CHAMPION LANCE
+            return MUS_HG_VS_CHAMPION;
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_ELITE_FOUR:
-        case TRAINER_CLASS_MAGMA_LEADER:
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_BOSS:
         case TRAINER_CLASS_TEAM_ROCKET:

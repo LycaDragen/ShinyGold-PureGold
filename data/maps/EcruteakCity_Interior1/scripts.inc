@@ -139,7 +139,13 @@ EcruteakCity_Interior1_EventScript_EusineDone::
 	return
 
 EcruteakCity_Interior1_EventScript_TowerEusine::
-	msgbox EcruteakCity_Interior1_Text_TowerEusine, MSGBOX_NPC
+	lock
+	faceplayer
+	playbgm MUS_HG_EUSINE, 0
+	msgbox EcruteakCity_Interior1_Text_TowerEusine, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	release
 	end
 
 EcruteakCity_Interior1_EventScript_TowerMorty::

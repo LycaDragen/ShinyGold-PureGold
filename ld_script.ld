@@ -995,6 +995,8 @@ SECTIONS {
         sound/songs/midi/mus_radio_lullaby.o(.rodata);
         sound/songs/midi/mus_radio_poke_flute.o(.rodata);
         sound/songs/midi/mus_radio_unown.o(.rodata);
+        sound/songs/midi/mus_hg_eusine.o(.rodata);
+        sound/songs/midi/mus_hg_vs_champion.o(.rodata);
     } > ROM =0
 
     lib_rodata :

@@ -369,6 +369,8 @@ gSongTable::
 	song mus_radio_lullaby, 0, 0
 	song mus_radio_poke_flute, 0, 0
 	song mus_radio_unown, 0, 0
+	song mus_hg_eusine, 0, 0
+	song mus_hg_vs_champion, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

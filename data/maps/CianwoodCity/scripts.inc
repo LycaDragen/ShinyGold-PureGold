@@ -125,6 +125,7 @@ CianwoodCity_EventScript_SuicuneScene::
 	addvar VAR_0x8007, 3
 	setobjectxyperm 15, VAR_0x8004, VAR_0x8007
 	clearflag FLAG_EUSINE_HIDE_CIANWOOD
+	playbgm MUS_HG_EUSINE, 0
 	addobject 15
 	applymovement 15, CianwoodCity_Movement_EusineCome
 	waitmovement 0
@@ -136,11 +137,13 @@ CianwoodCity_EventScript_SuicuneScene::
 	end
 
 CianwoodCity_EventScript_EusineDefeated::
+	playbgm MUS_HG_EUSINE, 0
 	msgbox CianwoodCity_Text_EusineAfter, MSGBOX_DEFAULT
 	closemessage
 	applymovement 15, CianwoodCity_Movement_EusineLeave
 	waitmovement 0
 	removeobject 15
+	fadedefaultbgm
 	setflag FLAG_EUSINE_HIDE_CIANWOOD
 	setvar VAR_EUSINE_CIANWOOD, 1
 	releaseall
